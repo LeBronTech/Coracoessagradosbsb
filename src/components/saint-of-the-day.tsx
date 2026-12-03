@@ -9,7 +9,8 @@ import { resolveSaintsWithPriority, getDynamicLiturgicalDay } from '@/lib/liturg
 import { cn, formatSaintName, getProxiedImageUrl, getDropCapClass } from '@/lib/utils';
 import type { Theme as NovenaTheme } from '@/app/page';
 import { Button } from '@/components/ui/button';
-import { ChevronDown, ChevronLeft, ChevronRight, Loader2, Info } from 'lucide-react';
+import { ChevronDown, ChevronLeft, ChevronRight, Loader2, Info, Maximize2, X } from 'lucide-react';
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogClose } from '@/components/ui/dialog';
 import { Skeleton } from '@/components/ui/skeleton';
 import { Popover, PopoverTrigger, PopoverContent } from '@/components/ui/popover';
 import useEmblaCarousel from 'embla-carousel-react';
@@ -91,6 +92,7 @@ function SingleSaintImage({ saint, isOpen }: { saint: SaintStory; isOpen: boolea
   const proxiedUrl = getProxiedImageUrl(saint.imageUrl);
   const [prevUrl, setPrevUrl] = useState(proxiedUrl);
   const [isLoading, setIsLoading] = useState(() => !globalLoadedImages.has(proxiedUrl));
+  const [isZoomOpen, setIsZoomOpen] = useState(false);
 
   if (prevUrl !== proxiedUrl) {
     setPrevUrl(proxiedUrl);
@@ -109,39 +111,92 @@ function SingleSaintImage({ saint, isOpen }: { saint: SaintStory; isOpen: boolea
   }, [proxiedUrl, isLoading]);
 
   return (
-    <div className={cn("saint-image-wrapper single relative shrink-0", isOpen && "open")}>
-      {isLoading && (
-        <div className="absolute inset-0 flex items-center justify-center rounded-full bg-black/35 backdrop-blur-[2px] z-20 pointer-events-none animate-in fade-in duration-200">
-          <Loader2 className="w-5 h-5 md:w-8 md:h-8 text-white animate-spin drop-shadow-md" />
-        </div>
-      )}
-      <Image
-        key={proxiedUrl}
-        src={proxiedUrl}
-        alt={saint.name}
-        width={220}
-        height={220}
-        priority={true}
-        onLoad={() => {
-          if (proxiedUrl) globalLoadedImages.add(proxiedUrl);
-          setIsLoading(false);
-        }}
-        onError={() => {
-          setIsLoading(false);
-        }}
-        ref={(node) => {
-          if (node && (node as any).complete && (node as any).naturalWidth > 0) {
-            if (proxiedUrl) globalLoadedImages.add(proxiedUrl);
-            setIsLoading(false);
+    <>
+      <div
+        onClick={(e) => {
+          if (isOpen) {
+            e.stopPropagation();
+            setIsZoomOpen(true);
           }
         }}
         className={cn(
-          "saint-image transition-opacity duration-300 w-full h-full rounded-full object-cover",
-          isLoading ? "opacity-20" : "opacity-100"
+          "saint-image-wrapper single relative shrink-0",
+          isOpen && "open group/img cursor-zoom-in"
         )}
-        style={{ objectPosition: (saint as any).imageObjectPosition ?? 'center' }}
-      />
-    </div>
+      >
+        {isLoading && (
+          <div className="absolute inset-0 flex items-center justify-center rounded-full bg-black/35 backdrop-blur-[2px] z-20 pointer-events-none animate-in fade-in duration-200">
+            <Loader2 className="w-5 h-5 md:w-8 md:h-8 text-white animate-spin drop-shadow-md" />
+          </div>
+        )}
+        <Image
+          key={proxiedUrl}
+          src={proxiedUrl}
+          alt={saint.name}
+          width={220}
+          height={220}
+          priority={true}
+          onLoad={() => {
+            if (proxiedUrl) globalLoadedImages.add(proxiedUrl);
+            setIsLoading(false);
+          }}
+          onError={() => {
+            setIsLoading(false);
+          }}
+          ref={(node) => {
+            if (node && (node as any).complete && (node as any).naturalWidth > 0) {
+              if (proxiedUrl) globalLoadedImages.add(proxiedUrl);
+              setIsLoading(false);
+            }
+          }}
+          className={cn(
+            "saint-image transition-opacity duration-300 w-full h-full rounded-full object-cover",
+            isLoading ? "opacity-20" : "opacity-100"
+          )}
+          style={{ objectPosition: (saint as any).imageObjectPosition ?? 'center' }}
+        />
+        {isOpen && (
+          <div className="absolute inset-0 bg-black/25 opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 rounded-full flex items-center justify-center pointer-events-none">
+            <Maximize2 className="w-5 h-5 text-white drop-shadow-lg" />
+          </div>
+        )}
+      </div>
+
+      <Dialog open={isZoomOpen} onOpenChange={setIsZoomOpen}>
+        <DialogContent
+          showCloseButton={false}
+          onClick={(e) => e.stopPropagation()}
+          className="max-w-[95vw] sm:max-w-[90vw] lg:max-w-[85vw] p-0 overflow-hidden bg-transparent border-none shadow-none focus:outline-none"
+        >
+          <DialogHeader className="sr-only">
+            <DialogTitle>{saint.name}</DialogTitle>
+          </DialogHeader>
+          <div className="relative flex flex-col items-center justify-center gap-4">
+            <div className="relative flex items-center justify-center w-full min-h-[75vh] sm:min-h-[85vh] pt-12">
+              <div className="relative w-fit max-w-full">
+                <DialogClose className="absolute -top-2 -right-2 sm:-top-3 sm:-right-3 z-[110] p-1.5 rounded-full bg-black/70 hover:bg-black/90 backdrop-blur-md border border-white/40 text-white transition-all hover:scale-105 active:scale-95 shadow-xl cursor-pointer">
+                  <X className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                </DialogClose>
+                <div className="relative">
+                  <Image
+                    src={proxiedUrl}
+                    alt={saint.name}
+                    width={1200}
+                    height={1600}
+                    className="max-h-[75vh] sm:max-h-[85vh] w-auto max-w-[95vw] object-contain rounded-lg drop-shadow-[0_0_50px_rgba(0,0,0,0.8)] animate-in zoom-in-95 duration-500"
+                  />
+                </div>
+              </div>
+            </div>
+            <div className="bg-black/40 backdrop-blur-md px-6 py-2 rounded-full border border-white/10">
+              <h3 className="text-white font-brand text-lg sm:text-2xl drop-shadow-lg text-center">
+                {saint.name}
+              </h3>
+            </div>
+          </div>
+        </DialogContent>
+      </Dialog>
+    </>
   );
 }
 
@@ -299,6 +354,7 @@ export interface SaintOfTheDayRef {
   navigate: (direction: 'prev' | 'next') => void;
   openAndScrollToLiturgy: () => void;
   goToToday: () => void;
+  selectSaintByDate: (month: string, day: number, saintIndex?: number) => void;
 }
 
 interface SaintOfTheDayProps {
@@ -311,6 +367,8 @@ interface SaintOfTheDayProps {
 const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ triggerTheme, isOpenInitially = false, onToggle, onIsTodayChange }, ref) => {
   const liturgySectionRef = useRef<HTMLDivElement>(null);
   const pendingSlideRef = useRef<number | null>(null);
+  const pendingSaintIndexRef = useRef<number | null>(null);
+  const pendingOpenRef = useRef<boolean>(false);
   const [openAccordion, setOpenAccordion] = useState(isOpenInitially);
   const [currentSlide, setCurrentSlide] = useState(0);
   const [selectedSaintInDayIndex, setSelectedSaintInDayIndex] = useState(0);
@@ -392,11 +450,18 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
     setCurrentSlide(targetSlide);
     pendingSlideRef.current = null;
 
-    setSelectedSaintInDayIndex(0);
-    if (openAccordion) {
+    const targetSaintIdx = pendingSaintIndexRef.current !== null ? pendingSaintIndexRef.current : 0;
+    setSelectedSaintInDayIndex(targetSaintIdx);
+    pendingSaintIndexRef.current = null;
+
+    if (pendingOpenRef.current) {
+      pendingOpenRef.current = false;
+      setOpenAccordion(true);
+      onToggle?.(true);
+    } else if (openAccordion) {
       setOpenAccordion(false);
     }
-  }, [months, openAccordion]);
+  }, [months, openAccordion, onToggle]);
 
   useEffect(() => {
     if (!monthCarouselApi) return;
@@ -548,10 +613,32 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
     }
   }, [months, selectedMonth, monthCarouselApi, openAccordion, onToggle]);
 
+  const selectSaintByDate = useCallback((month: string, day: number, saintIndex = 0) => {
+    const saintsForTargetMonth = saintsOfTheDay.filter(s => s.month === month);
+    const exactIndex = saintsForTargetMonth.findIndex(d => d.day === day);
+    const targetSlide = exactIndex !== -1 ? exactIndex : 0;
+
+    if (selectedMonth !== month) {
+      const targetMonthIndex = months.indexOf(month);
+      if (targetMonthIndex !== -1) {
+        pendingSlideRef.current = targetSlide;
+        pendingSaintIndexRef.current = saintIndex;
+        pendingOpenRef.current = true;
+        monthCarouselApi?.scrollTo(targetMonthIndex);
+      }
+    } else {
+      setCurrentSlide(targetSlide);
+      setSelectedSaintInDayIndex(saintIndex);
+      setOpenAccordion(true);
+      onToggle?.(true);
+    }
+  }, [months, selectedMonth, monthCarouselApi, onToggle]);
+
   useImperativeHandle(ref, () => ({
     navigate: handleNavigation,
     openAndScrollToLiturgy,
     goToToday,
+    selectSaintByDate,
   }));
 
   const toggleAccordion = () => {

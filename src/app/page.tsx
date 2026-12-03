@@ -8,13 +8,13 @@ import NovenaDisplay from '@/components/novena-display';
 import { LoadingScreen } from '@/components/loading-screen';
 import SaintOfTheDay, { type SaintOfTheDayRef } from '@/components/saint-of-the-day';
 import WeeklyDevotions from '@/components/weekly-devotions';
-import { saints, months, novenaData } from '@/lib/data';
+import { saints, months, novenaData, saintsOfTheDay } from '@/lib/data';
 import type { Saint } from '@/lib/data';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription, SheetTrigger } from '@/components/ui/sheet';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogClose } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
-import { Menu, ChevronLeft, ChevronRight, BookOpen, MapPin, Users, Sparkles, CheckCircle2, Flame, RotateCcw, Calendar } from 'lucide-react';
+import { Menu, ChevronLeft, ChevronRight, BookOpen, MapPin, Users, Sparkles, CheckCircle2, Flame, RotateCcw, Calendar, Search, X } from 'lucide-react';
 import { cn, getProxiedImageUrl } from '@/lib/utils';
 import { parse, differenceInDays, getYear } from 'date-fns';
 import Image from 'next/image';
@@ -99,6 +99,12 @@ export default function Home() {
   const { toast } = useToast();
   const [selectedMonth, setSelectedMonth] = useState<string>(months[new Date().getMonth()]);
   const [selectedSaintId, setSelectedSaintId] = useState<string | null>(null);
+  const [novenaSearchQuery, setNovenaSearchQuery] = useState('');
+  const [isNovenaSearchOpen, setIsNovenaSearchOpen] = useState(false);
+  const novenaSearchInputRef = useRef<HTMLInputElement>(null);
+  const [saintDaySearchQuery, setSaintDaySearchQuery] = useState('');
+  const [isSaintDaySearchOpen, setIsSaintDaySearchOpen] = useState(false);
+  const saintDaySearchInputRef = useRef<HTMLInputElement>(null);
   const [hydrated, setHydrated] = useState(false);
   const [theme, setTheme] = useState<Theme>('theme-dark-gray');
   const saintOfTheDayRef = useRef<SaintOfTheDayRef>(null);
@@ -130,7 +136,7 @@ export default function Home() {
       scrollPosRef.current = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
     };
     window.addEventListener('scroll', handleWindowScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleWindowScroll);
+  return () => window.removeEventListener('scroll', handleWindowScroll);
   }, []);
   const [userProgress, setUserProgress] = useState<{ 
     completed: number; 
@@ -329,7 +335,7 @@ export default function Home() {
     };
     window.addEventListener('novena-progress-updated', handleProgressUpdate);
     window.addEventListener('storage', handleProgressUpdate);
-    return () => {
+  return () => {
       window.removeEventListener('novena-progress-updated', handleProgressUpdate);
       window.removeEventListener('storage', handleProgressUpdate);
     };
@@ -358,7 +364,7 @@ export default function Home() {
 
     window.addEventListener('popstate', handlePopState);
 
-    return () => {
+  return () => {
       window.removeEventListener('popstate', handlePopState);
     };
   }, [isJoseDialogOpen, isMarianDialogOpen, showJoseNovenaDialog]);
@@ -510,7 +516,7 @@ export default function Home() {
       setTimeout(() => setIsHamburgerRed(false), 4000);
     }, 300);
 
-    return () => {
+  return () => {
       window.removeEventListener('hashchange', handleHashChange);
     };
   }, [hydrated]);
@@ -533,7 +539,7 @@ export default function Home() {
       if (!node || node === document.documentElement) return false;
       const style = getComputedStyle(node as Element);
       const overflowY = style.overflowY;
-      return (overflowY === 'auto' || overflowY === 'scroll') && (node as HTMLElement).scrollHeight > (node as HTMLElement).clientHeight;
+  return (overflowY === 'auto' || overflowY === 'scroll') && (node as HTMLElement).scrollHeight > (node as HTMLElement).clientHeight;
     }
 
     let ancestor: Element | null = target.parentElement;
@@ -574,7 +580,7 @@ export default function Home() {
       }
     }
 
-    return () => {
+  return () => {
       if (scrollTimeoutRef.current) {
         window.clearTimeout(scrollTimeoutRef.current);
         scrollTimeoutRef.current = null;
@@ -597,7 +603,7 @@ export default function Home() {
             window.scrollTo({ top: targetScroll, behavior: 'instant' });
             sessionStorage.removeItem('home_return_scroll_pos');
           }, 350);
-          return () => {
+  return () => {
             clearTimeout(t1);
             clearTimeout(t2);
           };
@@ -617,7 +623,7 @@ export default function Home() {
         const timer = setTimeout(() => {
           window.scrollTo({ top: 0 });
         }, 100);
-        return () => clearTimeout(timer);
+  return () => clearTimeout(timer);
       }
     }
   }, [loadingFinished, hydrated]);
@@ -710,7 +716,7 @@ export default function Home() {
       });
     }, 350);
 
-    return () => clearTimeout(timer);
+  return () => clearTimeout(timer);
   }, [selectedMonth, hydrated, saints]);
 
   const handleSaintOfTheDayNavigation = (direction: 'prev' | 'next') => {
@@ -777,6 +783,48 @@ export default function Home() {
         router.push(url);
     }, 1000); 
   };
+
+  const allSaintDaySearchItems = useMemo(() => {
+    const normalize = (val: string) =>
+      val.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+
+    const items: {
+      month: string;
+      day: number;
+      saintIndex: number;
+      name: string;
+      imageUrl: string;
+      searchKey: string;
+    }[] = [];
+
+    saintsOfTheDay.forEach((entry) => {
+      const monthIdx = months.indexOf(entry.month) + 1;
+      const paddedDay = String(entry.day).padStart(2, '0');
+      const paddedMonth = String(monthIdx).padStart(2, '0');
+      entry.saints.forEach((s, idx) => {
+        items.push({
+          month: entry.month,
+          day: entry.day,
+          saintIndex: idx,
+          name: s.name,
+          imageUrl: s.imageUrl,
+          searchKey: normalize(`${s.name} ${entry.day} de ${entry.month} ${paddedDay}/${paddedMonth}`),
+        });
+      });
+    });
+
+    return items;
+  }, []);
+
+  const filteredSaintDayResults = useMemo(() => {
+    const q = saintDaySearchQuery
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .trim();
+    if (!q) return [];
+    return allSaintDaySearchItems.filter((item) => item.searchKey.includes(q));
+  }, [saintDaySearchQuery, allSaintDaySearchItems]);
 
   return (
     <React.Fragment>
@@ -946,7 +994,7 @@ export default function Home() {
                       const pct = Math.min(100, Math.round((item.day / item.totalDays) * 100));
                       const isBlue = item.colorTheme === 'blue';
                       const isGreen = item.colorTheme === 'green';
-                      return (
+  return (
                         <div
                           key={item.id}
                           onClick={(e) => {
@@ -1094,7 +1142,7 @@ export default function Home() {
                   <div className="space-y-2">
                     {userProgress.completedList.map((item) => {
                       const isBlue = item.colorTheme === 'blue';
-                      return (
+  return (
                         <div
                           key={item.id}
                           onClick={(e) => {
@@ -1192,11 +1240,100 @@ export default function Home() {
           <WeeklyDevotions onLiturgyClick={() => saintOfTheDayRef.current?.openAndScrollToLiturgy()} />
 
           <div className="relative mt-12" ref={saintOfTheDaySectionRef}>
-            <div className="flex justify-center -mb-px">
-              <div className="bg-gray-100/70 backdrop-blur-md px-8 py-2 rounded-t-3xl border-t border-x border-white/30 shadow-[0_-8px_20px_-8px_rgba(0,0,0,0.15)] relative z-10">
-                <h2 className="text-base font-brand text-center text-stone-800 tracking-wide">
-                  Santo do Dia
-                </h2>
+            <div className="flex justify-center -mb-px relative z-30">
+              <div className="relative flex flex-col items-center">
+                <div className={cn(
+                  "bg-gray-100/70 backdrop-blur-md rounded-t-3xl border-t border-x border-white/30 shadow-[0_-8px_20px_-8px_rgba(0,0,0,0.15)] relative z-20 transition-all duration-300 ease-out flex items-center justify-center overflow-hidden",
+                  isSaintDaySearchOpen ? "w-[min(92vw,380px)] px-3 py-1.5" : "px-7 py-2"
+                )}>
+                  {!isSaintDaySearchOpen ? (
+                    <div className="flex items-center gap-2">
+                      <h2 className="text-base font-brand text-center text-stone-800 tracking-wide whitespace-nowrap">
+                        Santo do Dia
+                      </h2>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setIsSaintDaySearchOpen(true);
+                          setTimeout(() => saintDaySearchInputRef.current?.focus(), 40);
+                        }}
+                        aria-label="Pesquisar santo do dia"
+                        title={saintDaySearchQuery ? `Continuar pesquisa: "${saintDaySearchQuery}"` : "Pesquisar santo do dia"}
+                        className={cn(
+                          "w-7 h-7 rounded-full flex items-center justify-center transition-all cursor-pointer active:scale-95 relative",
+                          saintDaySearchQuery.trim()
+                            ? "text-primary bg-white/80 ring-1 ring-primary/30"
+                            : "text-stone-600 hover:text-primary hover:bg-white/70"
+                        )}
+                      >
+                        <Search className="w-4 h-4" />
+                      </button>
+                    </div>
+                  ) : (
+                    <div className="relative w-full flex items-center animate-in fade-in zoom-in-95 duration-200">
+                      <Search className="w-4 h-4 text-primary shrink-0 ml-1.5" />
+                      <input
+                        ref={saintDaySearchInputRef}
+                        type="text"
+                        value={saintDaySearchQuery}
+                        onChange={(e) => setSaintDaySearchQuery(e.target.value)}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Escape') {
+                            setSaintDaySearchQuery('');
+                            setIsSaintDaySearchOpen(false);
+                          }
+                        }}
+                        placeholder="Pesquisar santo do dia ou data..."
+                        aria-label="Pesquisar santo do dia em tempo real"
+                        className="w-full bg-transparent px-2.5 py-1 text-sm text-stone-800 placeholder:text-stone-500 focus:outline-none"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setSaintDaySearchQuery('');
+                          setIsSaintDaySearchOpen(false);
+                        }}
+                        aria-label="Fechar pesquisa"
+                        title="Fechar pesquisa"
+                        className="w-6 h-6 rounded-full shrink-0 flex items-center justify-center text-stone-500 hover:text-stone-800 hover:bg-white/70 transition-colors cursor-pointer"
+                      >
+                        <X className="w-4 h-4" />
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                {isSaintDaySearchOpen && saintDaySearchQuery.trim() !== '' && (
+                  <div className="absolute top-full mt-1 w-[min(92vw,380px)] max-h-72 overflow-y-auto rounded-2xl bg-white/95 backdrop-blur-md border border-stone-200 shadow-2xl z-40 divide-y divide-stone-100">
+                    {filteredSaintDayResults.length > 0 ? (
+                      filteredSaintDayResults.map((item) => (
+                        <button
+                          key={`${item.month}-${item.day}-${item.saintIndex}`}
+                          type="button"
+                          onClick={() => {
+                            saintOfTheDayRef.current?.selectSaintByDate(item.month, item.day, item.saintIndex);
+                            setIsSaintDaySearchOpen(false);
+                          }}
+                          className="w-full flex items-center gap-3 px-3.5 py-2.5 text-left hover:bg-stone-100/90 transition-colors cursor-pointer"
+                        >
+                          <img
+                            src={getProxiedImageUrl(item.imageUrl)}
+                            alt={item.name}
+                            className="w-9 h-9 rounded-full object-cover shrink-0 border border-stone-200"
+                          />
+                          <div className="min-w-0 flex-1">
+                            <p className="text-sm font-semibold text-stone-800 truncate">{item.name}</p>
+                            <p className="text-xs text-stone-500">{item.day} de {item.month}</p>
+                          </div>
+                        </button>
+                      ))
+                    ) : (
+                      <div className="px-4 py-4 text-center text-xs text-stone-500">
+                        Nenhum santo encontrado para "{saintDaySearchQuery.trim()}".
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
             </div>
             <SaintOfTheDay
@@ -1282,10 +1419,60 @@ export default function Home() {
 
           <div ref={novenaSectionRef} className="mt-16">
             <div className="flex justify-center -mb-px">
-              <div className="bg-gray-100/70 backdrop-blur-md px-8 py-2 rounded-t-3xl border-t border-x border-white/30 shadow-[0_-8px_20px_-8px_rgba(0,0,0,0.15)] relative z-10">
-                <h2 id="saints-nav-title" className="text-base font-brand text-center text-stone-800 tracking-wide">
-                  Novenas de {selectedMonth}
-                </h2>
+              <div className={cn(
+                "bg-gray-100/70 backdrop-blur-md rounded-t-3xl border-t border-x border-white/30 shadow-[0_-8px_20px_-8px_rgba(0,0,0,0.15)] relative z-20 transition-all duration-300 ease-out flex items-center justify-center overflow-hidden",
+                isNovenaSearchOpen ? "w-[min(92vw,380px)] px-3 py-1.5" : "px-7 py-2"
+              )}>
+                {!isNovenaSearchOpen ? (
+                  <div className="flex items-center gap-2">
+                    <h2 id="saints-nav-title" className="text-base font-brand text-center text-stone-800 tracking-wide whitespace-nowrap">
+                      Novenas de {selectedMonth}
+                    </h2>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setIsNovenaSearchOpen(true);
+                        setTimeout(() => novenaSearchInputRef.current?.focus(), 40);
+                      }}
+                      aria-label="Pesquisar novena do santo"
+                      title="Pesquisar novena do santo"
+                      className="w-7 h-7 rounded-full flex items-center justify-center text-stone-600 hover:text-primary hover:bg-white/70 transition-all cursor-pointer active:scale-95"
+                    >
+                      <Search className="w-4 h-4" />
+                    </button>
+                  </div>
+                ) : (
+                  <div className="relative w-full flex items-center animate-in fade-in zoom-in-95 duration-200">
+                    <Search className="w-4 h-4 text-primary shrink-0 ml-1.5" />
+                    <input
+                      ref={novenaSearchInputRef}
+                      type="text"
+                      value={novenaSearchQuery}
+                      onChange={(e) => setNovenaSearchQuery(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Escape') {
+                          setNovenaSearchQuery('');
+                          setIsNovenaSearchOpen(false);
+                        }
+                      }}
+                      placeholder="Pesquisar novena ou santo..."
+                      aria-label="Pesquisar novena ou santo em tempo real"
+                      className="w-full bg-transparent px-2.5 py-1 text-sm text-stone-800 placeholder:text-stone-500 focus:outline-none"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setNovenaSearchQuery('');
+                        setIsNovenaSearchOpen(false);
+                      }}
+                      aria-label="Fechar pesquisa"
+                      title="Fechar pesquisa"
+                      className="w-6 h-6 rounded-full shrink-0 flex items-center justify-center text-stone-500 hover:text-stone-800 hover:bg-white/70 transition-colors cursor-pointer"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
+                )}
               </div>
             </div>
             <div id="saint-selector-container" className="bg-gray-100/70 backdrop-blur-sm rounded-xl shadow-lg p-4 relative border border-white/20">
@@ -1297,6 +1484,7 @@ export default function Home() {
                 selectedSaintId={selectedSaintId}
                 onSaintSelect={handleSelectSaint}
                 closestSaintId={closestSaintId}
+                searchQuery={novenaSearchQuery}
               />
             </div>
           </div>
