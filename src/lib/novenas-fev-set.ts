@@ -4832,13 +4832,19 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         novenaTitle: "Novena da Natividade de Maria",
         description: "Novena em preparação à festa da Natividade de N.S. (8 de setembro).",
         image: "https://i.postimg.cc/xdrkWgTH/ns-natividade.jpg",
-        initialPrayer: "",
-        finalPrayer: "",
-        days: Array.from({ length: 9 }, (_, i) => ({
-            day: `Dia ${i + 1}`,
-            title: `Dia ${i + 1} - Natividade de Maria`,
-            content: ""
-        }))
+        initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Ó Maria, escolhida desde a eternidade pela Trindade santíssima para serdes a puríssima Mãe de Jesus, permiti que vosso humilde e devoto filho vos recorde a alegria que recebestes na Encarnação do nosso Divino Senhor. Ó terna Mãe dos aflitos, concedei-me, nas minhas necessidades presentes, a proteção especial que prometestes aos que devotamente comemoram esta inefável alegria. Amém.</p></div></div>`,
+        finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>O vosso nascimento, ó Virgem Mãe de Deus, anunciou a alegria ao mundo inteiro, pois de vós nasceu o Sol da Justiça, Cristo, nosso Deus. Concedei aos Vossos servos, nós Vos suplicamos, Senhor, o dom da Vossa graça celestial, para que, assim como a maternidade da Bem-aventurada Virgem Maria foi o início da nossa salvação, a devota celebração de Sua Natividade nos proporcione um aumento de paz. Por nosso Senhor Jesus Cristo, Vosso Filho, que convosco vive e reina na unidade do Espírito Santo. Amém.</p></div></div>`,
+        days: [
+          { day: '1º Dia', title: 'A espera do nascimento de Maria', content: `<div class="day-specific-content"><p>Neste primeiro dia da Novena da Natividade de Maria, contemplamos a espera dos pais de Maria, Joaquim e Ana, que com fé e esperança aguardavam o dom de um filho. Apesar da idade avançada e da estéril condição, confiaram na promessa de Deus.</p><p>Peçamos a Maria que nos ensine a confiar no tempo de Deus e a acolher com gratidão cada dom que Ele nos concede.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que preparastes em Maria uma morada digna para vosso Filho, concedei que, celebrando sua natividade, cresçamos na esperança da salvação. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '2º Dia', title: 'O nascimento de Maria', content: `<div class="day-specific-content"><p>Celebramos o nascimento de Maria, a Menina que seria a Mãe de Deus. Seu nascimento traz alegria ao mundo inteiro, pois anuncia a proximidade do Redentor. Maria é a aurora que precede o sol da justiça, Jesus Cristo.</p><p>Peçamos a intercessão de Maria para que alegria e esperança renovada invadam nossos corações.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes na Natividade de Maria o início da nossa redenção, concedei que, por sua intercessão, alcancemos a paz e a salvação. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '3º Dia', title: 'Maria, filha de Joaquim e Ana', content: `<div class="day-specific-content"><p>Maria nasceu de Joaquim e Ana, um casal justo e piedoso que a educou no temor do Senhor. Desde pequena, Maria foi dedicada a Deus e cresceu em sabedoria, graça e virtude.</p><p>Peçamos a Maria que nos ajude a honrar nossos pais e a viver na prática das virtudes cristãs desde a juventude.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que escolhestes Joaquim e Ana para serem pais da Mãe do vosso Filho, concedei que, seguindo o exemplo deles, educemos nossos filhos na fé e no amor. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '4º Dia', title: 'Maria apresentada no Templo', content: `<div class="day-specific-content"><p>Maria foi apresentada no Templo e consagrada a Deus desde a infância. Ali viveu em oração, serviço e contemplação, preparando-se para ser a Mãe do Salvador.</p><p>Peçamos a Maria que nos ensine a consagrar nossa vida a Deus desde cedo e a buscar a Sua vontade em tudo.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que acolhestes Maria no vosso Templo, concedei que, como ela, nos dediquemos inteiramente ao vosso serviço. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '5º Dia', title: 'Maria, modelo de pureza', content: `<div class="day-specific-content"><p>Maria é o modelo de pureza de coração e de corpo. Imaculada desde o seu nascimento, ela nos ensina a guardar nosso coração puro e nosso corpo como templo do Espírito Santo.</p><p>Peçamos a Maria que nos obtenha a graça da pureza de intenções e da castidade segundo nosso estado de vida.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que criastes Maria pura e imaculada, concedei-nos, por sua intercessão, a graça de guardar nosso coração e nosso corpo puros para vós. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '6º Dia', title: 'Maria, a humilde serva do Senhor', content: `<div class="day-specific-content"><p>Maria se chamou de "serva do Senhor" e viveu sempre na humildade, sem buscar honra ou glória para si mesma. Ela é o exemplo perfeito de quem se deixa guiar totalmente pela vontade de Deus.</p><p>Peçamos a Maria que nos ensine a humildade e a disponibilidade para fazer sempre a vontade de Deus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que olhaste para a humildade de vossa serva Maria, ensinai-nos a ser humildes e servis como ela. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '7º Dia', title: 'Maria, a Mãe de Jesus', content: `<div class="day-specific-content"><p>Maria é a Mãe de Jesus, o Verbo Encarnado. Ela carregou no seu ventre o Filho de Deus e O deu à luz para a salvação do mundo. Em seu colo, Jesus cresceu em sabedoria, estatura e graça.</p><p>Peçamos a Maria que nos leve a Jesus e nos ajude a acolhê-Lo em nossos corações todos os dias.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes Maria por Mãe do vosso Filho e nossa Mãe, concedei que, por sua intercessão, recebamos Jesus com fé e amor. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '8º Dia', title: 'Maria, nossa intercessora', content: `<div class="day-specific-content"><p>Maria é nossa intercessora junto a Jesus. Nas Bodas de Caná, ela apresentou a necessidade dos noivos e obteve o primeiro milagre de seu Filho. Ela nunca nos deixa desamparados quando recorremos a ela.</p><p>Peçamos a Maria que interceda por nossas necessidades e pelas intenções que trazemos neste dia.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes Maria como intercessora e advogada, concedei que, recorrendo a ela com confiança, alcancemos as graças de que necessitamos. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '9º Dia', title: 'Maria, Rainha do Céu e da Terra', content: `<div class="day-specific-content"><p>No nono dia da Novena da Natividade de Maria, contemplamos Maria como Rainha do Céu e da Terra, coroada pelo seu Filho Jesus. Ela reina com amor e misericórdia sobre toda a criação.</p><p>Peçamos a Maria, nossa Rainha e Mãe, que nos abençoe e nos guarde, e que ao final da nossa vida possamos contemplá-la na glória do céu.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que coroastes Maria como Rainha do Céu e da Terra, concedei que, por sua intercessão, mereçamos chegar ao vosso reino e contemplar-vos face a face. Por Cristo nosso Senhor. Amém.</p></div>` }
+        ]
     },
 
     ns_india: {
@@ -4846,13 +4852,19 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         novenaTitle: "Novena a N.S. da Boa Saúde",
         description: "Novena em honra a N.S. de Vailankanni, a Lourdes do Oriente (8 de setembro).",
         image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDzHnHoCCreMtCrjxEK-GNE22zHdYLfwqTidbFdltvt9JTcene2FhjQC0mnsO8LOxC8sxFLVyVzfWjRBFuAfxKaxWJ9XZBXNjPYijrTMe4sffm9TNbac2R9ZfjLK_IAxM72y5f64IfnHwC/s1600/Nossa+Senhora+de+Vailankanni.jpg",
-        initialPrayer: "",
-        finalPrayer: "",
-        days: Array.from({ length: 9 }, (_, i) => ({
-            day: `Dia ${i + 1}`,
-            title: `Dia ${i + 1} - N.S. da Boa Saúde`,
-            content: ""
-        }))
+        initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Ó Santíssima Virgem da Boa Saúde! Fostes escolhida pela Adorável Trindade desde toda a eternidade para serdes a puríssima Mãe de Jesus. Ó terna Mãe dos aflitos, concedei-me, em minhas necessidades presentes, a proteção especial que prometestes aos que devotamente recorrem a vós. Confiando nas infinitas misericórdias de vosso Divino Filho e penetrado de confiança em vossas poderosas orações, suplico-vos humildemente que intercedais por mim e me alcanceis as graças que peço nesta novena, se for da Santa Vontade de Deus. Amém.</p></div></div>`,
+        finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó Mãe de Deus e Consoladora dos Aflitos, aceitai nossas saudações em união com o respeito e a veneração com que o Anjo Gabriel vos saudou pela primeira vez como "Cheia de Graça". Pela alegria que recebestes quando o Verbo se fez carne, alcançai-nos os favores e as graças que agora imploramos por vossa poderosa intercessão. Pelo amor do amável Coração de Jesus, ouvi nossas humildes preces e atendei aos nossos pedidos. Amém.</p></div></div>`,
+        days: [
+          { day: '1º Dia', title: 'A Boa Saúde do corpo e da alma', content: `<div class="day-specific-content"><p>Nossa Senhora da Boa Saúde, vós que curastes tantos doentes em Vailankanni, intercedei por nossa saúde física e espiritual. Que o Senhor nos conceda corpos sãos e almas puras para servi-Lo com alegria.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, fonte de toda saúde, pela intercessão de Nossa Senhora da Boa Saúde, concedei-nos a graça de estar sãos de corpo e de espírito. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '2º Dia', title: 'Oração pelos enfermos', content: `<div class="day-specific-content"><p>Neste segundo dia, encomendamos à Nossa Senhora da Boa Saúde todos os enfermos, especialmente aqueles que não têm recursos para tratamento médico. Que ela interceda por sua cura e consolo.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que curais as nossas enfermidades, pela intercessão de Nossa Senhora da Boa Saúde, derramai vossa bênção sobre todos os doentes. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '3º Dia', title: 'Saúde espiritual e conversão', content: `<div class="day-specific-content"><p>A verdadeira saúde começa na alma. Peçamos a Nossa Senhora da Boa Saúde que interceda por nossa conversão e pela graça de afastar-nos do pecado, que é a enfermidade mais grave da alma.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, médico das nossas almas, pela intercessão de Nossa Senhora da Boa Saúde, curai-nos de nossas enfermidades espirituais e conduzi-nos à vossa graça. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '4º Dia', title: 'A confiança na providência divina', content: `<div class="day-specific-content"><p>Nossa Senhora da Boa Saúde ensina-nos a confiar na Providência de Deus em todas as circunstâncias, especialmente nas doenças e dificuldades. Abandonemo-nos nas mãos do Pai celestial.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai providente, pela intercessão de Nossa Senhora da Boa Saúde, ensinai-nos a confiar plenamente em vossa vontade. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '5º Dia', title: 'A cura através da fé', content: `<div class="day-specific-content"><p>Muitos milagres de cura aconteceram por meio da intercessão de Nossa Senhora da Boa Saúde, graças à fé daqueles que recorreram a ela. Peçamos aumento da nossa fé para crer no poder de Deus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que recompensa a fé dos vossos filhos, pela intercessão de Nossa Senhora da Boa Saúde, fortalecei nossa fé e concedei-nos as graças que necessitamos. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '6º Dia', title: 'Oração pelos profissionais de saúde', content: `<div class="day-specific-content"><p>Neste sexto dia, rezamos por todos os médicos, enfermeiros e cuidadores que dedicam suas vidas à cura dos enfermos. Que Nossa Senhora da Boa Saúde os proteja e ilumine seu trabalho.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, abençoai todos os profissionais de saúde e concedei-lhes sabedoria, compaixão e força para servir aos doentes. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '7º Dia', title: 'A paz no sofrimento', content: `<div class="day-specific-content"><p>Quando a cura não chega do modo que esperamos, Nossa Senhora da Boa Saúde nos ensina a encontrar paz no sofrimento, unindo nossas dores às de Jesus na cruz.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que dais sentido ao sofrimento humano, pela intercessão de Nossa Senhora da Boa Saúde, dai-nos paz e resignação na vossa vontade. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '8º Dia', title: 'A Boa Saúde para as famílias', content: `<div class="day-specific-content"><p>Pedimos a Nossa Senhora da Boa Saúde que abençoe todas as famílias, protegendo-as de doenças e mantendo-as unidas no amor e na fé.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que abençoais as famílias cristãs, pela intercessão de Nossa Senhora da Boa Saúde, protegei todos os lares e concedei-lhes saúde e paz. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '9º Dia', title: 'Ação de graças pela saúde recebida', content: `<div class="day-specific-content"><p>No nono dia, rendemos graças a Deus e a Nossa Senhora da Boa Saúde por todas as curas e graças recebidas. Que nossa gratidão se transforme em testemunho de fé para todos.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai bondoso, agradecemos-vos pela saúde e pelas graças recebidas por intercessão de Nossa Senhora da Boa Saúde. Por Cristo nosso Senhor. Amém.</p></div>` }
+        ]
     },
 
     ns_caridade: {
@@ -4860,13 +4872,19 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         novenaTitle: "Novena a N.S. da Caridade",
         description: "Novena em honra a N.S. da Caridade do Cobre, padroeira de Cuba (8 de setembro).",
         image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgplFq6e-qNfH1vZDv_34Uv2KA1gHpEkUNfkHVCpLdETR1Y3DHpxGTbBJCY9tuldoi3a6RyHxxWVpKQBk5lEG-X-KbAz4Nh2VWiJHFkomKErJwSQnhrhRPVMoicifOki8DFA4_3yoN0AHs/s1600/73a74f802b63b43f1002aa113dd417bb.jpg",
-        initialPrayer: "",
-        finalPrayer: "",
-        days: Array.from({ length: 9 }, (_, i) => ({
-            day: `Dia ${i + 1}`,
-            title: `Dia ${i + 1} - N.S. da Caridade`,
-            content: ""
-        }))
+        initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Lembrai-vos, ó piíssima Virgem Maria, que nunca se ouviu dizer que algum daqueles que têm recorrido à vossa proteção, implorado a vossa assistência e reclamado o vosso socorro, fosse por vós desamparado. Animado com igual confiança, a vós recorro, ó Virgem das virgens, minha Mãe. A vós venho e, gemendo sob o peso dos meus pecados, me prostro a vossos pés. Não desprezeis as minhas súplicas, ó Mãe do Verbo de Deus, mas dignai-vos de as ouvir propícia e de me alcançar o que vos rogo. Amém.</p></div></div>`,
+        finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó minha Senhora, ó minha Mãe, eu me ofereço todo a vós, e em prova da minha devoção para convosco, vos consagro neste dia os meus olhos, os meus ouvidos, a minha boca, o meu coração e inteiramente todo o meu ser. E porque assim sou vosso, ó incomparável Mãe, guardai-me e defendei-me como coisa e propriedade vossa. Ave, Santíssima Virgem Maria da Caridade, Padroeira, Advogada e Mãe! Concedei-nos o favor que vos pedimos nesta novena, se for para a glória de Deus, honra vossa e bem de nossas almas. Amém.</p></div></div>`,
+        days: [
+          { day: '1º Dia', title: 'A Caridade de Maria', content: `<div class="day-specific-content"><p>Nossa Senhora da Caridade, vós fostes a Mãe cheia de caridade que cuidou de Jesus e o acompanhou em sua missão. Ensinai-nos a viver a caridade cristã no dia a dia.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos ensinastes a amar ao próximo por meio de Maria, concedei-nos, por sua intercessão, um coração caridoso e generoso. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '2º Dia', title: 'Padroeira de Cuba', content: `<div class="day-specific-content"><p>Nossa Senhora da Caridade do Cobre é a padroeira de Cuba, símbolo de esperança e unidade para o povo cubano. Peçamos sua intercessão por todos os cubanos e por suas necessidades.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que destes a Cuba a Nossa Senhora da Caridade como padroeira, abençoai esse povo e concedei-lhe paz e prosperidade. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '3º Dia', title: 'A presença de Maria nos momentos difíceis', content: `<div class="day-specific-content"><p>Maria está sempre presente nos momentos de dificuldade e sofrimento, como esteve ao pé da cruz. Peçamos que ela nos acompanhe em nossas provações e nos dê força para superá-las.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso consolo nas tribulações, pela intercessão de Nossa Senhora da Caridade, dai-nos força e esperança nas provações. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '4º Dia', title: 'O amor maternal de Maria', content: `<div class="day-specific-content"><p>Nossa Senhora da Caridade nos ensina o amor maternal de Maria por todos os seus filhos. Que esse amor nos envolva e nos conduza sempre a Jesus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes Maria como Mãe, concedei que, por sua intercessão, experimentemos vosso amor maternal em nossas vidas. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '5º Dia', title: 'A caridade em ação', content: `<div class="day-specific-content"><p>A caridade não é apenas sentimento, é ação. Peçamos a Nossa Senhora da Caridade que nos inspire a praticar obras de misericórdia e a ajudar quem precisa.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que sois caridade, pela intercessão de Nossa Senhora da Caridade, movi nossos corações a praticar a caridade concreta com os necessitados. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '6º Dia', title: 'A unidade na fé', content: `<div class="day-specific-content"><p>Nossa Senhora da Caridade é símbolo de unidade para seu povo. Peçamos que ela interceda pela unidade de todas as famílias e nações no amor de Cristo.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que desejais a unidade de todos os vossos filhos, pela intercessão de Nossa Senhora da Caridade, unei-nos em vosso amor e paz. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '7º Dia', title: 'A proteção de Maria', content: `<div class="day-specific-content"><p>Recorremos a Nossa Senhora da Caridade como nossa protetora. Peçamos que ela nos proteja de todo mal espiritual e físico e nos guarde sob seu manto.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso protetor e defensor, pela intercessão de Nossa Senhora da Caridade, guardai-nos de todo mal e concedei-nos a vossa paz. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '8º Dia', title: 'A esperança nos momentos de necessidade', content: `<div class="day-specific-content"><p>Nossa Senhora da Caridade traz esperança aos necessitados e desamparados. Peçamos sua intercessão por todos que passam por necessidades materiais e espirituais.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nossa esperança, pela intercessão de Nossa Senhora da Caridade, dai-nos confiança em vossa providência e sustenti-nos na necessidade. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '9º Dia', title: 'Ação de graças a Nossa Senhora da Caridade', content: `<div class="day-specific-content"><p>No nono dia, rendemos graças a Deus e a Nossa Senhora da Caridade por todas as graças recebidas. Que nossa vida seja um testemunho de agradecimento e de amor a Maria.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai bondoso, agradecemos-vos por todas as graças recebidas por intercessão de Nossa Senhora da Caridade. Por Cristo nosso Senhor. Amém.</p></div>` }
+        ]
     },
 
     exaltacao_santa_cruz: {
@@ -5174,12 +5192,12 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
             {
                 day: "1º Dia",
                 title: "Primeiro dia — Pela caridade perfeita",
-                content: `<div class="day-specific-content"><div class="p-4 bg-primary/10 rounded-xl border border-primary/20 my-2"><h4 class="font-bold text-sm text-primary mb-1">Intenção do 1º Dia</h4><p class="text-sm leading-relaxed">Para que o Senhor nos torne dignos de sermos abrasados de uma perfeita caridade.</p></div></div>`
+                content: `<div class="day-specific-content"><div class="p-4 bg-primary/10 rounded-xl border border-primary/20 my-2"><h4 class="font-bold text-sm text-primary mb-1">Intenção do 1º Dia</h4><p class="text-sm leading-relaxed">Para que o Senhor nos torne dignos de sermos abrasados de uma perfeita caridade e do amor de Deus e do próximo, imitando o nosso Santo Anjo da Guarda em sua ardente caridade e dedicação total ao serviço do Senhor e à nossa salvação eterna. Amém.</p></div></div>`
             },
             {
                 day: "2º Dia",
                 title: "Segundo dia — Pela fuga do pecado e perfeição cristã",
-                content: `<div class="day-specific-content"><div class="p-4 bg-primary/10 rounded-xl border border-primary/20 my-2"><h4 class="font-bold text-sm text-primary mb-1">Intenção do 2º Dia</h4><p class="text-sm leading-relaxed">Para que o Senhor nos conceda a graça de fugirmos do pecado e procurarmos sempre a perfeição cristã.</p></div></div>`
+                content: `<div class="day-specific-content"><div class="p-4 bg-primary/10 rounded-xl border border-primary/20 my-2"><h4 class="font-bold text-sm text-primary mb-1">Intenção do 2º Dia</h4><p class="text-sm leading-relaxed">Para que o Senhor nos conceda a graça de fugirmos do pecado e procurarmos sempre a perfeição cristã, caminhando na luz da verdade e guardando-nos de toda tentação e cilada do inimigo, sob a proteção e a guia de nosso Santo Anjo da Guarda. Amém.</p></div></div>`
             },
             {
                 day: "3º Dia",
@@ -5914,52 +5932,148 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         novenaTitle: "Novena a N.S. de Luján",
         description: "Peça a intercessão da Padroeira da Argentina para suas necessidades.",
         image: "https://i.postimg.cc/vHkDVXnq/ns-lujan.png",
-        initialPrayer: "",
-        finalPrayer: "",
-        days: Array.from({ length: 9 }, (_, i) => ({
-            day: `Dia ${i + 1}`,
-            title: `Dia ${i + 1} - N.S. de Luján`,
-            content: ""
-        }))
+        initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Virgem de Luján, Mãe dos peregrinos e dos que caminham com fé, vós que quisestes permanecer conosco em vosso santuário para serdes nosso amparo e consolo, acolhei nossas súplicas nesta novena e apresentai-as ao vosso Filho Jesus Cristo. Amém.</p></div></div>`,
+        finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Mãezinha de Luján, que acompanhais o nosso caminhar, cuidai das nossas famílias, fortalecei a nossa fé e alcançai-nos de Deus as graças que hoje humildemente vos imploramos. Amém.</p></div></div>`,
+        days: [
+          { day: '1º Dia', title: 'Nossa Senhora de Luján, Mãe e Protetora', content: `<div class="day-specific-content"><p>Nossa Senhora de Luján, vós fostes escolhida por Deus para ser Mãe de nosso Salvador e nossa Mãe espiritual. Acolhei-nos sob vosso manto e protegei-nos de todo mal.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes Maria como Mãe e Protetora, concedei que, por sua intercessão, sejamos guardados de todo mal. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '2º Dia', title: 'Padroeira da Argentina', content: `<div class="day-specific-content"><p>Nossa Senhora de Luján é a Padroeira da Argentina, símbolo de fé e unidade para seu povo. Peçamos sua intercessão por todas as nações e por seus povos.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que destes a Nossa Senhora de Luján como padroeira, abençoai as nações e concedei-lhes paz e unidade. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '3º Dia', title: 'A fé simples e confiante', content: `<div class="day-specific-content"><p>A história de Nossa Senhora de Luján nos ensina a ter uma fé simples e confiante, como a do camponês que levou sua imagem e viu os milagres acontecerem. Peçamos essa fé.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que recompensa a fé simples e confiante, pela intercessão de Nossa Senhora de Luján, fortalecei nossa fé em vós. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '4º Dia', title: 'A presença de Maria nos momentos de dificuldade', content: `<div class="day-specific-content"><p>Maria está sempre presente nos momentos de dificuldade, como esteve ao pé da cruz. Peçamos que ela nos acompanhe em nossas provações e nos dê força para superá-las.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso consolo nas tribulações, pela intercessão de Nossa Senhora de Luján, dai-nos força e esperança. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '5º Dia', title: 'O amor maternal de Maria', content: `<div class="day-specific-content"><p>Nossa Senhora de Luján nos ensina o amor maternal de Maria por todos os seus filhos. Que esse amor nos envolva e nos conduza sempre a Jesus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes Maria como Mãe, concedei que, por sua intercessão, experimentemos vosso amor maternal. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '6º Dia', title: 'A caridade em ação', content: `<div class="day-specific-content"><p>Peçamos a Nossa Senhora de Luján que nos inspire a praticar obras de misericórdia e a ajudar quem precisa, vivendo a caridade cristã no dia a dia.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que sois caridade, pela intercessão de Nossa Senhora de Luján, movi nossos corações a praticar a caridade concreta. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '7º Dia', title: 'A proteção de Maria', content: `<div class="day-specific-content"><p>Recorremos a Nossa Senhora de Luján como nossa protetora. Peçamos que ela nos proteja de todo mal espiritual e físico e nos guarde sob seu manto.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso protetor e defensor, pela intercessão de Nossa Senhora de Luján, guardai-nos de todo mal e concedei-nos a vossa paz. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '8º Dia', title: 'A esperança nos momentos de necessidade', content: `<div class="day-specific-content"><p>Nossa Senhora de Luján traz esperança aos necessitados e desamparados. Peçamos sua intercessão por todos que passam por necessidades materiais e espirituais.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nossa esperança, pela intercessão de Nossa Senhora de Luján, dai-nos confiança em vossa providência. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '9º Dia', title: 'Ação de graças a Nossa Senhora de Luján', content: `<div class="day-specific-content"><p>No nono dia, rendemos graças a Deus e a Nossa Senhora de Luján por todas as graças recebidas. Que nossa vida seja um testemunho de agradecimento e de amor a Maria.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai bondoso, agradecemos-vos por todas as graças recebidas por intercessão de Nossa Senhora de Luján. Por Cristo nosso Senhor. Amém.</p></div>` }
+        ]
     },
     nossa_senhora_itati: {
         saintName: "N.S. de Itatí",
         novenaTitle: "Novena a N.S. de Itatí",
         description: "Novena em honra à Virgem de Itatí, Rainha do Rio Paraná.",
         image: "https://i.postimg.cc/3x1ChPVZ/ns-itati.png",
-        initialPrayer: "",
-        finalPrayer: "",
-        days: Array.from({ length: 9 }, (_, i) => ({
-            day: `Dia ${i + 1}`,
-            title: `Dia ${i + 1} - N.S. de Itatí`,
-            content: ""
-        }))
+        initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Virgemzinha de Itatí, que sendo a Pura e Imaculada sois também refúgio dos pecadores, nós, vossos filhos, atraídos pelo vosso olhar cheio de bondade e compreensão, vimos oferecer-vos todo o nosso ser e todas as nossas necessidades espirituais e materiais. Pedimo-vos, Mãe, que apresenteis a nossa oferenda e a nossa súplica a Deus Todo-Poderoso, e nos deis uma fé forte para descobrir a presença misericordiosa de vosso Filho Jesus em cada acontecimento da nossa vida. Amém.</p></div></div>`,
+        finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Terníssima Mãe de Deus e dos homens, que sob a invocação de Nossa Senhora de Itatí quisestes ficar entre nós para nos recordar o caminho do céu, acolhei as súplicas de vossos filhos que humildemente recorrem a vós. Guiai os nossos passos, abençoai os nossos lares e sede sempre o nosso refúgio na hora da provação e no momento da nossa morte. Amém.</p></div></div>`,
+        days: [
+          { day: '1º Dia', title: 'Nossa Senhora de Itatí, Mãe e Rainha', content: `<div class="day-specific-content"><p>Nossa Senhora de Itatí, vós fostes escolhida por Deus para ser Mãe do Salvador e nossa Mãe espiritual. Acolhei-nos sob vosso manto e protegei-nos de todo mal.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes Maria como Mãe e Rainha, concedei que, por sua intercessão, sejamos guardados de todo mal. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '2º Dia', title: 'Rainha do Rio Paraná', content: `<div class="day-specific-content"><p>Nossa Senhora de Itatí é venerada como Rainha do Rio Paraná, símbolo de fé e proteção para os povos das margens do rio. Peçamos sua intercessão por todas as regiões e povos.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que destes a Nossa Senhora de Itatí como Rainha e Protetora, abençoai todas as regiões e concedei-lhes paz e proteção. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '3º Dia', title: 'A fé simples e confiante', content: `<div class="day-specific-content"><p>A história de Nossa Senhora de Itatí nos ensina a ter uma fé simples e confiante, acreditando nos milagres e na graça de Deus. Peçamos essa fé.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que recompensa a fé simples e confiante, pela intercessão de Nossa Senhora de Itatí, fortalecei nossa fé em vós. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '4º Dia', title: 'A presença de Maria nos momentos de dificuldade', content: `<div class="day-specific-content"><p>Maria está sempre presente nos momentos de dificuldade, como esteve ao pé da cruz. Peçamos que ela nos acompanhe em nossas provações e nos dê força para superá-las.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso consolo nas tribulações, pela intercessão de Nossa Senhora de Itatí, dai-nos força e esperança. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '5º Dia', title: 'O amor maternal de Maria', content: `<div class="day-specific-content"><p>Nossa Senhora de Itatí nos ensina o amor maternal de Maria por todos os seus filhos. Que esse amor nos envolva e nos conduza sempre a Jesus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos destes Maria como Mãe, concedei que, por sua intercessão, experimentemos vosso amor maternal. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '6º Dia', title: 'A caridade em ação', content: `<div class="day-specific-content"><p>Peçamos a Nossa Senhora de Itatí que nos inspire a praticar obras de misericórdia e a ajudar quem precisa, vivendo a caridade cristã no dia a dia.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que sois caridade, pela intercessão de Nossa Senhora de Itatí, movi nossos corações a praticar a caridade concreta. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '7º Dia', title: 'A proteção de Maria', content: `<div class="day-specific-content"><p>Recorremos a Nossa Senhora de Itatí como nossa protetora. Peçamos que ela nos proteja de todo mal espiritual e físico e nos guarde sob seu manto.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso protetor e defensor, pela intercessão de Nossa Senhora de Itatí, guardai-nos de todo mal e concedei-nos a vossa paz. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '8º Dia', title: 'A esperança nos momentos de necessidade', content: `<div class="day-specific-content"><p>Nossa Senhora de Itatí traz esperança aos necessitados e desamparados. Peçamos sua intercessão por todos que passam por necessidades materiais e espirituais.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nossa esperança, pela intercessão de Nossa Senhora de Itatí, dai-nos confiança em vossa providência. Por Cristo nosso Senhor. Amém.</p></div>` },
+          { day: '9º Dia', title: 'Ação de graças a Nossa Senhora de Itatí', content: `<div class="day-specific-content"><p>No nono dia, rendemos graças a Deus e a Nossa Senhora de Itatí por todas as graças recebidas. Que nossa vida seja um testemunho de agradecimento e de amor a Maria.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai bondoso, agradecemos-vos por todas as graças recebidas por intercessão de Nossa Senhora de Itatí. Por Cristo nosso Senhor. Amém.</p></div>` }
+        ]
     },
     nossa_senhora_copacabana: {
         saintName: "N.S. de Copacabana",
         novenaTitle: "Novena a N.S. de Copacabana",
-        description: "Peça o auxílio da Rainha da Bolívia e das Américas.",
+        description: "Novena tradicional em honra a Nossa Senhora de Copacabana, Rainha da Bolívia e Padroeira dos navegantes, pelo auxílio nas aflições e proteção das famílias.",
         image: "https://i.postimg.cc/MKNXQtRp/ns-copacabana.png",
-        initialPrayer: "",
-        finalPrayer: "",
-        days: Array.from({ length: 9 }, (_, i) => ({
-            day: `Dia ${i + 1}`,
-            title: `Dia ${i + 1} - N.S. de Copacabana`,
-            content: ""
-        }))
+        initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração para todos os dias</h4><p class="font-semibold italic mb-3">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Ó Virgem puríssima, Imaculada Maria, Rainha milagrosa de Copacabana! A minha alma recorre a Vós como ao seu consolo nas maiores aflições. Confiado na Vossa bondade maternal, venho prostrar-me aos Vossos pés para suplicar-Vos que me alcanceis a graça de que tanto necessito nesta novena, se for para a glória de Deus e bem da minha alma. Amém.</p></div></div></div>`,
+        finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 1 Pai-Nosso, 3 Ave-Marias e 1 Glória ao Pai.</div><p class="text-center font-bold text-primary mt-2">Nossa Senhora de Copacabana, rogai por nós!</p></div></div>`,
+        days: [
+            {
+                day: "1º Dia",
+                title: "1º Dia — Fé e Humildade de Francisco Tito Yupanqui",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Ó Virgem de Copacabana, que aceitastes com ternura a humilde escultura talhada por Francisco Tito Yupanqui às margens do Lago Titicaca, ensinai-nos a oferecer a Deus o trabalho de nossas mãos com fé e perseverança, mesmo diante das incompreensões.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "2º Dia",
+                title: "2º Dia — Esperança nos Momentos de Prova",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Ó Mãe de Copacabana, estrela luminosa nas tempestades da vida, fortalecei a nossa esperança quando o desânimo ou a tristeza baterem à nossa porta, guiando-nos sempre ao porto seguro do Coração de Jesus.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "3º Dia",
+                title: "3º Dia — Caridade e Unidade nas Famílias",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Rainha da Bolívia e das Américas, derramai o bálsamo da concórdia e do perdão sobre os nossos lares. Protegei os pais, os filhos e os idosos, para que nossas casas sejam verdadeiras igrejas domésticas.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "4º Dia",
+                title: "4º Dia — Proteção aos Viajantes e Navegantes",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Virgem do Lago, padroeira dos navegantes e viajantes, estendei o Vosso manto protetor sobre todos os que cruzam estradas, rios e mares em busca do sustento e do encontro com os seus.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "5º Dia",
+                title: "5º Dia — Saúde do Corpo e da Alma",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Nossa Senhora de Copacabana, que tantos milagres de cura tendes alcançado aos peregrinos que Vos visitam com fé, olhai com misericórdia pelos enfermos e concedei-nos saúde espiritual e corporal.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "6º Dia",
+                title: "6º Dia — Pureza de Coração",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Ó Virgem Imaculada, templo puríssimo do Espírito Santo, purificai os nossos pensamentos, palavras e ações, para que possamos amar a Deus com um coração reto e sincero.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "7º Dia",
+                title: "7º Dia — Amparo aos Pobres e Aflitos",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Mãe amorosa dos humildes, socorrei os desempregados, os que passam fome e os que sofrem injustiças. Despertai em nós a generosidade para partilhar com os mais necessitados.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "8º Dia",
+                title: "8º Dia — Amor à Igreja e aos Sacerdotes",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Mãe da Igreja, abençoai o Santo Padre, os bispos, sacerdotes e missionários que anunciam o Evangelho nas cidades e nos campos, sustentando-os na fidelidade e na alegria.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "9º Dia",
+                title: "9º Dia — Perseverança Final e Paz Eterna",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Ó Virgem e Senhora de Copacabana, velai por nós noite e dia e assisti-nos na hora da nossa morte, para que, livres de todo perigo, alcancemos a felicidade eterna ao lado de Vosso Filho Jesus. Amém.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            }
+        ]
     },
     nossa_senhora_rosario_san_nicolas: {
         saintName: "N.S. do Rosário de San Nicolás",
         novenaTitle: "Novena a N.S. do Rosário de San Nicolás",
-        description: "Novena em honra às aparições de Maria em San Nicolás de los Arroyos.",
+        description: "Novena em honra às aparições de Maria do Rosário em San Nicolás de los Arroyos (Argentina), pedindo conversão, fé e paz através do Santo Rosário.",
         image: "https://i.postimg.cc/NfTp3CQV/ns-rosario-san-nicolas.png",
-        initialPrayer: "",
-        finalPrayer: "",
-        days: Array.from({ length: 9 }, (_, i) => ({
-            day: `Dia ${i + 1}`,
-            title: `Dia ${i + 1} - N.S. de San Nicolás`,
-            content: ""
-        }))
+        initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial para todos os dias</h4><p class="font-semibold italic mb-3">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Santíssima Virgem Maria do Rosário de San Nicolás, Mãe de Jesus e nossa Mãe, vós que viestes ao encontro dos Vossos filhos para nos chamar à oração, à penitência e à conversão do coração: acolhei a nossa súplica nesta novena e conduzi-nos sempre à vontade do Vosso Divino Filho. Amém.</p></div></div></div>`,
+        finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 1 Pai-Nosso, 3 Ave-Marias (ou 1 mistério do Terço) e 1 Glória ao Pai.</div><p class="text-center font-bold text-primary mt-2">Maria do Rosário de San Nicolás, rogai por nós!</p></div></div>`,
+        days: [
+            {
+                day: "1º Dia",
+                title: "1º Dia — Chamado à Oração do Santo Rosário",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Maria do Rosário de San Nicolás, que nos recordastes ser o Santo Rosário a arma mais poderosa contra o mal e o caminho de paz para as almas, ensinai-nos a rezá-lo todos os dias com fé, atenção e amor filial.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "2º Dia",
+                title: "2º Dia — Conversão do Coração",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Mãe de Misericórdia, despertai em nós um sincero arrependimento dos nossos pecados e o desejo firme de mudar de vida, buscando o sacramento da Reconciliação e a graça de Deus.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "3º Dia",
+                title: "3º Dia — Amor à Sagrada Eucaristia",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Senhora de San Nicolás, que sempre nos apontais o Vosso Filho Jesus presente na Eucaristia, aumentai a nossa reverência e o nosso amor pela Santa Missa e pela Adoração ao Santíssimo Sacramento.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "4º Dia",
+                title: "4º Dia — Escuta da Palavra de Deus",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Virgem fiel que meditáveis todas as coisas no coração, dai-nos o hábito diário de ler e meditar as Sagradas Escrituras para que a Palavra de Deus ilumine as nossas decisões.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "5º Dia",
+                title: "5º Dia — Proteção das Famílias e dos Jovens",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Rainha da Família, guardai os esposos na fidelidade, os pais na sabedoria e os jovens na pureza e na esperança cristã, livrando os nossos lares de toda divisão.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "6º Dia",
+                title: "6º Dia — Consolo aos Enfermos e Aflitos",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Saúde dos enfermos e Consoladora dos aflitos, estendei as Vossas mãos maternais sobre os doentes do corpo e da alma, dando-lhes alívio, paciência e confiança em Deus.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "7º Dia",
+                title: "7º Dia — Humildade e Abandono em Deus",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Serva do Senhor, ensinai-nos a pronunciar convosco o "Faça-se" nas horas alegres e nas horas difíceis, confiando plenamente na Providência do Pai.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "8º Dia",
+                title: "8º Dia — Paz no Mundo e nas Nações",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Rainha da Paz, intercedei pelo fim das guerras, da violência e do ódio entre os povos, para que reine a justiça e a fraternidade de Cristo em toda a terra.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            },
+            {
+                day: "9º Dia",
+                title: "9º Dia — Consagração ao Imaculado Coração",
+                content: `<div class="day-specific-content"><div class="prayer-block"><p>Ó Maria do Rosário de San Nicolás, consagramos hoje a nossa vida, a nossa família e as nossas intenções ao Vosso Imaculado Coração. Alcançai-nos a graça pedida nesta novena e a perseverança final. Amém.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular)</p></div></div>`
+            }
+        ]
     },
 
     sao_bento: {
