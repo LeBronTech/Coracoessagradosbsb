@@ -1,0 +1,17 @@
+{
+  "name": "Corações Sagrados - Novenas",
+  "short_name": "Corações Sagrados",
+  "description": "Um local centralizado e elegante para os fiéis rezarem diversas novenas católicas e acompanharem o Santo do Dia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ede4d8",
+  "theme_color": "#ede4d8",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

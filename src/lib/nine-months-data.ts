@@ -36,7 +36,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "A semente da Salvação lançada na terra puríssima de Nazaré",
     reflexao: "O Arcanjo Gabriel desce à humilde Nazaré. O Céu e a Terra aguardam em silêncio a resposta da Virgem. Com o seu 'Sim' corajoso e livre, a Segunda Pessoa da Santíssima Trindade torna-se carne em seu ventre. Neste primeiro mês, contemplemos o milagre silencioso do início da vida de Jesus e peçamos a graça de sermos dóceis à vontade de Deus em nossos dias.",
     oracaoDoMes: "Ó Maria, Virgem do 'Fiat', ensinai-me a dizer sim aos planos de Deus, mesmo quando não compreendo todos os caminhos. Guardai no meu coração a semente da fé viva e protegei todas as vidas humanas desde o primeiro instante de sua concepção.",
-    imagemUrl: "https://i.postimg.cc/rsh03kKj/ns-anunciacao.jpg"
+    imagemUrl: "/images/santos/ext_7c63ada700e2.jpg"
   },
   {
     numero: 2,
@@ -72,7 +72,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "A luz que dissipa o mutismo de Zacarias e gera alegria",
     reflexao: "Maria permaneceu cerca de três meses auxiliando Isabel nas tarefas mais simples e humildes do lar. Quando João Batista nasceu, Zacarias recuperou a fala e bendisse ao Senhor. O terceiro mês da gestação ensina a beleza da perseverança no bem: a caridade santa não se cansa rapidamente, mas sabe permanecer com paciência nos momentos de maior fragilidade.",
     oracaoDoMes: "Ó Mãe de Amor e Paciência, que permanecestes ao lado de Isabel até o nascimento de João, concedei-me a virtude da fidelidade nas pequenas coisas. Afastai do meu lar toda murmuração e enchei a minha família com o louvor e a gratidão a Deus.",
-    imagemUrl: "https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg"
+    imagemUrl: "/images/santos/ext_387c112b17d3.jpg"
   },
   {
     numero: 4,
@@ -90,7 +90,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "O crisol da provação antes do consolo celestial",
     reflexao: "Ao regressar a Nazaré, a gravidez de Maria torna-se visível. Ela não procura se justificar perante José nem perante as leis dos homens; ela guarda o segredo divino em silêncio santo e confia que Deus cuidará de tudo. E o Senhor envia em sonhos o anjo a São José, confirmando a honra puríssima de Maria e inaugurando a Sagrada Família de Nazaré.",
     oracaoDoMes: "Virgem Silenciosa e Justo São José, protegei os casais e as famílias em tempos de incompreensão e dúvida. Ensinai-me a calar o meu orgulho nas ofensas e a esperar com serenidade a intervenção salvífica da Providência Divina.",
-    imagemUrl: "https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg"
+    imagemUrl: "/images/santos/ext_387c112b17d3.jpg"
   },
   {
     numero: 5,
@@ -108,7 +108,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "O pulsar do Sagrado Coração de Jesus dentro do Coração Imaculado",
     reflexao: "No quinto mês, a Mãe Santíssima sente com emoção inefável os primeiros movimentos do Menino Jesus em seu seio. Cada pulsar do Salvador é um ato de redenção e amor pelos homens. A casa de Nazaré torna-se um paraíso na terra: Jesus no sacrário do ventre de Maria, e São José em adoração silenciosa diante do maior mistério do universo.",
     oracaoDoMes: "Ó Maria, Sacrário Vivo do Deus Altíssimo, fazei do meu pobre coração uma morada digna para Jesus. Que nos meus trabalhos e deveres de cada dia, eu saiba manter os olhos fixos na presença de Deus, adorando-O no silêncio da minha alma.",
-    imagemUrl: "https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg"
+    imagemUrl: "/images/santos/ext_387c112b17d3.jpg"
   },
   {
     numero: 6,
@@ -126,7 +126,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "O lírio que floresce no jardim fechado de Deus",
     reflexao: "No sexto mês de gravidez, o recolhimento de Maria atinge píncaros de sublimidade mística. Ela conversa intimamente com o Verbo Encarnado que carrega dentro de si. Maria nos ensina que a vida interior é a alma de todo apostolado: sem oração contemplativa, nossas ações tornam-se barulho vazio. Que saibamos guardar momentos preciosos de conversa a sós com Cristo.",
     oracaoDoMes: "Mãe Puríssima e Contemplativa, purificai a minha mente de tantas distrações fúteis e ruídos do mundo. Ajudai-me a amar o silêncio santo e a meditar diariamente a Palavra de Deus, para que minhas ações reflitam a luz do vosso Filho.",
-    imagemUrl: "https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg"
+    imagemUrl: "/images/santos/ext_387c112b17d3.jpg"
   },
   {
     numero: 7,
@@ -144,7 +144,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "Os panos brancos tecidos com fios de amor e santidade",
     reflexao: "No sétimo mês, Maria e José preparam com carinho indizível os paninhos e cueiros para acolher o Menino Deus. Cada ponto de costura, cada fibra de tecido é uma oração bordada com ternura. Este mês nos convida a preparar a nossa alma para receber a graça: que vestes espirituais estamos preparando para o Senhor? Revistamo-nos de caridade, perdão e oração fervorosa.",
     oracaoDoMes: "Querida Mãe do Bom Parto, que preparastes com tanta doçura o enxoval do Vosso Filho Divino, costurai na minha alma as vestes brancas da graça e da inocência. Livrai-me da tibieza espiritual e dai-me zelo santo para com as coisas de Deus.",
-    imagemUrl: "https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg"
+    imagemUrl: "/images/santos/ext_387c112b17d3.jpg"
   },
   {
     numero: 8,
@@ -162,7 +162,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "A jornada árdua cumprindo as profecias de Miqueias",
     reflexao: "Quando a gestação chegava ao oitavo mês, surge a notícia do recenseamento civil ordenado por Roma. José e Maria, em estágio avançado de gravidez, precisam empreender uma viagem de quase 150 km a pé e sobre um burrico, de Nazaré até Belém da Judeia. Eles não protestam nem perdem a paz: reconhecem que, através dos acontecimentos humanos, a profecia de Miqueias 5,2 ('E tu, Belém, de ti sairá o Governador') estava se cumprindo.",
     oracaoDoMes: "Nossa Senhora do Caminho, fortaleza dos peregrinos, concedei-me coragem nas travessias difíceis da minha vida. Quando os planos humanos desabarem e as dores baterem à minha porta, ajudai-me a crer que Deus está conduzindo tudo para o bem dos que O amam.",
-    imagemUrl: "https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg"
+    imagemUrl: "/images/santos/ext_387c112b17d3.jpg"
   },
   {
     numero: 9,
@@ -180,7 +180,7 @@ export const PREGNANCY_MONTHS: PregnancyMonthInfo[] = [
     simbolismo: "A Luz do Mundo que nasce na noite escura do mundo",
     reflexao: "Chegando a Belém, todas as portas se fecharam: 'Não há lugar para vós'. Sem amargura, São José conduz a Virgem Maria a uma pobre gruta de pastores. E ali, na Noite Santa, sem dores de parto, o Salvador do Mundo nasce! O Céu se abre em cantos de anjos: 'Glória a Deus nas alturas e paz na terra aos homens de boa vontade!'. Concluímos os nove meses com Maria adorando o Menino Deus deitado no presépio do nosso coração.",
     oracaoDoMes: "Ó Menino Jesus, Emanuel, Deus Conosco, acolhido nos braços santíssimos da Virgem Maria e de São José: eis aqui o meu coração! Abro todas as portas da minha vida para que Vós possais nascer em mim. Fazei de mim um instrumento da vossa paz e do vosso amor. Amém!",
-    imagemUrl: "https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg"
+    imagemUrl: "/images/santos/ext_387c112b17d3.jpg"
   }
 ];
 

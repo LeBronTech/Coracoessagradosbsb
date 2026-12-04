@@ -23,7 +23,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. de Lourdes",
         novenaTitle: "Novena a N.S. de Lourdes",
         description: "Novena em preparação à festa de N.S. de Lourdes (11 de fevereiro).",
-        image: "https://i.postimg.cc/RF4W0Ftw/ns-lourdes.jpg",
+        image: "/images/santos/ext_406c686c3b4c.jpg",
         initialPrayer: "Rezar a oração inicial para todos os dias.",
         finalPrayer: "Oh, Deus eterno e compassivo, concedei-nos a graça de viver santa e cristãmente, venerando a Virgem Santíssima de Lourdes, para que sejamos dignos de sua intercessão na vida e na hora da morte. Por Cristo nosso Senhor. Amém.\n\n**Oração Final (Debaixo de vosso amparo)**\nDebaixo de vosso amparo, acolhemo-nos, Santa Mãe de Deus. Não desprezeis nossas súplicas nas necessidades, mas sim livrai-nos de todos os perigos.\n\nOh, sempre Virgem gloriosa e bendita!\n\nV. Rogai por nós, Oh, Virgem de Lourdes!\n\nR. Para que sejamos dignos das promessas de Jesus Cristo.",
         days: [
@@ -191,7 +191,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Casimiro",
         novenaTitle: "Novena a São Casimiro",
         description: "Novena em honra a São Casimiro, príncipe da Polônia e modelo de pureza. Reza-se de 24 de fevereiro a 3 de março, preparando a festa de 4 de março.",
-        image: "https://i.postimg.cc/8zRMHqTg/sao-casimiro-alt.png",
+        image: "/images/santos/ext_7735cb4e8d49.png",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Sinal da Cruz</h4><h4 class="section-title mt-4">Oração Inicial</h4><p>Ó Deus, que destes a São Casimiro o dom da santidade e o zelo pela salvação das almas, concedei-nos, por sua intercessão, a graça de viver segundo o Vosso Santo Evangelho. Que ele, que foi um exemplo de pureza, devoção e amor aos pobres, nos inspire a buscar a santidade em nossa vida.</p><p class="mt-4 italic">Neste momento, apresento a Vós, Senhor, as minhas intenções particulares: (faça aqui o seu pedido ou coloque suas intenções).</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó Deus, que fizestes de São Casimiro um modelo de pureza, devoção e amor aos pobres, concedei-nos, por sua intercessão, a graça de viver segundo o Vosso Santo Evangelho. Que ele, que tanto amou a Eucaristia e a Virgem Maria, nos inspire a buscar sempre a santidade e a renovação de nossas vidas.</p><p class="mt-4">Lembrai-Vos, Senhor, das minhas intenções que Vos apresentei nesta novena, e concedei-me as graças que Vos peço, se forem para a Vossa maior glória e o bem da minha alma. Por Cristo, Nosso Senhor. Amém.</p><p class="mt-4 font-semibold">Sinal da Cruz</p></div>`,
         days: [
@@ -247,7 +247,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Gabriel das Dores",
         novenaTitle: "Novena a São Gabriel de N.S. das Dores",
         description: "Jovem passionista, modelo de obediência, desprendimento e amor à Paixão de Cristo. Intercessor da juventude. Reza-se de 18 a 26 de fevereiro, preparando a festa de 27 de fevereiro.",
-        image: "https://i.postimg.cc/qvV22kVL/sao-gabriel-dores.jpg",
+        image: "/images/santos/ext_496b5174be05.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Preparatória (todos os dias)</h4><p>Ó soberano Senhor e santificador das almas, prostrados ante a vossa infinita majestade, louvamos e bendizemos a incomparável grandeza e liberalidade com que elevastes São Gabriel ao supremo grau da perfeição, por meio de um amor fervorosíssimo à Rainha dos Mártires. Pelos méritos deste amantíssimo servo de Maria, pela glória de tão excelsa Senhora e de São Gabriel, imploramos a graça particular que por este exercício esperamos obter <em>(pedir a graça)</em> e principalmente a de imitarmos este admirável Santo, a fim de podermos conquistar a sua graça na terra e sua glória por toda eternidade. Amém.</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Senhor, muitas vezes temos com os nossos pecados merecido a morte do pecador em vez da do justo, mas confiando na vossa infinita misericórdia, na vossa Paixão e Morte, nas dores de Maria, nos méritos de São Gabriel, imploramos misericórdia e perdão, agora mas principalmente na hora da nossa morte para gozarmos, eternamente, com São Gabriel, a glória que nos merecestes. Amém.</p><p class="mt-4 font-semibold">São Gabriel das Dores, rogai por nós!</p></div>`,
         days: [
@@ -303,7 +303,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São João de Deus",
         novenaTitle: "Novena a São João de Deus",
         description: "Confessor, Fundador da Ordem Hospitaleira, Padroeiro dos doentes, dos enfermeiros e dos hospitais. Reza-se de 27 de fevereiro a 7 de março, preparando a festa de 8 de março.",
-        image: "https://i.postimg.cc/JzVjj1VN/sao-joao-de-deus.jpg",
+        image: "/images/santos/ext_c2e638ee3d41.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial (todos os dias)</h4><p>Pelo sinal da Santa Cruz, livrai-me Deus nosso Senhor, dos nossos inimigos.</p><p>Em nome do Pai e do Filho e do Espírito Santo. Amém.</p><h5 class="font-semibold mt-4">Ato de Contrição</h5><p>Senhor meu, Jesus Cristo, Deus e homem verdadeiro, Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o meu coração, de Vos ter ofendido; pesa-me, também, de ter perdido o Céu e merecido o Inferno; e proponho-me firmemente, ajudado com o auxílio da vossa divina graça, emendar-me e nunca mais Vos tornar a ofender. Espero alcançar o perdão de minhas culpas pela vossa infinita misericórdia. Amém.</p><h5 class="font-semibold mt-4">Oração a São João de Deus</h5><p>A ti me dirijo, São João de Deus, Padroeiro dos Bombeiros. Tu que partilhaste os sofrimentos dos outros e que agora estás junto ao Salvador para intercederes por nós.</p><p class="mt-4">Senhor, nosso Pai, quantos males atingem a humanidade, quantos são os desvalidos que sofrem, são tão desprezados e muitos até excluídos. Perdoa nossa omissão, nossa falta de sensibilidade, nossa ignorância por separarmos os sofridos de vós.</p><p class="mt-4">Sabemos que a falta de amor agrava muitas doenças e acidentes, por isso pedimos, pelos méritos de São João de Deus, o dom da compaixão, da paciência para com os necessitados e, acima de tudo, que tenhamos um grande amor por eles.</p><p class="mt-4">Peço que me acompanhes sempre, São João de Deus, para que me lembre de pôr Deus no centro da minha vida, todos os dias.</p><p class="mt-4 font-semibold">São João de Deus, rogai por nós.<br/>São José, pai protetor, rogai por nós.<br/>Maria, Consoladora dos Aflitos, rogai por nós. Amém.</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Senhor, que inflamastes São João de Deus no fogo da caridade – para que fosse na terra o Apóstolo dos pecadores, Socorro dos pobres e Saúde dos doentes – no céu o constituístes Alívio dos que sofrem e Padroeiro dos bombeiros.</p><p class="mt-4">Concedei-nos, por sua intercessão, a graça que neste momento vos pedimos <em>(pedir a graça)</em>, prometendo imitá-lo nas suas virtudes, na santidade, na construção do Vosso Reino de Paz, Justiça, Amor e Misericórdia. Por nosso Senhor Jesus Cristo Vosso Filho na unidade do Espírito Santo. Amém.</p><p class="mt-6 font-bold text-white text-lg tracking-wide uppercase">Pai Nosso, Ave Maria e Glória ao Pai.</p><p>Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p><p class="mt-4 font-semibold">São João de Deus, rogai por nós!</p></div>`,
         days: [
@@ -360,7 +360,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Patrício",
         novenaTitle: "Novena a São Patrício",
         description: "Novena em honra a São Patrício, apóstolo da Irlanda. Reza-se de 8 a 16 de março, preparando a festa de 17 de março.",
-        image: "https://i.pinimg.com/1200x/de/2b/43/de2b43f9bae8de756f6c18660e63f48a.jpg",
+        image: "/images/santos/ext_6dcce7639eb9.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Apresentação</h4><p>Patrício da Irlanda, Apóstolo da Irlanda ou Saint Patrick (em inglês: Patrick; em latim: Patricius) (Banwen - 17 de março de 493, Irlanda), foi um missionário cristão, depois bispo e santo padroeiro da Irlanda, juntamente com Santa Brígida de Kildare e São Columba.</p><p>Quando tinha dezesseis anos foi capturado e vendido como escravo para a Irlanda (piratas pagãos irlandeses), de onde escapou e retornou à casa de sua família seis anos mais tarde, iniciando então sua vida religiosa. Posteriormente retornou à ilha de onde fugira para pregar o evangelho. Quando voltou para sua terra natal, Patrício sonhou com as crianças irlandesas implorando para que ele levasse a elas o evangelho. "Imploramos que você venha e caminhe entre nós uma vez mais". Como achava que não tinha a compreensão adequada da fé, Patrício voltou para a França a fim de estudar em um mosteiro. Por volta do ano 432, ele voltou à Irlanda.</p><p>Para explicar como a Santíssima Trindade era três e um ao mesmo tempo utilizava o trevo de três folhas, tornando-se parte da cultura Irlandesa. Foi incentivador do sacramento de confissão particular, tal como conhecemos hoje, visto que antes o mesmo era realizado de forma pública. Um século mais tarde essa prática se propagou na Europa.</p></div>`,
         finalPrayer: `<div class="prayer-block"><p class="font-semibold">Rogai por nós, ó glorioso São Patrício e interceda por nós na intenção que vos apresento nesta Novena.</p><p class="mt-4 font-semibold">Pai Nosso…<br/>Ave Maria…<br/>Glória ao Pai…</p></div>`,
         days: [
@@ -429,7 +429,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Vicente Ferrer",
         novenaTitle: "Novena de São Vicente Ferrer",
         description: "Novena em honra a São Vicente Ferrer, religioso dominicano aclamado como 'Anjo do Apocalipse'. Festa: 5 de abril.",
-        image: "https://i.pinimg.com/736x/e9/43/97/e943975488f8321ecfebee550dd3435c.jpg",
+        image: "/images/santos/ext_42bc7e2cd3ce.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Ato de Contrição</h4>
             <p>Meu Senhor Jesus Cristo, Deus e homem verdadeiro, meu Criador e Redentor, em cujos mistérios de fé creio; de quem espero, por vossa misericórdia e pelos méritos infinitos de vossa Paixão e Morte, ser eternamente feliz; a quem amo sobre todas as coisas, mais do que à minha própria vida: pesa-me, meu Deus, de vos ter ofendido por serdes vós quem sois e por vossa infinita bondade. Quisera antes perder mil vidas, se as tivesse, que tornar a vos ofender. Proponho firmemente satisfazer, com o auxílio da vossa divina graça, por minhas ofensas, confessar-me e afastar-me de todas as ocasiões de vos ofender. Espero, por vossa infinita misericórdia, que me haveis de perdoar todos os meus pecados e me dareis a graça de perseverar firme nestes propósitos, empenhando-me no vosso santo serviço até a morte. Amém.</p>
@@ -579,7 +579,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São João Batista de La Salle",
         novenaTitle: "Novena a São João Batista de La Salle",
         description: "Padroeiro dos Educadores e Fundador dos Irmãos Lassalistas. (29 de março a 7 de abril)",
-        image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Jean_baptiste_de_la_Salle.jpg",
+        image: "/images/santos/ext_132fbcb44ca6.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Inicial para todos os dias</h4>
@@ -669,7 +669,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santa Júlia Billiart",
         novenaTitle: "Novena a Santa Júlia Billiart",
         description: "A Santa do Sorriso e fundadora das Irmãs de N.S.. (30 de março a 8 de abril)",
-        image: "https://institutohesed.org.br/wp-content/uploads/2019/04/Santa-Julia-Billiart.jpg",
+        image: "/images/santos/ext_156ee3d9a37c.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Inicial para todos os dias</h4>
@@ -758,7 +758,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santa Valtrudes",
         novenaTitle: "Novena a Santa Valtrudes",
         description: "Mãe de santos e fundadora em Mons. (31 de março a 9 de abril)",
-        image: "https://gaudiumpress.org/wp-content/uploads/2021/11/Historia-Oracao-e-Frases-de-Santa-Gertrudes-3-768x432.jpg",
+        image: "/images/santos/ext_7c7199ea4dfa.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Inicial para todos os dias</h4>
@@ -938,7 +938,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Divina Misericórdia",
         novenaTitle: "Novena da Divina Misericórdia",
         description: "Novena iniciada na Sexta-feira Santa em preparação ao Domingo da Divina Misericórdia.",
-        image: "https://i.pinimg.com/736x/07/32/73/073273a0d0f34f3e0241377c516aa140.jpg",
+        image: "/images/santos/ext_34c56a20a588.jpg",
         imageObjectPosition: "top",
         initialPrayer: "",
         finalPrayer: "",
@@ -1040,7 +1040,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santo Expedito",
         novenaTitle: "Novena a Santo Expedito",
         description: "Novena em honra a Santo Expedito (19 de abril).",
-        image: "https://i.pinimg.com/1200x/b7/44/62/b7446207d5dd9ed23c8adba86d6f432f.jpg",
+        image: "/images/santos/ext_fb062ce270c3.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<h4 class="section-title">Ato de Contrição</h4><p>Meu Pai e Meu Senhor Jesus Cristo, caridade sem fim, eu sinceramente me arrependo dos meus pecados. Concedei-me, portanto, o perdão dos meus pecados e a graça que peço pelos méritos das dores de Sua Mãe amorosa e pelas virtudes de Seu mártir Santo Expedito.</p><h4 class="section-title mt-4">Oração a Santo Expedito</h4><p>Oh, Santo Expedito, meu protetor! Eu coloco a minha esperança no fato de que minhas petições podem ser concedidas se forem para o meu próprio bem. Por favor, pedi ao Senhor, por intercessão da Virgem Santíssima, o perdão dos meus pecados e a graça de mudar a minha vida, particularmente a graça que agora desejo. Eu prometo seguir Seus exemplos e propagar esta devoção.</p>`,
         finalPrayer: `<h4 class="section-title">Oração Final</h4><p class="font-semibold">Rezar três Pais-Nossos em honra a Santíssima Trindade</p><p class="mt-4">Lembre-se, graciosa Virgem Maria, que nunca se ouviu dizer que qualquer um que se refugiou sob Vossa proteção, implorou a Vossa ajuda e procurou Vossa intercessão foi deixado desamparado. Inspirado por essa confiança, eu recorro a Vós, Virgem das virgens, minha Mãe. Para Vós eu venho, diante de Vós estou, pecador e triste. Mãe do Verbo Encarnado, não desprezeis as minhas palavras, mas graciosamente ouvi-me e atendei a minha oração. Amém.</p><p class="mt-4 font-semibold">Rezar uma Ave-Maria em honra a N.S. das Dores.</p>`,
@@ -1097,7 +1097,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Jorge",
         novenaTitle: "Novena a São Jorge",
         description: "Novena em honra a São Jorge, mártir e guerreiro da fé. (Fonte: Devocionário e Novena a São Jorge. 8ª edição: 2014. Editora Loyola.)",
-        image: "https://i.pinimg.com/736x/5a/04/7d/5a047d8750cc4fced440dbc6d3c6e40a.jpg",
+        image: "/images/santos/ext_b11885e4e821.jpg",
         initialPrayer: "",
         finalPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração</h4>
@@ -1265,7 +1265,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Marcos Evangelista",
         novenaTitle: "Novena a São Marcos Evangelista",
         description: "Novena em honra a São Marcos, o autor do Evangelho do Leão, padroeiro de Veneza, dos advogados, tabeliães e de todos os que propagam a Palavra de Deus (25 de abril).",
-        image: "https://i.pinimg.com/1200x/13/d9/a0/13d9a05cfc1153588391d66d6ce20c88.jpg",
+        image: "/images/santos/ext_7c08032089e2.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Inicial</h4>
             <p>Ó glorioso São Marcos, que por vossa humildade e prontidão em servir a Deus, fostes escolhido para escrever as palavras de salvação em vosso Santo Evangelho. Pedimos vossa intercessão para que nossos corações sejam terra fértil onde a semente da Palavra de Deus possa crescer e dar muitos frutos. Ensinai-nos a ser discípulos fiéis como fostes de São Pedro e São Paulo, anunciando com coragem que Jesus Cristo é o Senhor. Amém.</p>
@@ -1373,7 +1373,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Luís Maria Grignion de Montfort",
         novenaTitle: "Novena de São Luís Maria Grignion de Montfort",
         description: "Grande propagador da devoção à Virgem Maria e autor do Tratado da Verdadeira Devoção. (19 a 27 de abril)",
-        image: "https://i.pinimg.com/736x/de/a5/30/dea530bc046eef333dcde4daec597717.jpg",
+        image: "/images/santos/ext_321511fd1b68.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Inicial</h4>
             <p><strong>Salve Maria!</strong></p>
@@ -1562,7 +1562,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santa Gianna Beretta Molla",
         novenaTitle: "Novena a Santa Gianna Beretta Molla",
         description: "Médica, esposa, mãe e mártir. Uma mulher como tantas outras, mas com alguma coisa a mais. (19 a 27 de abril)",
-        image: "https://i.pinimg.com/1200x/3e/f0/b2/3ef0b28700ca5d1dbeba832b30a43ff3.jpg",
+        image: "/images/santos/ext_e50ae1253828.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração para todos os dias</h4><p>Ó Deus, nosso Pai, Tu que tens dado à Tua Igreja Santa Gianna Beretta Molla, que na juventude Te procurou amorosamente e Te levou a outros jovens, empenhando-os apostolicamente como testemunha na Ação Católica e colocando-os ao lado dos doentes e idosos para ser para eles ajuda e conforto.</p><p class="mt-4">Nós Te agradecemos por este dom de jovem amorosamente empenhada. Com seu exemplo, dá-nos a graça de consagrar nossa vida a Teu serviço, para alegria de nossos irmãos.</p><p class="mt-4 text-center font-semibold">Glória ao Pai…</p><p class="mt-4">Ó Jesus, Redentor dos homens, Tu chamaste Santa Gianna a desenvolver a missão de médica, conforto dos corpos e das almas, vendo a Ti mesmo nos irmãos e nos pequenos indefesos. Nós Te agradecemos por Te haveres mostrado nesta Tua serva como "o que serve" e acalma a dor dos homens. Acolhendo sua lição, fazei-nos generosos cristãos a serviço dos irmãos, particularmente daqueles que participam de tua Cruz.</p><p class="mt-4 text-center font-semibold">Glória ao Pai…</p><p class="mt-4">Ó Deus, Espírito santificador, que amas a Igreja como Tua Esposa, Tu infundiste no coração de Santa Gianna um pouco do Teu amor para colaborar no Teu maravilhoso plano de salvação, dando-Te novos filhos, para que pudessem conhecer-Te e amar-Te. Nós Te agradecemos por este modelo de esposa e por seu corajoso testemunho. Dá às nossas famílias a serena e a cristã presença de esposas empenhadas em transformar nossas casas de homens em cenáculos de fé e de amor, com generoso trabalho e santificante serviço.</p><p class="mt-4 text-center font-semibold">Glória ao Pai…</p><p class="mt-4">Ó Deus criador e amante do ser vivente, Tu estavas ao lado de Santa Gianna quando se encontrou no dilema de salvar a própria vida ou a vida da criança que, qual dom esperado, levava em seu seio. Confiando só em Ti e reclamando o mandamento de defesa da vida, ela encontrou a coragem de cumprir o seu dever de mãe e de dizer "sim" à nova vida, sacrificando generosamente a própria, coroando uma vida cristã exemplar.</p><p class="mt-4">Por intercessão de Maria, Mãe de Jesus, e segundo o exemplo de Gianna, dispõe todas as mães a acolherem, com amor, cada vida nascente, e sustentarem a todos no respeito à vida.</p><div class="mt-6 text-center font-bold text-white text-lg tracking-wide uppercase"><p>Ave Maria…</p></div></div>`,
         finalPrayer: "",
         days: [
@@ -1619,7 +1619,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santa Catarina de Siena",
         novenaTitle: "Novena a Santa Catarina de Siena",
         description: "Doutora da Igreja e Padroeira da Europa. Novena de 20 a 28 de abril.",
-        image: "https://i.pinimg.com/736x/fc/e8/7d/fce87d41f3daf1f431638303ccb0d14c.jpg",
+        image: "/images/santos/ext_5b6b5b0629dd.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração para todos os dias</h4><p>Ó notável maravilha da Igreja, serva virgem, que por causa de suas extraordinárias virtudes e pelo que conseguistes para a Igreja e a Sociedade fostes aclamada e abençoada por todos. Vire teu bondoso olhar para mim, que confiante na tua poderosa proteção peço com todo o ardor da afeição e súplica a ti que obtenha pelas tuas preces o favor que ardentemente desejo.</p><p class="mt-4">Com tua imensa caridade recebestes de Deus os mais estupendos milagres e tornou-se a alegria e a esperança de todos nós que oramos a ti, e rogamos ao teu coração, que tudo recebestes do Divino Redentor. Serva e virgem, demonstre de novo a sua graça e sua caridade; e, consiga para nós a graça suplicada com a eficácia de sua intercessão junto a Jesus. E, ainda a graça especial de que um dia estejamos juntos no Paraíso em eterna alegria e felicidade. Amém.</p><p class="mt-4 italic text-center">(Faça agora o seu pedido a Deus por intercessão de Santa Catarina de Siena)</p><div class="mt-4 text-center font-semibold"><p>Pai Nosso, Ave-Maria, Glória.</p></div><p class="mt-4 text-center text-sm">℣. Rogai por nós, Santa Catarina de Siena.<br/>℟. Para que sejamos dignos das promessas de Cristo.</p><p class="mt-4 italic text-sm">Oremos: Fazei, ó Deus onipotente, com que, venerando o nascimento da Bem-Aventurada virgem Catarina, nos alegremos com esta solenidade anual, e devidamente aproveitemos de tão alto exemplo de virtude. Por Nosso Senhor Jesus Cristo. Amém.</p></div>`,
         finalPrayer: "",
         days: [
@@ -1675,7 +1675,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santo Atanásio",
         novenaTitle: "Novena a Santo Atanásio",
         description: "Pai da Ortodoxia e defensor da divindade de Cristo. (23 de abril a 1º de maio)",
-        image: "https://i.pinimg.com/1200x/d6/90/61/d69061c1e40057ed9e54e0cd189b1e5e.jpg",
+        image: "/images/santos/ext_99dfa2863ec3.jpg",
         initialPrayer: "",
         finalPrayer: "",
         days: [
@@ -1811,7 +1811,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São José Operário",
         novenaTitle: "Novena a São José Operário",
         description: "Padroeiro dos trabalhadores. A mesma oração é rezada nos 9 dias. (22 de abril a 1º de maio)",
-        image: "https://i.postimg.cc/9QfFWvTB/image.png",
+        image: "/images/santos/ext_12bc678506d7.png",
         initialPrayer: "",
         finalPrayer: "",
         days: Array(9).fill(null).map((_, i) => ({
@@ -1866,7 +1866,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. de Fátima",
         novenaTitle: "Novena a N.S. de Fátima",
         description: "Apresente seus pedidos a Deus por meio da novena a N.S. de Fátima e conte com a poderosa intercessão de nossa Mãe Santíssima. (4 a 12 de maio)",
-        image: "https://i.postimg.cc/cH0vJH31/ns-fatima.jpg",
+        image: "/images/santos/ext_141626b01c36.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oferecimento</h4>
             <p>Santíssima Trindade, Pai, Filho e Espírito Santo! Adoro-vos profundamente e ofereço-vos o preciosíssimo corpo, sangue, alma e divindade de Jesus Cristo, presente em todos os sacrários da terra, em reparação dos ultrajes, sacrilégios e indiferenças com que Ele mesmo é ofendido. E pelos méritos infinitos de seu Santíssimo Coração e do Coração Imaculado de Maria, peço-vos a conversão dos pobres pecadores.</p>
@@ -1972,7 +1972,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santa Rita de Cássia",
         novenaTitle: "Novena a Santa Rita de Cássia",
         description: "Santa das causas impossíveis e desesperadas. Peça sua intercessão pelas causas que parecem sem solução. (13 a 21 de maio)",
-        image: "https://i.pinimg.com/736x/db/68/3f/db683f0e1b68ee4b60800f26ae5ca7f0.jpg",
+        image: "/images/santos/ext_6385778db00f.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração de todos os dias</h4>
             <p>Ó Poderosa e gloriosa Santa Rita, eis a vossos pés uma alma desamparada que, necessitando de auxílio, a vós recorre com a doce esperança de ser atendida por vós, que tem o título de santa dos casos impossíveis e desesperados.</p>
@@ -2088,7 +2088,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Pentecostes - Solenidade",
         novenaTitle: "Novena de Pentecostes",
         description: "Novena em honra à vinda do Espírito Santo. (15 a 23 de maio)",
-        image: "https://i.pinimg.com/736x/a8/8d/d8/a88dd8930bd3ecfa5be8cdff0601516d.jpg",
+        image: "/images/santos/ext_d44bd9b6b6e5.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração inicial — Veni Creator</h4>
             <p>Vinde Espírito Criador, a nossa alma visitai e enchei os corações com vossos dons celestiais.</p>
@@ -2195,7 +2195,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. Auxiliadora",
         novenaTitle: "Novena a N.S. Auxiliadora",
         description: "Peça o poderoso auxílio de Maria Santíssima nesta novena em preparação à festa de N.S. Auxiliadora. (15 a 23 de maio)",
-        image: "https://i.pinimg.com/736x/13/4d/b4/134db4459382d5e9ecc6f4ce276edd5e.jpg",
+        image: "/images/santos/ext_a21559a17c03.jpg",
         initialPrayer: "",
         finalPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração final para todos os dias</h4>
@@ -2335,7 +2335,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Visitação - Nossa Senhora",
         novenaTitle: "Novena da Visitação",
         description: "Novena em preparação à festa da Visitação de Maria. A mesma oração é rezada nos 9 dias. (22 a 30 de maio)",
-        image: "https://i.pinimg.com/736x/46/49/63/464963169ef6da9d7829305e5e6727e8.jpg",
+        image: "/images/santos/ext_b95042bafa5e.jpg",
         imageObjectPosition: "top",
         initialPrayer: "",
         finalPrayer: "",
@@ -2735,7 +2735,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Filipe Néri",
         novenaTitle: "Novena a São Filipe Néri",
         description: "Novena em honra ao 'Apóstolo de Roma', conhecido por sua alegria e caridade (26 de maio).",
-        image: "https://i.pinimg.com/736x/2c/9d/d7/2c9dd74d2a6cfd7ceae29962c5613d9c.jpg",
+        image: "/images/santos/ext_e2fb9e6cd5a5.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Inicial</h4>
             <p>Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor. Enviai o vosso Espírito e tudo será criado e renovareis a face da terra.</p>
@@ -3387,7 +3387,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São José de Anchieta",
         novenaTitle: "Novena a São José de Anchieta",
         description: "Novena ao Apóstolo do Brasil e Poeta da Virgem Maria (09 de junho).",
-        image: "https://i.pinimg.com/736x/ae/1f/8b/ae1f8b16557fdbac53a42c25380cf301.jpg",
+        image: "/images/santos/ext_8ecb46deaf3e.jpg",
         finalPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração a São José de Anchieta</h4>
             <p>São José de Anchieta, Apóstolo do Brasil, Poeta da Virgem Maria, intercede por nós hoje e sempre.</p>
@@ -3558,7 +3558,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santo Antônio de Pádua",
         novenaTitle: "Trezena de Santo Antônio",
         description: "Trezena (13 dias) em honra a Santo Antônio de Pádua (13 de junho).",
-        image: "https://i.pinimg.com/736x/51/68/18/516818cb2bec324df6aecb722aea3d48.jpg",
+        image: "/images/santos/ext_7fb559c1e6f3.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Inicial</h4>
             <p class="font-bold text-center italic mb-4">Áperi; Veni Sancte Spíritus</p>
@@ -3839,7 +3839,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Sagrado Coração de Jesus",
         novenaTitle: "Novena ao Sagrado Coração de Jesus",
         description: "Novena em preparação à solenidade do Sagrado Coração de Jesus. Disponível na versão tradicional (Canção Nova) e na versão do Padre Paulo Ricardo.",
-        image: "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/ottobre/22/sacro-cuore2AEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        image: "/images/santos/ext_fb5ae6f57110.jpg",
         imageObjectPosition: "center",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Sobre a Devoção</h4>
@@ -4195,7 +4195,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Imaculado Coração de Maria",
         novenaTitle: "Novena ao Imaculado Coração de Maria",
         description: "Novena em honra ao Imaculado Coração de Maria, revelada aos pastorinhos em Fátima como fonte de paz e graças.",
-        image: "https://img.cancaonova.com/cnimages/canais/uploads/sites/6/2023/06/formacao_imaculado-coracao-de-maria--768x432.jpg",
+        image: "/images/santos/ext_963c97ffd4ce.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração Preparatória</h4>
             <p>Senhora do Rosário, que Vos dignastes revelar aos pastorinhos, em Fátima, a devoção ao vosso Imaculado Coração, como fonte de paz e benefícios, recorro eu, hoje, na aflição em que me encontro, confiando ao vosso Coração a graça de que necessito… <em>(pede-se a graça)</em>.</p>
@@ -4309,7 +4309,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São João Batista",
         novenaTitle: "Novena a São João Batista",
         description: "O precursor do Messias, São João Batista é modelo de humildade, penitência e zelo pela justiça. Sua novena prepara os corações para a grande solenidade do nascimento do santo, em 24 de junho. É ideal para aqueles que buscam conversão, coragem para anunciar o Evangelho e fidelidade à missão pessoal.",
-        image: "https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/06/santododia-solenidade-do-nascimento-de-joao-batista-2-300x225.jpg",
+        image: "/images/santos/ext_6d6a54a9f8e7.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="prayer-section">
             <h4 class="section-title text-center">Oração Inicial</h4>
@@ -4391,7 +4391,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Pedro e São Paulo",
         novenaTitle: "Novena a São Pedro e São Paulo",
         description: "Celebrando dois pilares da Igreja, esta novena honra o primeiro Papa e o maior missionário do cristianismo. Ideal para rezar pela Igreja, pelo Papa, pelas vocações sacerdotais e pela unidade dos cristãos. Pedro representa a autoridade, Paulo o anúncio — juntos, são modelos de entrega total ao Evangelho.",
-        image: "https://i.pinimg.com/736x/57/cc/70/57cc709acf0ab6b69ae01b230bb2c1e5.jpg",
+        image: "/images/santos/ext_8760c0f51995.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<p class="mb-4">Gloriosos Apóstolos São Pedro e São Paulo, testemunhas fiéis do Evangelho e colunas da Igreja de Cristo, intercedei por nós junto a Deus. <em>(Apresente a sua intenção...)</em></p>
 <p class="mb-4">São Pedro, escolhido por Jesus como pedra sobre a qual edificou a sua Igreja, fortalecei a nossa fé e guiai-nos na fidelidade ao Senhor.</p>
@@ -4809,7 +4809,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Assunção de N.S.",
         novenaTitle: "Novena da Assunção de Nossa Senhora",
         description: "Textos breves para meditar sobre a Assunção da Bem-aventurada Virgem Maria, nos dias que precedem esta grande solenidade do mês de agosto.",
-        image: "https://i.pinimg.com/736x/68/ae/53/68ae533a2ee7848b55ad14301a45bb72.jpg",
+        image: "/images/santos/ext_b475d03b0c81.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração preparatória</h4><div class="prayer-block"><p>Vinde, Espírito Santo, enchei o coração dos vossos fiéis e acendei neles o fogo do vosso amor.</p><p>℣. Enviai o vosso Espírito, e tudo será criado.<br>℟. E renovareis a face da terra.</p><p>Oremos. Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, concedei-nos amar, no mesmo Espírito, o que é reto e gozar sempre a sua consolação. Por Cristo, Senhor nosso. ℟. Amém.</p><h5 class="mt-4 font-semibold text-primary">Hino O gloriosa Virginum</h5><p>Senhora gloriosa,<br>bem mais que o sol brilhais.<br>O Deus que vos criou<br>ao seio amamentais.</p><p>O que Eva destruiu,<br>no Filho recriais;<br>do céu abris a porta<br>e os tristes abrigais.</p><p>Da luz brilhante porta,<br>sois pórtico do Rei.<br>Da Virgem veio a vida.<br>Remidos, bendizei!</p><p>Ao Pai e ao Espírito,<br>poder, louvor, vitória,<br>e ao Filho, que gerastes<br>e vos vestiu de glória.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Orações finais para todos os dias</h4><div class="prayer-block text-sm"><p>Senhor, tende piedade de nós.<br>Jesus Cristo, tende piedade de nós.<br>Senhor, tende piedade de nós.</p><p>Jesus Cristo, ouvi-nos.<br>Jesus Cristo, atendei-nos.</p><p>Pai celeste que sois Deus, tende piedade de nós.<br>Filho, Redentor do mundo, que sois Deus, tende piedade de nós.<br>Espírito Santo, que sois Deus, tende piedade de nós.<br>Santíssima Trindade, que sois um só Deus, tende piedade de nós.</p><p>Santa Maria, rogai por nós.<br>Santa Mãe de Deus,<br>Santa Virgem das virgens,<br>Mãe de Jesus Cristo,<br>Mãe da divina graça,<br>Mãe puríssima,<br>Mãe castíssima,<br>Mãe imaculada,<br>Mãe intacta,<br>Mãe amável,<br>Mãe admirável,<br>Mãe do bom conselho,<br>Mãe do Criador,<br>Mãe do Salvador,<br>Mãe da Igreja,<br>Virgem prudentíssima,<br>Virgem venerável,<br>Virgem louvável,<br>Virgem poderosa,<br>Virgem clemente,<br>Virgem fiel,<br>Espelho de justiça,<br>Sede de sabedoria,<br>Causa da nossa alegria,<br>Vaso espiritual,<br>Vaso honorífico,<br>Vaso insigne de devoção,<br>Rosa mística,<br>Torre de Davi,<br>Torre de marfim,<br>Casa de ouro,<br>Arca da aliança,<br>Porta do céu,<br>Estrela da manhã,<br>Saúde dos enfermos,<br>Refúgio dos pecadores,<br>Consoladora dos aflitos,<br>Auxílio dos cristãos,<br>Rainha dos anjos,<br>Rainha dos patriarcas,<br>Rainha dos profetas,<br>Rainha dos apóstolos,<br>Rainha dos mártires,<br>Rainha dos confessores,<br>Rainha das virgens,<br>Rainha de todos os santos,<br>Rainha concebida sem pecado original,<br>Rainha elevada ao céu em corpo e alma,<br>Rainha do sacratíssimo Rosário,<br>Rainha da paz, rogai por nós.</p><p class="mt-4">Cordeiro de Deus, que tirais os pecados do mundo, perdoai-nos Senhor.<br>Cordeiro de Deus, que tirais os pecados do mundo, ouvi-nos Senhor.<br>Cordeiro de Deus, que tirais os pecados do mundo, tende piedade de nós.</p><p class="mt-4">℣. Rogai por nós, Santa Mãe de Deus,<br>℟. Para que sejamos dignos das promessas de Cristo.</p><p class="mt-4">Oremos. Senhor Deus, nós vos suplicamos que concedais aos vossos servos perpétua saúde de alma e de corpo; e que, pela gloriosa intercessão da bem-aventurada sempre Virgem Maria, sejamos livres da presente tristeza e gozemos da eterna alegria. Por Cristo, Nosso Senhor. Amém.</p><p class="mt-4">℣. Fostes exaltada, ó Santa Mãe de Deus.<br>℟. Sobre os coros dos anjos ao reino celeste.</p><p class="mt-4">Oremos. Perdoai aos vossos servos, Senhor, nós vos pedimos, os nossos delitos, de modo que, não vos podendo agradar com nossas ações, sejamos salvos pela intercessão da Mãe de vosso Filho, nosso Senhor. — Deus, pastor e chefe de todos os fiéis, olhai propício para o vosso servo N., que quisestes presidisse à vossa Igreja, e dai-lhe, nós vos pedimos, servir por palavra e exemplo àqueles a quem governa, para que chegue, com a grei a ele confiada, à vida eterna. — Deus, nosso refúgio e fortaleza, ouvi as piedosas preces da vossa Igreja, vós, que sois o autor da piedade, e concedei-nos alcançar de fato o que confiantes vos pedimos. Por Cristo, Senhor nosso. Amém.</p></div></div>`,
@@ -4831,7 +4831,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Natividade de N.S.",
         novenaTitle: "Novena da Natividade de Maria",
         description: "Novena em preparação à festa da Natividade de N.S. (8 de setembro).",
-        image: "https://i.postimg.cc/xdrkWgTH/ns-natividade.jpg",
+        image: "/images/santos/ext_3e08927690ef.jpg",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Ó Maria, escolhida desde a eternidade pela Trindade santíssima para serdes a puríssima Mãe de Jesus, permiti que vosso humilde e devoto filho vos recorde a alegria que recebestes na Encarnação do nosso Divino Senhor. Ó terna Mãe dos aflitos, concedei-me, nas minhas necessidades presentes, a proteção especial que prometestes aos que devotamente comemoram esta inefável alegria. Amém.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>O vosso nascimento, ó Virgem Mãe de Deus, anunciou a alegria ao mundo inteiro, pois de vós nasceu o Sol da Justiça, Cristo, nosso Deus. Concedei aos Vossos servos, nós Vos suplicamos, Senhor, o dom da Vossa graça celestial, para que, assim como a maternidade da Bem-aventurada Virgem Maria foi o início da nossa salvação, a devota celebração de Sua Natividade nos proporcione um aumento de paz. Por nosso Senhor Jesus Cristo, Vosso Filho, que convosco vive e reina na unidade do Espírito Santo. Amém.</p></div></div>`,
         days: [
@@ -4851,7 +4851,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. da Boa Saúde (Índia)",
         novenaTitle: "Novena a N.S. da Boa Saúde",
         description: "Novena em honra a N.S. de Vailankanni, a Lourdes do Oriente (8 de setembro).",
-        image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDzHnHoCCreMtCrjxEK-GNE22zHdYLfwqTidbFdltvt9JTcene2FhjQC0mnsO8LOxC8sxFLVyVzfWjRBFuAfxKaxWJ9XZBXNjPYijrTMe4sffm9TNbac2R9ZfjLK_IAxM72y5f64IfnHwC/s1600/Nossa+Senhora+de+Vailankanni.jpg",
+        image: "/images/santos/ext_048d4f1559bf.jpg",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Ó Santíssima Virgem da Boa Saúde! Fostes escolhida pela Adorável Trindade desde toda a eternidade para serdes a puríssima Mãe de Jesus. Ó terna Mãe dos aflitos, concedei-me, em minhas necessidades presentes, a proteção especial que prometestes aos que devotamente recorrem a vós. Confiando nas infinitas misericórdias de vosso Divino Filho e penetrado de confiança em vossas poderosas orações, suplico-vos humildemente que intercedais por mim e me alcanceis as graças que peço nesta novena, se for da Santa Vontade de Deus. Amém.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó Mãe de Deus e Consoladora dos Aflitos, aceitai nossas saudações em união com o respeito e a veneração com que o Anjo Gabriel vos saudou pela primeira vez como "Cheia de Graça". Pela alegria que recebestes quando o Verbo se fez carne, alcançai-nos os favores e as graças que agora imploramos por vossa poderosa intercessão. Pelo amor do amável Coração de Jesus, ouvi nossas humildes preces e atendei aos nossos pedidos. Amém.</p></div></div>`,
         days: [
@@ -4871,7 +4871,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. da Caridade (Cuba)",
         novenaTitle: "Novena a N.S. da Caridade",
         description: "Novena em honra a N.S. da Caridade do Cobre, padroeira de Cuba (8 de setembro).",
-        image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgplFq6e-qNfH1vZDv_34Uv2KA1gHpEkUNfkHVCpLdETR1Y3DHpxGTbBJCY9tuldoi3a6RyHxxWVpKQBk5lEG-X-KbAz4Nh2VWiJHFkomKErJwSQnhrhRPVMoicifOki8DFA4_3yoN0AHs/s1600/73a74f802b63b43f1002aa113dd417bb.jpg",
+        image: "/images/santos/ext_323dfb7b07a3.jpg",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Lembrai-vos, ó piíssima Virgem Maria, que nunca se ouviu dizer que algum daqueles que têm recorrido à vossa proteção, implorado a vossa assistência e reclamado o vosso socorro, fosse por vós desamparado. Animado com igual confiança, a vós recorro, ó Virgem das virgens, minha Mãe. A vós venho e, gemendo sob o peso dos meus pecados, me prostro a vossos pés. Não desprezeis as minhas súplicas, ó Mãe do Verbo de Deus, mas dignai-vos de as ouvir propícia e de me alcançar o que vos rogo. Amém.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó minha Senhora, ó minha Mãe, eu me ofereço todo a vós, e em prova da minha devoção para convosco, vos consagro neste dia os meus olhos, os meus ouvidos, a minha boca, o meu coração e inteiramente todo o meu ser. E porque assim sou vosso, ó incomparável Mãe, guardai-me e defendei-me como coisa e propriedade vossa. Ave, Santíssima Virgem Maria da Caridade, Padroeira, Advogada e Mãe! Concedei-nos o favor que vos pedimos nesta novena, se for para a glória de Deus, honra vossa e bem de nossas almas. Amém.</p></div></div>`,
         days: [
@@ -4947,7 +4947,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. das Dores",
         novenaTitle: "Novena a Nossa Senhora das Dores",
         description: "Novena em honra a Nossa Senhora das Dores (15 de setembro), rogando sua intercessão e consolação ao pé da Cruz.",
-        image: "https://i.postimg.cc/mkrhQ58s/ns-dores-setembro.jpg",
+        image: "/images/santos/ext_c6d2e77e6e53.jpg",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial a Nossa Senhora das Dores</h4><p>Oh, Virgem! A mais dolorosa do mundo depois de teu Filho, cujas dores estiveste perpetuamente associada, rogo-vos que me alcances fortaleza para sofrer por meus pecados, como vós sofrestes pelos nossos, a fim de que, crucificando minhas paixões e concupiscências na cruz de Cristo, levando-a pelo caminho de minha vida, caminhando em direção ao Senhor e perseverando constantemente ao vosso lado, Mãe minha, ao pé da cruz de vosso Filho, viva sempre e morra contigo, redimido e santificado pelo Sangue preciosíssimo de nosso Redentor. Também vos peço, por vossas dores, que ouças meu pedido nesta Novena e, se convém, concedas-me o que vos peço.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><h4 class="section-title">Oração final para todos os dias</h4><p>Lembrai-vos, Virgem Mãe de Deus, quando estiverdes na presença do Senhor, de falar em favor nosso e apartar Sua indignação de nós. Oh, Santíssima Mãe, faz-me esta graça: fixai, em meu coração, com eficácia, as chagas de Jesus crucificado. Fazei que de Cristo em mim leve a morte, que participe de Sua Paixão e sorte e medite em Suas chagas. Para que não arda nos eternos fogos, defendei-me Vós, Oh! Virgem, com teus rogos, no dia do juízo. E Vós, Oh! Cristo, ao sair eu desta vida, por vossa Mãe querida, fazei que chegue à palma de vitória. Quando meu corpo morra, faz com que minha alma adquira do paraíso a glória.</p><p class="mt-4 font-semibold text-center">Rezar três Ave-Marias.</p><p class="mt-3 italic">Rogai por nós, Virgem dolorosíssima, que estivestes constantemente junto à cruz de Jesus Cristo.<br>Nossa Senhora da Boa Morte, rogai por nós!</p><h4 class="font-bold text-lg text-primary mt-6 mb-2">Oremos</h4><p>Rogamos-Te, Senhor nosso Jesus Cristo, que interceda ante Tua clemência à bem-aventurada Virgem Maria, Tua Mãe, cuja alma foi atravessada pela espada de dor na hora de Tua Paixão. Pedimos por ti, Oh! Jesus Cristo, Salvador do mundo, que vives e reinas com o Pai e o Espírito Santo pelos séculos dos séculos. Amém.</p></div></div>`,
         days: [
@@ -5003,7 +5003,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Pio de Pietrelcina",
         novenaTitle: "Novena a São Pio de Pietrelcina",
         description: "Novena a São Padre Pio de Pietrelcina, frade capuchinho marcado pelos estigmas de Cristo, mestre da oração e do amor a Deus.",
-        image: "https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/09/23-S%C3%A3o-Pio-de-Pietrelcina-2.jpg",
+        image: "/images/santos/ext_0b54383644cd.jpg",
         initialPrayer: "",
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><h4 class="section-title">Orações finais para todos os dias</h4><p>Ó meu Jesus, que dissestes: “Pedi, e vos será dado; buscai, e achareis; batei, e a vós se abrirá”, eu bato, procuro e peço a graça de (mencionar intenção).</p><p class="mt-2 font-semibold">Pai-Nosso, Ave-Maria, Glória ao Pai.<br><span class="italic font-normal">Sagrado Coração de Jesus, confio e espero em vós.</span></p><div class="w-12 h-px bg-white/15 my-4 mx-auto"></div><p>Ó meu Jesus, que ao Vosso Pai dissestes: “Em verdade, em verdade vos digo que, se pedirdes a meu Pai alguma coisa em meu nome, ele vo-la dará”, em Vosso nome peço a graça de (mencionar intenção).</p><p class="mt-2 font-semibold">Pai-Nosso, Ave-Maria, Glória ao Pai.<br><span class="italic font-normal">Sagrado Coração de Jesus, confio e espero em vós.</span></p><div class="w-12 h-px bg-white/15 my-4 mx-auto"></div><p>Ó meu Jesus, que dissestes: “O Céu e a Terra passarão, mas as minhas palavras não passarão”, apoiado na infalibilidade de Vossas palavras, peço a graça de (mencionar intenção).</p><p class="mt-2 font-semibold">Pai-Nosso, Ave-Maria, Glória ao Pai.<br><span class="italic font-normal">Sagrado Coração de Jesus, confio e espero em vós.</span></p><div class="w-12 h-px bg-white/15 my-4 mx-auto"></div><p>Ó Sagrado Coração de Jesus, a quem é impossível não ter compaixão dos infelizes, tende piedade de nós, pobres pecadores, e concedei-nos as graças que Vos pedimos por meio do Imaculado Coração de Maria, vossa e nossa terna Mãe.</p><p class="mt-3 font-semibold">São José, pai putativo do Sagrado Coração de Jesus, rogai por nós.</p><p class="mt-3 italic font-semibold">Reza-se a Salve Rainha.</p></div></div>`,
         days: [
@@ -5059,7 +5059,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Cosme e Damião",
         novenaTitle: "Novena a São Cosme e Damião",
         description: "Novena e orações aos Santos Cosme e Damião, irmãos mártires, médicos caridosos, protetores das crianças e padroeiros da medicina e farmácia.",
-        image: "https://cleofas.com.br/wp-content/uploads/2017/09/cosme-damiao.jpg",
+        image: "/images/santos/ext_ae4acd50eec6.jpg",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">1 — Oração a São Cosme e São Damião</h4><p>São Cosme e São Damião, que por amor a Deus e ao próximo vos dedicastes à cura do corpo e da alma de vossos semelhantes, abençoai os médicos e farmacêuticos, medicai o meu corpo na doença e fortalecei a minha alma contra a superstição e todas as práticas do mal.</p><p class="mt-3">Que vossa inocência e simplicidade acompanhem e protejam todas as nossas crianças. Que a alegria da consciência tranqüila, que sempre vos acompanhou, repouse também em meu coração.</p><p class="mt-3">Que a vossa proteção, São Cosme e São Damião, conserve meu coração simples e sincero, para que sirvam também para mim as palavras de Jesus: “Deixai vir a mim os pequeninos, pois deles é o Reino dos Céus”.</p><p class="mt-3 font-semibold text-center">São Cosme e São Damião, rogai por nós!</p><blockquote class="border-l-4 border-primary/45 pl-4 italic my-4 text-stone-700 dark:text-stone-300">“...a oração do justo, sendo fervorosa, pode muito” (Tg 5, 16)<br><br>Se os vivos podem interceder por nós (1 Tm 2,1), os mortos em Cristo, justificados por sua graça e que testemunharam a fé no Senhor (Ap 6, 9-11), continuam a orar por nós na outra vida diante de Deus (Ap 7,15), pois “Deus não é Deus dos mortos, mas dos vivos porque todos vivem para Ele” (Lc 20, 37-38). Nada melhor que um justo diante do Pai orando por nós, que um pecador. A oração deles tem mais poder (Tg 5, 16).</blockquote></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><h4 class="section-title">3 — Oração para Cura</h4><p>Deus de bondade e misericórdia, permiti que pela intercessão dos gloriosíssimos mártires São Cosme e São Damião, em nome dos martírios pelos quais passaram esses Santos, pelo amor a Nosso Senhor Jesus Cristo.</p><p class="mt-3">Pelos cruéis tormentos que os fizeram sofrer nas mãos e nos pés, pelas cadeias com que os ataram, pelo mar sagrado em que os lançaram, pelo anjo do Senhor que os livrou de morrerem afogados, pelo cárcere em que os prenderam, pelas cruzes onde os crucificaram, pelas pedras com que os lapidaram, pelas quatorze setas com que os flecharam, pelo precioso sangue que correu de suas cabeças, pela decapitação e pela morte heróica que tiveram em honra de Jesus Salvador, possamos nós, humildes pecadores, alcançar a Glória do Céu.</p><p class="mt-3">Vos imploramos, ó gloriosos mártires São Cosme e São Damião, permitam que pela invocação de vossos nomes e pela veneração de vossas santas relíquias, possamos nos incluir entre a multiplicidade e prodígios das curas instantâneas de enfermidades graves e desesperadas, realizadas por Deus, através de vossas intercessões.</p><p class="mt-3">Ajudem-nos ainda, sermos merecedores de obter o privilégio da cura que pedimos, para o nosso corpo e para a nossa alma, e que possamos sempre, assistidos por vós, encontrar conforto, alívio, cura e libertação de todos os males.</p><blockquote class="border-l-4 border-primary/45 pl-4 italic my-4 text-stone-700 dark:text-stone-300">São Cosme e São Damião “foram odiados por causa do nome de Jesus, mas perseveraram até o fim, e foram salvos” (Mt 10, 22) e “não temeram os que matam o corpo, e não podem matar a alma; temeram antes aquele que pode fazer perecer no inferno tanto a alma como o corpo” (Mt 10, 28).</blockquote><div class="w-12 h-px bg-white/15 my-6 mx-auto"></div><h4 class="section-title">4 — Ofício de São Cosme e Damião</h4><p class="text-sm text-stone-600 dark:text-stone-300">São 7 hinos e orações que recordam a vida dos Santos Mártires, suplicando para se alcançar uma graça de Deus pela intercessão desses servos amados. Pode ser rezado ou os hinos cantados.</p><p class="mt-2 text-center"><a href="http://rezairezairezai.blogspot.com.br/2015/08/oficio-de-sao-cosme-e-sao-damiao-hinos.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-semibold text-sm">Acessar o Ofício de São Cosme e São Damião (Hinos e Orações) &rarr;</a></p><div class="w-12 h-px bg-white/15 my-6 mx-auto"></div><h4 class="section-title">5 — Ladainha a São Cosme e São Damião</h4><div class="space-y-1 text-sm mt-3"><p>Senhor, tende piedade de nós!</p><p>Cristo, tende piedade de nós!</p><p>Senhor, tende piedade de nós!</p><p>Pai Celeste, que sois Deus, <span class="italic font-semibold text-primary">tende piedade de nós!</span></p><p>Filho, Redentor do Mundo, que sois Deus, <span class="italic font-semibold text-primary">tende piedade de nós!</span></p><p>Espírito Santo, que sois Deus, <span class="italic font-semibold text-primary">tende piedade de nós!</span></p><p>Santíssima Trindade, que sois um só Deus, <span class="italic font-semibold text-primary">tende piedade de nós!</span></p><p class="pt-2">Santa Maria, Mãe de Deus, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Santos Cosme e Damião, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Santos gêmeos na fé e no amor, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Irmãos Mártires de Deus, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Irmãos Médicos Caridosos, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Servos do Altíssimo, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Pregadores da Palavra, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Servidores da caridade, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, perseguidos por amor a Cristo, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, torturados pela fé cristã, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, salvos do afogamento por um anjo, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, protegidos das flechas no martírio, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, livres de serem despedaçados pela roda, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, decapitados em nome do Senhor, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, juntos na vida e na morte, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, poderosos em milagres, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, gloriosos no dom da Cura, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Protetores das mulheres que desejam engravidar, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Protetores das crianças, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Protetores dos gêmeos, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Padroeiros dos farmacêuticos, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Padroeiros dos Médicos, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>Padroeiros dos Cirurgiões, <span class="italic font-semibold text-primary">orai por nós!</span></p><p>São Cosme e São Damião, a cuja intercessão recorremos, <span class="italic font-semibold text-primary">orai por nós!</span></p><p class="pt-2 font-semibold">V. Rogai por nós, Santos Mártires de Deus,</p><p class="italic font-semibold">R. Para que sejamos dignos das promessas de Cristo.</p></div><div class="mt-4 p-4 rounded-xl bg-primary/10 border border-primary/20"><p class="font-bold text-primary mb-1">OREMOS:</p><p>Ó Deus, ouvi as preces que vos dirigimos pela intercessão de São Cosme e São Damião, para que socorridos por vossa bondade e recordando a memória de vossos santos, glorifiquemos o Cristo que vive e reina para sempre. Pelo mesmo Cristo Senhor Nosso. Amém.</p></div></div></div>`,
         days: [
@@ -5185,7 +5185,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santo Anjo da Guarda",
         novenaTitle: "Novena ao Santo Anjo da Guarda",
         description: "Novena aos Santos Anjos da Guarda (festa em 2 de outubro). “Cada fiel é ladeado por um anjo como protetor e pastor para conduzi-lo à vida” (CIC 336).",
-        image: "https://i.postimg.cc/251LGdkn/image.png",
+        image: "/images/santos/ext_92d21d88ab58.png",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Início da Novena</h4><p class="font-semibold italic mb-3">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><p class="font-semibold text-primary">Santo Anjo da Guarda, guardai-nos de todas as ciladas do inimigo astucioso.</p><p class="font-medium text-stone-700 dark:text-stone-300 mt-1">Deus, vinde em meu auxílio. Apressai-vos, Senhor, em socorrer-me.</p><div class="mt-2 pt-2 border-t border-stone-200 dark:border-stone-700 text-xs font-semibold text-center italic text-primary">(Rezar: 1 Glória ao Pai)</div></div></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><h4 class="section-title">Oração para todos os dias</h4><p class="text-sm leading-relaxed">Ó Santo Anjo da minha Guarda, dou-vos graças pelos cuidados que tivestes comigo desde os primeiros dias de minha vida, livrando-me dos perigos espirituais e corporais. Ajudai-me com suas santas aparições, para que, sendo fiel a elas, consiga viver santamente, neste mundo, e gozar, depois, de vossa companhia na pátria celestial. Amém.</p><div class="p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">(Rezar: 1 Pai-Nosso, 1 Ave-Maria)</div><div class="p-3.5 bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/40 rounded-xl text-center text-xs mt-4"><p class="italic text-stone-700 dark:text-stone-300">“Cada fiel é ladeado por um anjo como protetor e pastor para conduzi-lo à vida”</p><p class="font-semibold text-stone-500 mt-1">(Catecismo da Igreja Católica, n. 336)</p></div></div></div>`,
         days: [
@@ -5241,7 +5241,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Francisco de Assis",
         novenaTitle: "Novena a São Francisco de Assis",
         description: "Novena a São Francisco de Assis, o Pobrezinho de Assis, arauto da paz, da humildade e do amor a Deus e a toda a Criação (festa litúrgica em 4 de outubro).",
-        image: "https://i.postimg.cc/fVs0LZz6/sao-francisco-assis.jpg",
+        image: "/images/santos/ext_1030cdb6f90e.jpg",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Início da Novena</h4><p class="font-semibold italic mb-3">Fazer o sinal da cruz.</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><h5 class="font-bold text-primary mb-1">Oração para todos os dias</h5><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Absolvei, Senhor, eu Vos suplico, o meu espírito, e pela suave e ardente força de Vosso amor, desfeiçoai-me de todas as coisas que existem debaixo do céu, a fim de que eu possa morrer por Vosso amor, ó Deus, que por meu amor Vos dignastes morrer.</p></div></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 3 Pais-Nossos, 3 Ave-Marias e 3 Glórias ao Pai.</div><h4 class="section-title mt-4">Oração de São Francisco</h4><div class="space-y-1 text-sm leading-relaxed text-stone-700 dark:text-stone-300 pl-3 border-l-2 border-primary"><p>Senhor, fazei-me instrumento de vossa paz.</p><p>Onde houver ódio, que eu leve o amor.</p><p>Onde houver ofensa, que eu leve o perdão.</p><p>Onde houver discórdia, que eu leve a união.</p><p>Onde houver dúvida, que eu leve a fé.</p><p>Onde houver erro, que eu leve a verdade.</p><p>Onde houver desespero, que eu leve a esperança.</p><p>Onde houver tristeza, que eu leve a alegria.</p><p>Onde houver trevas, que eu leve a luz.</p><p class="pt-2 font-medium">Ó Mestre, fazei que eu procure mais consolar que ser consolado, compreender que ser compreendido, amar que ser amado.</p><p class="font-medium">Pois é dando que se recebe, é perdoando que se é perdoado e é morrendo que se vive para a vida eterna.</p></div><div class="p-4 bg-primary/10 border border-primary/20 rounded-xl my-4 text-center"><h5 class="font-bold text-primary mb-2">Bênção de São Francisco</h5><p class="text-xs text-stone-700 dark:text-stone-300">O Senhor vos abençoe e vos guarde.</p><p class="text-xs text-stone-700 dark:text-stone-300">O Senhor vos mostre a Sua face e se compadeça de vós. <span class="font-semibold text-primary">Amém.</span></p><p class="text-xs text-stone-700 dark:text-stone-300">O Senhor volva Seu rosto para vós e vos dê a paz.</p><p class="text-xs text-stone-700 dark:text-stone-300">O Senhor vos abençoe. <span class="font-semibold text-primary">Amém.</span></p><p class="text-xs font-semibold mt-3 italic">Que o Senhor Deus, pelos méritos de São Francisco, vos conceda toda a paz e todo o bem. Amém.</p></div></div></div>`,
         days: [
@@ -5500,7 +5500,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santo Onofre do Egito",
         novenaTitle: "Novena a Santo Onofre do Egito",
         description: "Novena de preparação para a Festa de Santo Onofre de 3 a 11 de junho. Poderoso intercessor contra vícios, pelo sucesso nos negócios e sustento familiar.",
-        image: "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/bd34/live/17a73f20-27e7-11ef-b0c1-85d9ceb9fef8.jpg.webp",
+        image: "/images/santos/ext_e074935d53ad.jpg",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração de Introdução (Todos os dias)</h4>
             <p class="font-semibold text-center italic text-primary">Pelo sinal (+) da Santa Cruz, livre-nos Deus (+) nosso Senhor, dos nossos (+) inimigos. Em nome do Pai e do Filho e do Espírito Santo. Amém.</p>
@@ -5736,7 +5736,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. do Perpétuo Socorro",
         novenaTitle: "Novena a N.S. do Perpétuo Socorro",
         description: "Reze conosco a novena a Nossa Senhora do Perpétuo Socorro. A exemplo de Jesus, também nós recorremos a Nossa Senhora do Perpétuo Socorro diante das angústias de nosso coração.",
-        image: "https://img.cancaonova.com/cnimages/canais/uploads/sites/6/2015/06/formacao_1600x1200-conheca-a-novena-a-nossa-senhora-do-perpetuo-socorro-768x576.jpg",
+        image: "/images/santos/ext_56508dea2898.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<p class="mb-4">A exemplo de Jesus, também nós recorremos a Nossa Senhora do Perpétuo Socorro diante das angústias de nosso coração. Confira a preparação para todos os dias da novena:</p>
 <ul class="list-disc pl-5 mb-4 space-y-1">
@@ -5846,7 +5846,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santa Paulina do Brasil",
         novenaTitle: "Novena a Santa Paulina do Brasil",
         description: "Primeira santa do Brasil. Dedicação total aos doentes e pobres.",
-        image: "https://cdnv2.moovin.com.br/sjo/imagens/produtos/det/santinhos_de_papel-santa_paulina_-_frente.jpg",
+        image: "/images/santos/ext_faba0c4a02a2.jpg",
         initialPrayer: `<p class="mb-4">No dia 9 de julho, celebraremos com toda Igreja o dia da primeira santa brasileira. Iniciemos com confiança esta novena pedindo a sua intercessão:</p>
 <p class="font-semibold text-amber-800 dark:text-amber-400 uppercase tracking-wider mb-2">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p>`,
         finalPrayer: `<div class="prayer-block">
@@ -5931,7 +5931,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. de Luján",
         novenaTitle: "Novena a N.S. de Luján",
         description: "Peça a intercessão da Padroeira da Argentina para suas necessidades.",
-        image: "https://i.postimg.cc/vHkDVXnq/ns-lujan.png",
+        image: "/images/santos/ext_28d5f4ac17bc.png",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Virgem de Luján, Mãe dos peregrinos e dos que caminham com fé, vós que quisestes permanecer conosco em vosso santuário para serdes nosso amparo e consolo, acolhei nossas súplicas nesta novena e apresentai-as ao vosso Filho Jesus Cristo. Amém.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Mãezinha de Luján, que acompanhais o nosso caminhar, cuidai das nossas famílias, fortalecei a nossa fé e alcançai-nos de Deus as graças que hoje humildemente vos imploramos. Amém.</p></div></div>`,
         days: [
@@ -5950,7 +5950,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. de Itatí",
         novenaTitle: "Novena a N.S. de Itatí",
         description: "Novena em honra à Virgem de Itatí, Rainha do Rio Paraná.",
-        image: "https://i.postimg.cc/3x1ChPVZ/ns-itati.png",
+        image: "/images/santos/ext_c149d147dd9e.png",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Virgemzinha de Itatí, que sendo a Pura e Imaculada sois também refúgio dos pecadores, nós, vossos filhos, atraídos pelo vosso olhar cheio de bondade e compreensão, vimos oferecer-vos todo o nosso ser e todas as nossas necessidades espirituais e materiais. Pedimo-vos, Mãe, que apresenteis a nossa oferenda e a nossa súplica a Deus Todo-Poderoso, e nos deis uma fé forte para descobrir a presença misericordiosa de vosso Filho Jesus em cada acontecimento da nossa vida. Amém.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Terníssima Mãe de Deus e dos homens, que sob a invocação de Nossa Senhora de Itatí quisestes ficar entre nós para nos recordar o caminho do céu, acolhei as súplicas de vossos filhos que humildemente recorrem a vós. Guiai os nossos passos, abençoai os nossos lares e sede sempre o nosso refúgio na hora da provação e no momento da nossa morte. Amém.</p></div></div>`,
         days: [
@@ -5969,7 +5969,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. de Copacabana",
         novenaTitle: "Novena a N.S. de Copacabana",
         description: "Novena tradicional em honra a Nossa Senhora de Copacabana, Rainha da Bolívia e Padroeira dos navegantes, pelo auxílio nas aflições e proteção das famílias.",
-        image: "https://i.postimg.cc/MKNXQtRp/ns-copacabana.png",
+        image: "/images/santos/ext_e30d35f92a02.png",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração para todos os dias</h4><p class="font-semibold italic mb-3">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Ó Virgem puríssima, Imaculada Maria, Rainha milagrosa de Copacabana! A minha alma recorre a Vós como ao seu consolo nas maiores aflições. Confiado na Vossa bondade maternal, venho prostrar-me aos Vossos pés para suplicar-Vos que me alcanceis a graça de que tanto necessito nesta novena, se for para a glória de Deus e bem da minha alma. Amém.</p></div></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 1 Pai-Nosso, 3 Ave-Marias e 1 Glória ao Pai.</div><p class="text-center font-bold text-primary mt-2">Nossa Senhora de Copacabana, rogai por nós!</p></div></div>`,
         days: [
@@ -6024,7 +6024,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "N.S. do Rosário de San Nicolás",
         novenaTitle: "Novena a N.S. do Rosário de San Nicolás",
         description: "Novena em honra às aparições de Maria do Rosário em San Nicolás de los Arroyos (Argentina), pedindo conversão, fé e paz através do Santo Rosário.",
-        image: "https://i.postimg.cc/NfTp3CQV/ns-rosario-san-nicolas.png",
+        image: "/images/santos/ext_e56e4bd28adb.png",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial para todos os dias</h4><p class="font-semibold italic mb-3">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Santíssima Virgem Maria do Rosário de San Nicolás, Mãe de Jesus e nossa Mãe, vós que viestes ao encontro dos Vossos filhos para nos chamar à oração, à penitência e à conversão do coração: acolhei a nossa súplica nesta novena e conduzi-nos sempre à vontade do Vosso Divino Filho. Amém.</p></div></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 1 Pai-Nosso, 3 Ave-Marias (ou 1 mistério do Terço) e 1 Glória ao Pai.</div><p class="text-center font-bold text-primary mt-2">Maria do Rosário de San Nicolás, rogai por nós!</p></div></div>`,
         days: [
@@ -6080,7 +6080,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Bento",
         novenaTitle: "Novena a São Bento",
         description: "Novena em honra a São Bento, patriarca dos monges do Ocidente. Serve para ambas as festas: 11 de julho (São Bento) e 21 de março (Trânsito de São Bento).",
-        image: "https://igrejadoscapuchinhos.org/wp-content/uploads/4ad94e1ccf05dc4df776c5a881864a4f.jpg",
+        image: "/images/santos/ext_d5d60cae3f9e.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração da Medalha de São Bento</h4><p>A Cruz Sagrada seja a minha luz, não seja o dragão o meu guia. Retira-te, satanás! Nunca me aconselhes coisas vãs. É mau o que tu me ofereces, bebe tu mesmo o teu veneno!</p><h4 class="section-title mt-4">Oração para Obter Qualquer Graça</h4><p>Ó glorioso patriarca São Bento, que vos mostrastes sempre compassivo com os necessitados, fazei que também nós, recorrendo à vossa poderosa intercessão, obtenhamos auxílio em todas as nossas aflições.</p><p class="mt-4">Que nas famílias reine a paz e a tranquilidade, afastem-se todas as desgraças, tanto corporais como espirituais, especialmente o pecado.</p><p class="mt-4">Alcançai do Senhor a graça que vos suplicamos, obtendo-nos finalmente para que, ao terminar nossa vida nesse vale de lágrimas, possamos louvar a Deus convosco no Paraíso.</p><p class="mt-4 font-semibold">Rogai por nós, glorioso patriarca São Bento, para que sejamos dignos das promessas de Cristo.</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Ladainha de São Bento</h4><p>Senhor, piedade Senhor, piedade.<br/>Cristo, piedade Cristo, piedade.<br/>Senhor, piedade Senhor, piedade.<br/>Cristo, piedade Cristo, piedade.<br/>Cristo, ouvi-nos Cristo, ouvi-nos.<br/>Cristo, atendei-nos Cristo, atendei-nos.</p><p class="mt-2">Deus, Pai do céu, <strong>tende piedade de nós.</strong><br/>Filho, Redentor do mundo, <strong>tende piedade de nós.</strong><br/>Deus, Espírito Santo, <strong>tende piedade de nós.</strong><br/>Santíssima Trindade, Único Deus, <strong>tende piedade de nós.</strong></p><p class="mt-2">Santa Maria, <strong>rogai por nós.</strong><br/>Glória dos Patriarcas, <strong>rogai por nós.</strong><br/>Compilador da Santa Regra, <strong>rogai por nós.</strong><br/>Retrato de todas as virtudes, <strong>rogai por nós.</strong><br/>Exemplo de Perfeição, <strong>rogai por nós.</strong><br/>Pérola da Santidade, <strong>rogai por nós.</strong><br/>Sol que resplandece na Igreja de Cristo, <strong>rogai por nós.</strong><br/>Estrela que brilha na casa de Deus, <strong>rogai por nós.</strong><br/>Inspirador de Todos os Santos, <strong>rogai por nós.</strong><br/>Serafim de fogo, <strong>rogai por nós.</strong><br/>Querubim transformado, <strong>rogai por nós.</strong><br/>Autor de coisas maravilhosas, <strong>rogai por nós.</strong><br/>Dominador dos demônios, <strong>rogai por nós.</strong><br/>Modelo dos Cenobitas, <strong>rogai por nós.</strong><br/>Destruidor dos ídolos, <strong>rogai por nós.</strong><br/>Dignidade dos confessores da fé, <strong>rogai por nós.</strong><br/>Consolador das almas, <strong>rogai por nós.</strong><br/>Ajuda nas tribulações, <strong>rogai por nós.</strong><br/>Santo Pai abençoado, <strong>rogai por nós.</strong></p><p class="mt-2">Cordeiro de Deus que tirais os pecados do mundo, <strong>perdoai-nos Senhor!</strong><br/>Cordeiro de Deus que tirais os pecados do mundo, <strong>atendei-nos Senhor!</strong><br/>Cordeiro de Deus que tirais os pecados do mundo, <strong>tende piedade de nós, Senhor!</strong></p><p class="mt-4">Refugiamo-nos debaixo de vossa proteção ó Santo Nosso Pai Abençoado.<br/>Não desprezeis as nossas necessidades e tribulações.<br/>Ajudai-nos na luta contra o inimigo malvado e, no nome do Senhor Jesus, alcançai-nos a vida eterna.</p><p class="mt-4">V. Ele é abençoado por Deus.<br/>R. Aquele que, do céu, defende todos os seus filhos.</p><h4 class="section-title mt-6">Oração Conclusiva</h4><p>Ó Deus, que fizestes o abade São Bento preclaro mestre na escola do Vosso serviço. Concedei que, nada preferindo ao Vosso amor, corramos de coração dilatado no caminho dos Vossos mandamentos.</p><p class="mt-4">Por Nosso Senhor Jesus Cristo, na unidade do Espírito Santo. Amém.</p></div>`,
         days: [
@@ -6136,7 +6136,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "São Bento",
         novenaTitle: "Novena a São Bento (Trânsito)",
         description: "Novena em honra a São Bento, patriarca dos monges do Ocidente. Celebração do Trânsito de São Bento (21 de março).",
-        image: "https://i.postimg.cc/3JSmbgvb/sao-bento.png",
+        image: "/images/santos/ext_8f068f6be323.png",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração da Medalha de São Bento</h4><p>A Cruz Sagrada seja a minha luz, não seja o dragão o meu guia. Retira-te, satanás! Nunca me aconselhes coisas vãs. É mau o que tu me ofereces, bebe tu mesmo o teu veneno!</p><h4 class="section-title mt-4">Oração para Obter Qualquer Graça</h4><p>Ó glorioso patriarca São Bento, que vos mostrastes sempre compassivo com os necessitados, fazei que também nós, recorrendo à vossa poderosa intercessão, obtenhamos auxílio em todas as nossas aflições.</p><p class="mt-4">Que nas famílias reine a paz e a tranquilidade, afastem-se todas as desgraças, tanto corporais como espirituais, especialmente o pecado.</p><p class="mt-4">Alcançai do Senhor a graça que vos suplicamos, obtendo-nos finalmente para que, ao terminar nossa vida nesse vale de lágrimas, possamos louvar a Deus convosco no Paraíso.</p><p class="mt-4 font-semibold">Rogai por nós, glorioso patriarca São Bento, para que sejamos dignos das promessas de Cristo.</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Conclusiva</h4><p>Ó Deus, que fizestes o abade São Bento preclaro mestre na escola do Vosso serviço. Concedei que, nada preferindo ao Vosso amor, corramos de coração dilatado no caminho dos Vossos mandamentos.</p><p class="mt-4">Por Nosso Senhor Jesus Cristo, na unidade do Espírito Santo. Amém.</p></div>`,
         days: [
@@ -6192,7 +6192,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Anunciação do Senhor",
         novenaTitle: "Novena da Anunciação do Senhor",
         description: "Novena em preparação à Solenidade da Anunciação do Senhor (25 de março).",
-        image: "https://i.postimg.cc/KjsjQDHk/anunciacao.png",
+        image: "/images/santos/ext_36013c0a6198.png",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial para Todos os Dias</h4><p>Pelo sinal da Santa Cruz ✞ livrai-nos Deus de nossos inimigos.</p><p class="mt-4">✞ Em nome do Pai, ✞ do Filho e do ✞ Espírito Santo. Amém.</p><h4 class="section-title mt-6">Oração do Ângelus</h4><p>O Anjo do Senhor anunciou a Maria.</p><p class="italic">E ela concebeu do Espírito Santo.</p><p class="mt-2 font-semibold">Ave Maria…</p><p class="mt-4">Eis aqui a serva do Senhor.</p><p class="italic">Faça-se em mim segundo a vossa palavra.</p><p class="mt-2 font-semibold">Ave Maria…</p><p class="mt-4">E o Verbo se fez carne.</p><p class="italic">E habitou entre nós.</p><p class="mt-2 font-semibold">Ave Maria…</p><p class="mt-4">Rogai por nós, Santa Mãe de Deus.</p><p class="italic">Para que sejamos dignos das promessas de Cristo.</p><h4 class="section-title mt-6">Oremos</h4><p>Infundi Senhor a vossa graça em nossos corações, para que, conhecendo, pela mensagem do Anjo, a encarnação do Cristo, vosso Filho, cheguemos, por sua paixão e cruz, à glória da ressurreição pela intercessão da Virgem Maria. Pelo mesmo Cristo, Senhor Nosso. Amém.</p><p class="mt-4">Bendito seja, ó Maria, o tão esperado momento no qual se iniciou a salvação humana com a Encarnação do Filho de Deus. Amém.</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final para Todos os Dias</h4><p>Eis que desejando que o Filho de Deus que quis nascer em Vós, nasça também em meu coração e conceda-nos o perdão de nossos pecados, prostramo-nos aos vossos pés e vos imploro, com todo o fervor da alma, que vos digneis alcançar-nos, do vosso Filho, a graça que tanto necessitamos…<span class="italic">(colocar a graça)</span></p><p class="mt-4">Queremos ser gestados no ventre de N.S., para assim, sermos homens novos, santos, como Jesus.</p><p class="mt-4 font-semibold">"Benditas sejam a Santa Gravidez e a Imaculada Conceição da bem-aventurada sempre virgem Maria, Mãe de Deus e nossa Mãe. Amém"</p></div>`,
         days: [
@@ -6247,7 +6247,7 @@ export const novenasFevereiroSetembro: Record<string, Novena> = {
         saintName: "Santa Gemma Galgani",
         novenaTitle: "Novena a Santa Gemma Galgani",
         description: "Jovem mística e estigmatizada. Intercessora nas tentações e pureza.",
-        image: "https://i.pinimg.com/1200x/8a/e9/88/8ae9882bcb83a868f759277dc575965d.jpg",
+        image: "/images/santos/ext_c8282a403a49.jpg",
         imageObjectPosition: "top",
         initialPrayer: "Ó Divino Senhor, humildemente nos prostramos diante da Vossa Infinita Majestade, adorando-Vos e dedicando à Vossa glória as fervorosas orações que agora Vos apresentamos, como acto de devoção à Vossa serva, Santa Gemma Galgani, cuja intercessão imploramos.",
 finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de Vosso Filho Crucificado, concedei-nos, por sua intercessão, a graça que humildemente Vos suplicamos e, pela Paixão, Morte e Ressurreição de Vosso Filho, possamos permanecer unidos a Vós por toda a eternidade. Isto Vos suplicamos, por Jesus Cristo, nosso Senhor. Amém.",
@@ -6305,7 +6305,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "N.S. Auxiliadora (Austrália)",
         novenaTitle: "Novena a N.S. Auxiliadora",
         description: "Padroeira da Austrália. Invocada como socorro dos cristãos em todas as batalhas da vida.",
-        image: "https://i.postimg.cc/854jfSdv/ns-auxiliadora-australia.jpg",
+        image: "/images/santos/ext_370d72742283.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Ó Maria, Auxiliadora dos Cristãos, que fostes proclamada Padroeira da Austrália, nós nos voltamos para Vós com confiança. Vós que assististes a Igreja em seus momentos mais difíceis, socorrei-nos hoje em nossas necessidades. Que vossa proteção maternal nos guie e nos fortaleça na fé.</p><p class="mt-4 italic">Apresente agora suas intenções particulares...</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó Maria, Virgem poderosa, Tu és a grande e ilustre defensora da Igreja. Tu és o auxílio maravilhoso dos cristãos. Tu és terrível como um exército em ordem de batalha. Tu só destruíste todos os erros do mundo. Nas nossas angústias, em nossos combates, em nossas necessidades, defende-nos do inimigo e, na hora da morte, acolhe a nossa alma no paraíso. Amém.</p><p class="mt-4 font-semibold">N.S. Auxiliadora, rogai por nós e pela Oceania.</p></div>`,
         days: [
@@ -6325,7 +6325,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "N.S. da Assunção (Nova Zelândia)",
         novenaTitle: "Novena a N.S. da Assunção",
         description: "Padroeira da Nova Zelândia (Aotearoa). Celebramos a subida de Maria ao céu em corpo e alma.",
-        image: "https://i.postimg.cc/qMbyZ8KH/ns-assuncao-nz.jpg",
+        image: "/images/santos/ext_e7ecc357cb76.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Deus onipotente e eterno, que elevastes à glória do céu em corpo e alma a imaculada Virgem Maria, Mãe do vosso Filho, concedei-nos a graça de estarmos sempre atentos às coisas do alto para merecermos participar da sua glória.</p><p class="mt-4 italic">Colocamos sob vossa proteção a toda a nação da Nova Zelândia (Aotearoa)...</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó Maria, elevada aos céus, Tu és o sinal de esperança e de consolação para o povo de Deus em caminho. Intercedei por nós junto ao Vosso Filho, para que um dia possamos nos unir a Ti na pátria eterna. Amém.</p><p class="mt-4 font-semibold">N.S. da Assunção, rogai por nós.</p></div>`,
         days: [
@@ -6345,7 +6345,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "N.S. Rainha da Paz (Oceania)",
         novenaTitle: "Novena a N.S. Rainha da Paz",
         description: "Invocada por toda a Oceania como a guardiã da harmonia e do entendimento entre os povos das ilhas.",
-        image: "https://i.postimg.cc/sxnQqrvj/ns-paz-oceania.jpg",
+        image: "/images/santos/ext_ad74bfad4d61.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Senhor Jesus Cristo, Vós sois a nossa paz. Por intercessão de Vossa Mãe Santíssima, Rainha da Paz, pedimos que derrameis sobre a Oceania e sobre o mundo inteiro o dom da concórdia e do amor fraterno.</p><p class="mt-4 italic">Pedimos especialmente pela paz em nossos corações e em nossas casas...</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó Maria, Rainha da Paz, Tu que estiveste firme aos pés da Cruz, ensina-nos a manter a paz mesmo nas maiores tribulações. Que vossa benção proteja todos os povos da Oceania. Amém.</p><p class="mt-4 font-semibold">Rainha da Paz, rogai por nós.</p></div>`,
         days: [
@@ -6365,7 +6365,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "N.S. Estrela do Mar (Pacífico)",
         novenaTitle: "Novena a N.S. Estrela do Mar",
         description: "Invocada pelos navegantes e povos das ilhas do Pacífico como a guia segura nas tempestades da vida.",
-        image: "https://i.postimg.cc/qvNyfzcB/ns-estrela-do-mar-pacifico.jpg",
+        image: "/images/santos/ext_3ccd321ec06e.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p>Salve, Estrela do Mar! Mãe de Deus e sempre Virgem, porta feliz do céu. Vós que sois a guia segura nos oceanos, sede também a nossa guia no mar agitado desta existência.</p><p class="mt-4 italic">Volvei vosso olhar sobre as ilhas do Pacífico e sobre todos que nelas habitam...</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final</h4><p>Ó Maria, Estrela do Mar, não permitais que naufraguemos no pecado. Conduzi-nos ao porto seguro da salvação, que é Vosso Filho Jesus Cristo. Amém.</p><p class="mt-4 font-semibold">Estrela do Mar, guiai-nos nas trevas e na luz.</p></div>`,
         days: [
@@ -6385,7 +6385,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "Santíssima Trindade",
         novenaTitle: "Novena à Santíssima Trindade",
         description: "Esta novena contempla o mistério inefável de Deus Uno e Trino, Um na Essência e Trino nas Pessoas (Pai, Filho e Espírito Santo).",
-        image: "https://cruzterrasanta.com.br/_global/_ssf/ssf.aspx?d=/_upload/significados_de_santos/&arquivo=20230622182805-santissima-trindade_680.jpg",
+        image: "/images/santos/ext_79b7bdc96250.jpg",
         initialPrayer: `<div class="initial-prayer-text">
 <p><strong>V-</strong> Deus, vinde em meu auxílio,<br/>
 <strong>R-</strong> Senhor, apressai-Vos em me socorrer.<br/>
@@ -6679,7 +6679,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "S. Luís e S. Zélia Martin",
         novenaTitle: "Novena aos Santos Luís e Zélia Martin",
         description: "Os primeiros esposos canonizados juntos. Pais de Santa Teresinha. Festa: 12 de julho.",
-        image: "https://comshalom.org/wp-content/uploads/2020/07/louis-et-zlie-martin-dalenon-840x502.jpg",
+        image: "/images/santos/ext_4e481b56107a.jpg",
         initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial para todos os dias</h4><p>Santos Luís e Zélia Martin, após sentirdes o desejo de vida religiosa, ouvistes o chamado do Senhor para a vocação do casamento. Sois os “pais sem igual” de quem vossa filha Santa Teresinha do Menino Jesus fala; os afortunados pais de Leônia, a Serva de Deus, Irmã Francisca Teresa; de Maria, Paulina e Celina, transplantadas para o Monte Carmelo; e dos quatro filhos tirados de vosso afeto na juventude: Helena, José, João Batista e Melânia Teresa.</p><p class="mt-4">Destes toda a glória a Deus através de vosso trabalho humilde e paciente, do compromisso com os pobres e de vossa vida familiar, onde reinava a felicidade de amar e ser amado. Vivestes a vida cotidiana concretamente através das alegrias e tristezas de vossa existência. Amai-nos como a vossos próprios filhos, com o coração de um pai e o coração de uma mãe, porque sois amigos de Deus.</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final para todos os dias</h4><p>Ouvi nossa oração e nosso pedido <em>(fazer o pedido)</em> e intercedei por nós junto a Deus Pai, através de Jesus Cristo, Nosso Senhor, a graça do Espírito Santo. Amém.</p><p class="mt-4 font-semibold">Pai Nosso... Ave Maria... Glória ao Pai...</p></div>`,
         days: [
@@ -6735,7 +6735,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "Santa Clara de Assis",
         novenaTitle: "Novena a Santa Clara",
         description: "Novena em honra a Santa Clara de Assis, fundadora das Clarissas e companheira espiritual de São Francisco.",
-        image: "https://i.pinimg.com/1200x/d7/b0/23/d7b0236f1f90e81037fe208b1459b797.jpg",
+        image: "/images/santos/ext_b5e73bae4dfa.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="prayer-block">
             <h4 class="section-title">Oração inicial para todos os dias</h4>
@@ -7079,7 +7079,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "Santa Dulce dos Pobres",
         novenaTitle: 'Novena a Santa Dulce dos Pobres',
         description: 'Santa Dulce Lopes Pontes, o anjo bom da Bahia, dedicou sua vida ao serviço dos mais necessitados, vivendo a caridade de Cristo de forma heroica.',
-        image: "https://img.cancaonova.com/cnimages/canais/uploads/sites/6/2023/07/formacao_reze-a-novena-a-santa-dulce-dos-pobres-1-768x432.jpg",
+        image: "/images/santos/ext_5e33311b3f62.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração inicial para todos os dias</h4><div class="prayer-block"><p>Ó Senhor Jesus, presente no Santíssimo Sacramento, venho, por meio desta novena e adoração, seguindo o exemplo de irmã Dulce, o anjo bom do Brasil, que passava noites e noites na Vossa presença, interceder e rezar pelos mais necessitados tanto de bens materiais como de bens espirituais.</p><p>Quero, por isso, recorrer à intercessão desta Vossa serva, a bem-aventurada Dulce dos Pobres, para que vós, Senhor, possais olhar para a pobreza da minha alma, que se inclina diante da Vossa misericórdia para pedir aquilo que necessito (fazer o pedido).</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração final para todos os dias</h4><div class="prayer-block"><p>Rezar um Pai-Nosso, três Ave-Marias e um Glória ao Pai.</p><p class="mt-4 font-semibold">Santa Dulce dos Pobres, rogai por nós.</p></div></div>`,
@@ -7099,7 +7099,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "Santo Afonso Maria de Ligório",
         novenaTitle: 'Novena a Santo Afonso de Ligório',
         description: 'Doutor da Igreja e fundador dos Redentoristas. Grande mestre da teologia moral e do amor a Cristo e a Maria.',
-        image: "https://i.pinimg.com/736x/33/ed/95/33ed9547ad83c347108e5904154f27d5.jpg",
+        image: "/images/santos/ext_0e4754567d31.jpg",
         imageObjectPosition: "top",
         initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração preparatória</h4><div class="prayer-block"><p>Pelo sinal da Santa Cruz, livrai-nos Deus, nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração final</h4><div class="prayer-block"><p class="mt-4 font-semibold text-center">Santo Afonso Maria de Ligório, rogai por nós!</p></div></div>`,
@@ -7119,7 +7119,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "São João Maria Vianney",
         novenaTitle: 'Novena a São João Maria Vianney',
         description: "Novena em honra ao Santo Cura d'Ars, padroeiro dos párocos e modelo de amor à Eucaristia e à reconciliação.",
-        image: "https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/08/S%C3%A3o-Jo%C3%A3o-Maria-Vianney-padroeiro-dos-sacerdotes-1-300x225.jpg",
+        image: "/images/santos/ext_3f0d0fb723de.jpg",
         initialPrayer: `<div class="prayer-block"><h4>Apresentação</h4><p>João Maria Batista Vianney - Santo Cura d'Ars - foi um sacerdote francês. Muito antes de ser canonizado pelo papa Pio XI, em 1925, já era venerado como santo. O seu corpo incorrupto, encontra-se na igreja da paróquia de Ars, que se tornou um grande santuário de peregrinação. São João Maria Batista Vianney foi proclamado pelo Papa Pio XI Padroeiro dos Párocos e dos Sacerdotes que têm Cura de Almas no mundo todo, por Carta Apostólica datada de 20 de abril de 1929. Devido o seu exemplo de pastor, associa-se informalmente à sua memória, em 04 de agosto, a comemoração do dia do Padre. Foi um grande confessor, tinha o dom da profecia, recebia ataques físicos do demônio e viveu entregue à mortificação e à oração.</p></div>`,
         finalPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Final Diária</h4><p>Ó Santo Cura d’Ars, tenho confiança em vossa intercessão. Intercedei especialmente por mim durante esta novena.</p><p class="italic">(pedir a graça desejada)</p><p class="mt-4 font-semibold">Reza-se: Pai-Nosso, Ave Maria, Glória ao Pai.</p><p class="mt-2 font-bold">São João Maria Vianney, rogai por nós!</p></div>`,
         days: [
@@ -7138,7 +7138,7 @@ finalPrayer: "Ó Deus, que moldastes a Vossa serva Santa Gemma à semelhança de
         saintName: "Santa Mônica, Mãe de S. Agostinho",
         novenaTitle: "Novena a Santa Mônica",
         description: "Novena a Santa Mônica, espelho de esposas, modelo de mães e intercessora poderosa pela conversão dos filhos e da família.",
-        image: "https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/08/Santa-M%C3%B4nica-2-300x225.jpg",
+        image: "/images/santos/ext_c97b62e97f0c.jpg",
         initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p class="font-semibold italic mb-3">Pelo sinal da Santa Cruz, livra-nos Deus nosso Senhor, de nossos inimigos. Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><h4 class="font-bold text-lg text-primary mb-2">Ato de contrição</h4><p>Meu Senhor Jesus Cristo, divino Redentor e Salvador das almas, que por mediação das piedosas lágrimas de vossa serva Mônica, dignastes-Vos converter inteiramente o coração de seu filho Agostinho, e desde o dia de sua total e ditosa conversão lhe inspirastes que fizesse sempre frutos de verdadeira penitência; pelas lágrimas benditas daquela mãe, e pela mais profunda e sincera conversão daquele bem-aventurado filho, concedei, misericordioso, a nossas almas, aquela dor de verdadeiro arrependimento, que atinge com segurança o perdão de toda culpa; aquele pranto de sincero arrependimento que apaga toda iniqüidade e toda mancha. E ao fazer tais frutos de verdadeira penitência, que devolvam a justificativa e a paz a nosso espírito contrito e humilhado, que deverá se converter e desejar ver-Vos glorioso para sempre. Amém.</p><h4 class="font-bold text-lg text-primary mt-4 mb-2">Oração inicial (para todos os dias)</h4><p>Ó gloriosa Santa Mônica, espelho de esposas, modelo de mães, consolo de viúvas, mulher admirável, a quem Deus infundiu o espírito de oração e concedeu aquele dom de lágrimas com que soubestes fazer violência ao Deus das misericórdias, para que se compadecesse de vossos gemidos, escutasse vossas preces e vos concedesse as vossas suplicas, nós que sofremos e choramos nos tristes caminhos da vida, a suplicar-vos que nos atinjais o espírito de oração que tivestes e a misericórdia que merecem nossas culpas, para que derramando com humildade nosso coração diante de Deus de toda piedade e misericórdia, atinjamos a graça de viver a santa vida que vivestes na terra, e mereçamos a glória que gozais agora no céu, em companhia de nossos pais, esposos e filhos, e de todos os que pelo sangue e pelo afeto nos pertencem e são, em Jesus Cristo, Senhor nosso, amados e queridos de nosso coração. Amém.</p></div></div>`,
         finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><h4 class="font-bold text-lg text-primary mb-2">Preces</h4><p class="mb-2">Ó Senhor, que confortastes a Mônica em suas provas, confortai a quantos sofrem de solidão e abandono em nossa sociedade.<br><span class="italic font-semibold">— Roguemos ao Senhor.</span></p><p class="mb-2">Ó Senhor, que trocastes em gozo as lágrimas de Mônica, concedei-nos que jamais contristemos a ninguém, senão que mais bem sejamos causa de alegria para nossos irmãos.<br><span class="italic font-semibold">— Roguemos ao Senhor.</span></p><p class="mb-2">Ó Senhor, que confortastes a Mônica em suas orações pela conversão de seu filho, ajudai-nos a não desesperar no tempo de prova, senão a pôr nele toda nossa esperança.<br><span class="italic font-semibold">— Roguemos ao Senhor.</span></p><p class="mb-2">Ó Senhor, que concedestes a Santa Mônica superar com fortaleza as dificuldades de seu matrimônio, concedei-nos a todos os cônjuges que têm dificuldades, que saibam oferecer-se mutuamente consolo.<br><span class="italic font-semibold">— Roguemos ao Senhor.</span></p><p class="mb-2">Ó Senhor, que quisestes que Santa Mônica fosse modelo de virtudes na vida familiar, olhai a todas as mães do mundo, para que sempre saibam conduzir a seus filhos para vós.<br><span class="italic font-semibold">— Roguemos ao Senhor.</span></p><p class="mb-4">Ó Senhor, nossa mãe Santa Mônica que, em seu leito de morte, pedira aos seus que a recordassem diante de vosso altar, aceitai as orações de nossas comunidades por nossos irmãos e irmãs falecidos.<br><span class="italic font-semibold">— Roguemos ao Senhor.</span></p><h4 class="font-bold text-lg text-primary mt-4 mb-2">Aclamações</h4><div class="italic space-y-2 border-l-2 border-primary/40 pl-4 my-3"><p>Com vossas lágrimas de amor,<br>Mãe do grande Agostinho,<br>destes à Igreja um Doutor,<br>destes ao céu um serafim.</p><p>Salve a vós, mulher bendita,<br>muda e só em vosso quebranto,<br>que pressagiastes com vosso pranto<br>novos triunfos da Cruz!</p><p>Cada lágrima que rola<br>por vosso pálido semblante<br>é um reflexo radiante<br>do sol da eterna luz.<br><em>Com vossas lágrimas de amor…</em></p><p>Como solo lamentador<br>de tortura solitária,<br>suba ao céu vossa prece<br>do vale da dor;<br>Deus vos escuta, e os vossos frutos,<br>do poder de Deus,<br>cai um gigante rendido:<br>e é o filho de vosso amor!<br><em>Com vossas lágrimas de amor.</em></p></div><h4 class="font-bold text-lg text-primary mt-4 mb-2">Oração final (para todos os dias)</h4><p>Gloriosíssima e bem-aventurada, Santa Mônica! Grande na paciência, magnânima na esperança e ditosa no triunfo; mulher sábia e prudente, que soubestes edificar vossa casa e nela resplandecestes como o sol quando amanhece nas alturas do céu, e em tudo fostes exemplo esclarecido à mulher cristã; agora que estais já na “terra dos que vivem para sempre, onde não há prantos nem gemidos, nem dor algum”, lembrai-vos das que ainda gememos e choramos neste vale, onde gemestes e chorastes; e intercedei diante do Senhor para que tenha compaixão de tantas mães e esposas em suas tribulações e trabalhos, e para que recolha nossos gemidos e escute nossas preces e nos conceda, como a vós, o fim de todos nossos desejos, e mereçamos, num dia, reinar e descansar na glória como vós, rodeadas de todos os entes queridos de nosso coração, e abençoar, ali, convosco as eternas misericórdias do Senhor, pelos séculos dos séculos. Amém.</p></div></div>`,
         days: [

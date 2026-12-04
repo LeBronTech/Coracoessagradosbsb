@@ -141,7 +141,7 @@ export const MOVABLE_FEASTS_DEFINITIONS: MovableFeastDefinition[] = [
     daysFromEaster: -21, // 4º Domingo da Quaresma
     color: 'Rosa',
     category: 'Solemnity',
-    imageUrl: 'https://i.pinimg.com/736x/f7/e3/76/f7e3763772dc14fb2e28cdc822bf7290.jpg',
+    imageUrl: '/images/santos/ext_70bb30a81114.jpg',
     story: '<h4>O Domingo da Alegria na Quaresma</h4><p>O Domingo Laetare é o quarto domingo do tempo quaresmal. Seu nome tem origem nas primeiras palavras do cântico de entrada da liturgia: <em>"Laetare, Ierusalem!"</em> (Alegra-te, Jerusalém!), retiradas do profeta Isaías (Is 66,10).</p><p class="mt-4">No meio do austero itinerário penitencial da Quaresma, a Igreja convida seus filhos a vislumbrarem com alegria antecipada a glória luminosa da Páscoa que se aproxima. Para expressar este alívio e júbilo espiritual, os sacerdotes podem usar vestes litúrgicas na cor rosa, e o altar pode ser ornado com flores e acompanhado por sons suaves de instrumentos musicais.</p><p class="mt-4">É um dia de renovação da esperança, ensinando que toda penitência cristã tem como meta a vitória eterna da vida sobre a morte.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que por vosso Filho realizais de modo admirável a reconciliação do gênero humano, concedei ao vosso povo acorrer com pronta devoção e fé viva ao encontro das solenidades pascais. Por Cristo, nosso Senhor. Amém.</p>'
   },
   {
@@ -150,7 +150,7 @@ export const MOVABLE_FEASTS_DEFINITIONS: MovableFeastDefinition[] = [
     daysFromEaster: -7,
     color: 'Vermelho',
     category: 'Solemnity',
-    imageUrl: 'https://i.pinimg.com/736x/b0/e8/86/b0e886335aff1d43f975d63787e81682.jpg',
+    imageUrl: '/images/santos/ext_9b5bb833b6e9.jpg',
     story: '<h4>Entrada Triunfal de Jesus em Jerusalém</h4><p>O Domingo de Ramos inaugura a Semana Santa, a mais sagrada e solene de todo o ano litúrgico católico. Neste dia, a Igreja comemora a entrada triunfal de Nosso Senhor Jesus Cristo em Jerusalém, montado num jumentinho como profetizado por Zacarias, aclamado por uma multidão entusiasmada que estendia seus mantos e agitava ramos de oliveira e palmeiras, bradando: <em>"Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor!"</em> (Mt 21,9).</p><p class="mt-4">A liturgia deste dia possui uma profunda dualidade: inicia-se com a alegre procissão dos ramos abençoados e culmina com a proclamação comovente da Paixão e Morte do Senhor. Essa transição ensina ao cristão que a verdadeira realeza de Cristo não é de conquistas políticas ou temporais, mas se revela no sacrifício supremo da Cruz para a redenção de toda a humanidade.</p><p class="mt-4"><b>Oração:</b> Deus eterno e todo-poderoso, para dar aos homens um exemplo de humildade, quisestes que o nosso Salvador tomasse a condição humana e suportasse a Cruz. Concedei-nos acolher o ensinamento da sua Paixão e participar um dia da sua Ressurreição. Amém.</p>'
   },
   {
@@ -168,7 +168,7 @@ export const MOVABLE_FEASTS_DEFINITIONS: MovableFeastDefinition[] = [
     daysFromEaster: -2,
     color: 'Vermelho',
     category: 'Solemnity',
-    imageUrl: 'https://i.pinimg.com/1200x/6d/cd/06/6dcd0618583d58004c4528ef4887fc98.jpg',
+    imageUrl: '/images/santos/ext_fa41457f5c9a.jpg',
     story: '<h4>O Sacrifício Supremo de Cristo na Cruz</h4><p>A Sexta-feira Santa é o único dia do ano litúrgico em que a Igreja Católica em todo o mundo não celebra o sacrifício da Santa Missa. É um dia de silêncio contemplativo, oração, jejum e abstinência profunda, no qual veneramos a Paixão e Morte de Nosso Senhor Jesus Cristo no alto do Calvário.</p><p class="mt-4">A Ação Litúrgica da tarde comemora a entrega voluntária do Cordeiro de Deus pelos nossos pecados. Estrutura-se na Liturgia da Palavra (com a proclamação da Paixão segundo São João), nas Grandes Preces Universais por toda a humanidade, na Solene Adoração da Santa Cruz e na Sagrada Comunhão das hóstias consagradas na véspera.</p><p class="mt-4">Ao contemplar a Cruz erguida, não vemos uma derrota, mas o trono do amor vitorioso de Deus, onde a misericórdia venceu a condenação e abriu as portas do Paraíso.</p><p class="mt-4"><b>Oração:</b> Olhai com bondade, Senhor, para esta vossa família, pela qual nosso Senhor Jesus Cristo não hesitou em entregar-se às mãos dos malfeitores e sofrer o suplício da Cruz. Ele que convosco vive e reina na unidade do Espírito Santo. Amém.</p>'
   },
   {
