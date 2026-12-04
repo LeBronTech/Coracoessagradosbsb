@@ -192,7 +192,9 @@ export function getAdditionalNameFontSize(text: string): string {
 
 export function getProxiedImageUrl(url?: string | null): string {
   if (!url) return '';
-  return url;
+  // Temporary bypass for proxy to troubleshoot broken images
+  // In the future, this should point to a valid proxy server or handle relative paths directly.
+  return url.replace('https://i.postimg.cc/', 'https://images.weserv.nl/?url=i.postimg.cc/');
 }
 
 /**

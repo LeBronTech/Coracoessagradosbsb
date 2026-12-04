@@ -40,6 +40,26 @@ export function DailyReminder() {
   useEffect(() => {
     if (!enabled || typeof window === 'undefined' || !('Notification' in window)) return;
 
+    const sendNotification = async () => {
+      const title = 'Corações Sagrados - Hora da Oração';
+      const options = {
+        body: 'Lembrete diário: reserve um momento para rezar sua novena e conferir o Santo do Dia.',
+        icon: '/favicon.ico',
+      };
+      try {
+        if ('serviceWorker' in navigator) {
+          const reg = await navigator.serviceWorker.ready;
+          if (reg && reg.showNotification) {
+            await reg.showNotification(title, options);
+            return;
+          }
+        }
+      } catch {
+        // Fallback para Notification API direta
+      }
+      new Notification(title, options);
+    };
+
     const checkReminder = () => {
       if (Notification.permission !== 'granted') return;
       const now = new Date();
@@ -49,15 +69,12 @@ export function DailyReminder() {
       const [targetH, targetM] = time.split(':').map(Number);
       if (now.getHours() > targetH || (now.getHours() === targetH && now.getMinutes() >= targetM)) {
         localStorage.setItem(STORAGE_LAST_SENT_KEY, todayKey);
-        new Notification('Corações Sagrados - Hora da Oração', {
-          body: 'Lembrete diário: reserve um momento para rezar sua novena e conferir o Santo do Dia.',
-          icon: '/favicon.ico',
-        });
+        void sendNotification();
       }
     };
 
     checkReminder();
-    const interval = setInterval(checkReminder, 60_000);
+    const interval = setInterval(checkReminder, 15_000);
     return () => clearInterval(interval);
   }, [enabled, time]);
 
@@ -95,6 +112,7 @@ export function DailyReminder() {
     setEnabled(true);
     localStorage.setItem(STORAGE_ENABLED_KEY, 'true');
     localStorage.setItem(STORAGE_TIME_KEY, time);
+    localStorage.removeItem(STORAGE_LAST_SENT_KEY);
     toast({
       title: 'Lembrete diário ativado',
       description: `Você será lembrado todos os dias às ${time}.`,
@@ -105,6 +123,7 @@ export function DailyReminder() {
     setTime(newTime);
     if (typeof window !== 'undefined') {
       localStorage.setItem(STORAGE_TIME_KEY, newTime);
+      localStorage.removeItem(STORAGE_LAST_SENT_KEY);
     }
   };
 
