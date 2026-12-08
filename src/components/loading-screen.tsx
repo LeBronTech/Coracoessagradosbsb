@@ -101,7 +101,7 @@ export const LoadingScreen = ({ isLoading, theme = 'default', targetPath, onFini
         <Image
           src={isDark 
             ? "/images/logo-coracoes-silhueta-branca.png" 
-            : getProxiedImageUrl("https://i.postimg.cc/ZRrzGs1g/Capa-para-facebook-arquitetura-moderno-vermelho-1.png")
+            : getProxiedImageUrl("/images/postimg/ZRrzGs1g_Capa-para-facebook-arquitetura-moderno-vermelho-1.png")
           }
           alt="Logo Corações Sagrados"
           width={448}

@@ -56,7 +56,7 @@ const Icon = ({ name, className }: { name: string, className?: string }) => {
         <Image src={getProxiedImageUrl("https://i.postimg.cc/VkM9w1DB/8.png")} alt="Ícone do Santíssimo Sacramento" width={32} height={32} className={cn("h-8 w-8 object-contain", className)} />
     ),
     'friday': (
-      <Image src={getProxiedImageUrl("https://i.postimg.cc/cLY7WZXF/9.png")} alt="Ícone da Paixão de Cristo" width={32} height={32} className={cn("h-8 w-8 object-contain", className)} />
+      <Image src={getProxiedImageUrl("/images/postimg/cLY7WZXF_9.png")} alt="Ícone da Paixão de Cristo" width={32} height={32} className={cn("h-8 w-8 object-contain", className)} />
     ),
     'saturday': (
       <Image src={getProxiedImageUrl("https://i.postimg.cc/VkM9w1Dg/10.png")} alt="Ícone de Nossa Senhora" width={32} height={32} className={cn("h-8 w-8 object-contain", className)} />

@@ -4317,11 +4317,6 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
       name: 'Imaculada Conceição',
       imageUrl: '/images/santos/ext_87fee87d8282.png',
       story: `<h4>A Toda Pura</h4><p>A Solenidade da Imaculada Conceição celebra o dogma de fé definido pelo Papa Pio IX em 1854: a Virgem Maria, desde o primeiro instante de sua concepção, por singular graça e privilégio de Deus onipotente, em vista dos méritos de Jesus Cristo, Salvador do gênero humano, foi preservada imune de toda mancha de pecado original. Ela é a "Cheia de Graça", a nova Eva, a aurora da salvação.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que pela Imaculada Conceição da Virgem preparastes uma digna morada para o vosso Filho, nós vos rogamos que, assim como a preservastes de toda mancha pela previsão da morte de vosso Filho, nos concedais também a nós chegar até vós purificados por sua intercessão.</p><p class="mt-2 italic">Ó Maria concebida sem pecado, rogai por nós que recorremos a vós.</p>`
-    },
-    {
-      name: 'N.S. de Caacupé',
-      imageUrl: '/images/santos/ext_d8f24628529d.jpg',
-      story: `<h4>A Virgem de Caacupé</h4><p>N.S. dos Milagres de Caacupé é a padroeira incontestável e a mais amada devoção do Paraguai. A história da milagrosa imagem remonta ao final do século XVI, quando o índio guarani José, buscando fugir de guerreiros de uma tribo feroz, abrigou-se atrás de um grosso tronco de árvore. Ao ver-se salvo pela proteção intercessora da Virgem, prometeu esculpir uma imagem com aquela mesma madeira, dando início à veneração de "Caacupé" (que do guarani significa "atrás do mato").</p><p class="mt-4">Reconhecida pelos Papas e anualmente visitada por milhões de peregrinos em exaustivas caminhadas de gratidão e súplica que culminam todo dia 8 de dezembro, a Virgem Azul de Caacupé simboliza o amparo irrefutável, a cura de todas as dores e a proteção às famílias.</p><p class="mt-4"><b>Oração:</b> Senhora dos Milagres de Caacupé, que protegestes com o teu santo manto protetor o mais humilde de teus filhos, ajudai-nos também nas tempestades da vida. Guardai-nos do mal e dai-nos aquela graça tão desejada que hoje confiamos à vossa infinita compaixão. Amém.</p>`
     }]
   },
   {

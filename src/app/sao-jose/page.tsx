@@ -267,14 +267,14 @@ function HomePageSaoJose() {
             id: 'sao_jose_19_marco' as const,
             name: 'São José',
             feast: '19 de Março',
-            imageUrl: 'https://iili.io/fj7jrtj.png',
+            imageUrl: '/images/santos/sao-jose-nazare.jpg',
             description: 'Esposo de Maria, Pai Nutrício de Jesus',
         },
         {
             id: 'sao_jose_operario' as const,
             name: 'São José Operário',
             feast: '1º de Maio',
-            imageUrl: 'https://i.postimg.cc/9QfFWvTB/image.png',
+            imageUrl: '/images/postimg/9QfFWvTB_image.png',
             description: 'Padroeiro dos Trabalhadores',
         },
     ];

@@ -35,7 +35,7 @@ export type Theme = 'theme-default' | 'theme-dark-gray' | 'theme-light-gray' | '
 const marianDevotions = [
   {
     name: 'N. S. do Rosário',
-    imageUrl: 'https://i.postimg.cc/2669v1gr/nsr.jpg',
+    imageUrl: '/images/postimg/2669v1gr_nsr.jpg',
     novenaId: 'rosario',
     feastDay: '07 de Outubro',
     description: `
@@ -52,10 +52,10 @@ const marianDevotions = [
             <p>Em 1875, Bartolo Longo adquiriu um quadro deteriorado da Virgem do Rosário. Após ser restaurado, a devoção cresceu rapidamente devido a inúmeros milagres. Isso levou à construção do imponente <strong>Santuário de Nossa Senhora do Rosário de Pompeia</strong>. Bartolo Longo também fundou importantes obras de caridade, estabelecendo-se como o "Apóstolo do Rosário".</p>
         `
   },
-  { name: 'N. S. Aparecida', imageUrl: 'https://i.postimg.cc/Lsyj4XMh/4011bde1376c5422265a41f3a652c540.jpg', novenaId: 'aparecida', feastDay: '12 de Outubro' },
-  { name: 'Apresentação de N.S.', imageUrl: 'https://i.postimg.cc/3Js86PzK/image.png', novenaId: 'apresentacao_ns', feastDay: '21 de Novembro' },
-  { name: 'N.S. da Saúde', imageUrl: 'https://i.postimg.cc/RCdhqSqh/image.png', novenaId: 'ns_saude', feastDay: '21 de Novembro' },
-  { name: 'N.S. das Graças', imageUrl: 'https://i.postimg.cc/SsBDK7HJ/Design-sem-nome-2.png', novenaId: 'gracas', feastDay: '27 de Novembro' },
+  { name: 'N. S. Aparecida', imageUrl: '/images/postimg/Lsyj4XMh_4011bde1376c5422265a41f3a652c540.jpg', novenaId: 'aparecida', feastDay: '12 de Outubro' },
+  { name: 'Apresentação de N.S.', imageUrl: '/images/postimg/3Js86PzK_image.png', novenaId: 'apresentacao_ns', feastDay: '21 de Novembro' },
+  { name: 'N.S. da Saúde', imageUrl: '/images/postimg/RCdhqSqh_image.png', novenaId: 'ns_saude', feastDay: '21 de Novembro' },
+  { name: 'N.S. das Graças', imageUrl: '/images/postimg/SsBDK7HJ_Design-sem-nome-2.png', novenaId: 'gracas', feastDay: '27 de Novembro' },
   { name: 'Imaculada Conceição', imageUrl: 'https://iili.io/KpAtISf.png', novenaId: 'imaculada_conceicao', feastDay: '08 de Dezembro' },
 ]
 

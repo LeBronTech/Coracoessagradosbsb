@@ -630,7 +630,7 @@ function DevocaoDialogWrapper({
                                             {/* Imagem do logo com marca d'água */}
                                             <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none select-none">
                                                 <Image 
-                                                    src={getProxiedImageUrl("https://i.postimg.cc/ZRrzGs1g/Capa-para-facebook-arquitetura-moderno-vermelho-1.png")}
+                                                    src={getProxiedImageUrl("/images/postimg/ZRrzGs1g_Capa-para-facebook-arquitetura-moderno-vermelho-1.png")}
                                                     alt="Logo Marca d'água"
                                                     width={350}
                                                     height={130}
@@ -696,7 +696,7 @@ function DevocaoDialogWrapper({
                                             {/* Imagem do logo com marca d'água */}
                                             <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none select-none">
                                                 <Image 
-                                                    src={getProxiedImageUrl("https://i.postimg.cc/ZRrzGs1g/Capa-para-facebook-arquitetura-moderno-vermelho-1.png")}
+                                                    src={getProxiedImageUrl("/images/postimg/ZRrzGs1g_Capa-para-facebook-arquitetura-moderno-vermelho-1.png")}
                                                     alt="Logo Marca d'água"
                                                     width={350}
                                                     height={130}
