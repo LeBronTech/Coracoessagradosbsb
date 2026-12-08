@@ -6,7 +6,7 @@ export default function Header() {
   return (
     <header className="text-center mb-6">
       <Image 
-        src={getProxiedImageUrl("https://i.postimg.cc/ZRrzGs1g/Capa-para-facebook-arquitetura-moderno-vermelho-1.png")} 
+        src="/images/logo-coracoes-contorno-branco.png" 
         alt="Logo Corações Sagrados" 
         width={448} 
         height={166}
