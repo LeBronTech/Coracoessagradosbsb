@@ -384,6 +384,13 @@
     /* white */
   }
 
+  /* Garantir contraste em caixas claras dentro de temas escuros */
+  .main-card.theme-dark-gray .bg-stone-100 p,
+  .main-card.theme-red .bg-stone-100 p {
+    color: rgb(41 37 36) !important;
+    /* stone-800 */
+  }
+
   /* Cores para elementos strong */
   .main-card.theme-light-gray .prose strong,
   .main-card.theme-default .prose strong {

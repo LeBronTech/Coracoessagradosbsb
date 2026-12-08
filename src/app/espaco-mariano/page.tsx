@@ -1,18 +1,20 @@
 "use client";
-import { cn } from "@/lib/utils";
+import { cn, getProxiedImageUrl } from "@/lib/utils";
 
 import React, { useState, useRef, useMemo } from "react";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ChevronLeft, BookOpen, Heart, ArrowUp, Search, X, SlidersHorizontal, Globe, Calendar, Baby } from "lucide-react";
-import Link from "next/link";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription, SheetTrigger } from "@/components/ui/sheet";
+import { ChevronLeft, BookOpen, Heart, ArrowUp, Search, X, SlidersHorizontal, Globe, Calendar, Baby, Menu, AlertCircle } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { ConfessionTimesModal } from "@/components/confession-times-modal";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import Image from "next/image";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { MarianGallery, devotions as regionalDevotions } from "@/components/marian-gallery";
 import { WorldMarianDevotions } from "@/components/world-marian-devotions";
 import { RosarySection } from "@/components/rosary-section";
 import { ConsecrationSection } from "@/components/consecration-section";
 import { NineMonthsWithMary } from "@/components/nine-months-with-mary";
-import Image from "next/image";
 import { worldMarianDevotions, MarianDevotion } from "@/lib/world-devotions-data";
 import { LoadingScreen } from "@/components/loading-screen";
 import Footer from "@/components/footer";
@@ -21,7 +23,7 @@ export default function EspacoMarianoPage() {
     const [activeSection, setActiveSection] = useState<"galeria" | "nove_meses" | "oracoes" | "rosario" | "consagracao">("galeria");
     const [showScrollTop, setShowScrollTop] = React.useState(false);
     const [hydrated, setHydrated] = useState(false);
-    const [isNavigating, setIsNavigating] = useState(false);
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [navigatingTheme, setNavigatingTheme] = useState<string>("espaco-mariano");
     const router = useRouter();
 
@@ -38,8 +40,6 @@ export default function EspacoMarianoPage() {
 
     const handleBackTransition = (e: React.MouseEvent<HTMLAnchorElement>) => {
         e.preventDefault();
-        setNavigatingTheme("default");
-        setIsNavigating(true);
         setTimeout(() => {
             router.push('/');
         }, 1000);
@@ -68,11 +68,108 @@ export default function EspacoMarianoPage() {
     return (
         <React.Fragment>
             <LoadingScreen 
-                isLoading={!hydrated || isNavigating} 
-                theme={isNavigating ? navigatingTheme : "espaco-mariano"} 
+                isLoading={!hydrated} 
+                theme="espaco-mariano" 
             />
-            <div className={cn("min-h-screen bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-slate-950 dark:via-slate-900 dark:to-blue-950 transition-opacity duration-700", hydrated && !isNavigating ? "opacity-100" : "opacity-0")}>
-                {/* Header / Hero Section */}
+            <div className={cn("min-h-screen bg-gradient-to-br from-blue-50 via-white to-sky-50 dark:from-slate-950 dark:via-slate-900 dark:to-blue-950 transition-opacity duration-700", hydrated ? "opacity-100" : "opacity-0")}>
+                {/* Hamburger Menu */}
+<Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
+    {!isMenuOpen && (
+        <SheetTrigger asChild>
+            <Button variant="outline" size="icon" className="fixed top-2 left-2 z-[100] bg-white/20 backdrop-blur-md text-white border-white/30 hover:bg-white/40 rounded-full w-12 h-12 shadow-xl">
+                <Menu className="h-6 w-6" />
+                <span className="sr-only">Abrir menu</span>
+            </Button>
+        </SheetTrigger>
+    )}
+    <SheetContent side="left" hideClose className="w-[88vw] sm:w-[420px] p-0 border-r-[3px] border-black/20 shadow-2xl backdrop-blur-3xl flex flex-col h-full overflow-hidden">
+        <div className="p-4 sm:p-5 bg-white/70 backdrop-blur-md shadow-sm border-b border-black/5 flex items-center justify-between shrink-0">
+            <Button variant="outline" size="icon" onClick={() => setIsMenuOpen(false)} className="bg-white/90 text-primary border-primary/30 hover:bg-white rounded-full w-10 h-10">
+                <X className="h-5 w-5" />
+                <span className="sr-only">Fechar menu</span>
+            </Button>
+            <SheetTitle className="text-xl font-brand text-gray-800 text-center flex-1 mr-10">Menu</SheetTitle>
+            <SheetDescription className="sr-only">Menu principal de navegação.</SheetDescription>
+        </div>
+        <div className="flex-1 overflow-y-auto p-5 space-y-4">
+            {/* Seções do Espaço Mariano */}
+            <div className="space-y-2 pb-3 border-b border-stone-300">
+                <p className="text-xs font-bold text-blue-900 uppercase tracking-wider px-1">Seções do Espaço Mariano</p>
+                <Button 
+                    variant={activeSection === "galeria" ? "default" : "outline"}
+                    onClick={() => { setActiveSection("galeria"); setIsMenuOpen(false); }}
+                    className={`w-full justify-start gap-2.5 ${activeSection === "galeria" ? "bg-blue-700 text-white" : "bg-white/80 text-blue-900 border-blue-200 hover:bg-blue-50"}`}
+                >
+                    <Heart className="h-4 w-4" />
+                    Títulos Marianos
+                </Button>
+                <Button 
+                    variant={activeSection === "nove_meses" ? "default" : "outline"}
+                    onClick={() => { setActiveSection("nove_meses"); setIsMenuOpen(false); }}
+                    className={`w-full justify-start gap-2.5 ${activeSection === "nove_meses" ? "bg-blue-700 text-white" : "bg-white/80 text-blue-900 border-blue-200 hover:bg-blue-50"}`}
+                >
+                    <Baby className="h-4 w-4" />
+                    9 Meses com Maria
+                </Button>
+                <Button 
+                    variant={activeSection === "consagracao" ? "default" : "outline"}
+                    onClick={() => { setActiveSection("consagracao"); setIsMenuOpen(false); }}
+                    className={`w-full justify-start gap-2.5 ${activeSection === "consagracao" ? "bg-blue-700 text-white" : "bg-white/80 text-blue-900 border-blue-200 hover:bg-blue-50"}`}
+                >
+                    <Heart className="h-4 w-4" />
+                    Consagração
+                </Button>
+                <Button 
+                    variant={activeSection === "rosario" ? "default" : "outline"}
+                    onClick={() => { setActiveSection("rosario"); setIsMenuOpen(false); }}
+                    className={`w-full justify-start gap-2.5 ${activeSection === "rosario" ? "bg-blue-700 text-white" : "bg-white/80 text-blue-900 border-blue-200 hover:bg-blue-50"}`}
+                >
+                    <BookOpen className="h-4 w-4" />
+                    Aprenda a Rezar o Terço
+                </Button>
+                <Button 
+                    variant={activeSection === "oracoes" ? "default" : "outline"}
+                    onClick={() => { setActiveSection("oracoes"); setIsMenuOpen(false); }}
+                    className={`w-full justify-start gap-2.5 ${activeSection === "oracoes" ? "bg-blue-700 text-white" : "bg-white/80 text-blue-900 border-blue-200 hover:bg-blue-50"}`}
+                >
+                    <BookOpen className="h-4 w-4" />
+                    Orações Marianas
+                </Button>
+            </div>
+
+            {/* Atalhos Gerais */}
+            <div className="space-y-2">
+                <p className="text-xs font-bold text-stone-700 uppercase tracking-wider px-1">Navegação Geral</p>
+                <ConfessionTimesModal>
+                    <Button variant="outline" className="w-full justify-start gap-2.5 bg-white/40 backdrop-blur-md hover:bg-white/60 text-primary border-2 border-primary/40 font-bold shadow-sm">
+                        <AlertCircle className="h-5 w-5 text-primary" />
+                        Horários de Confissão
+                    </Button>
+                </ConfessionTimesModal>
+                <Link href="/" className="w-full" onClick={() => setIsMenuOpen(false)}>
+                    <Button className="w-full justify-start gap-2.5 bg-blue-900 hover:bg-blue-950 text-white shadow-sm">
+                        <Image src={getProxiedImageUrl("https://iili.io/KpYhaae.png")} alt="Nossa Senhora" width={22} height={22} className="w-5 h-5 object-contain" />
+                        Página Inicial
+                    </Button>
+                </Link>
+                <Link href="/encontre-seu-lugar" className="w-full" onClick={() => setIsMenuOpen(false)}>
+                    <Button className="w-full justify-start gap-2.5 bg-red-700 hover:bg-red-800 text-white shadow-sm">
+                        <Image src={getProxiedImageUrl("https://iili.io/B5cDUbI.png")} alt="Encontre seu lugar" width={22} height={22} className="w-5 h-5 object-contain" />
+                        Encontre Seu Lugar
+                    </Button>
+                </Link>
+                <Link href="/sao-jose" className="w-full" onClick={() => setIsMenuOpen(false)}>
+                    <Button className="w-full justify-start gap-2.5 bg-green-700 hover:bg-green-800 text-white shadow-sm">
+                        <Image src={getProxiedImageUrl("https://iili.io/KpYhc8u.png")} alt="São José" width={22} height={22} className="w-5 h-5 object-contain" />
+                        Espaço São José
+                    </Button>
+                </Link>
+            </div>
+        </div>
+    </SheetContent>
+</Sheet>
+
+{/* Header / Hero Section */}
                 <header className="bg-gradient-to-r from-blue-800 via-blue-700 to-blue-800 text-white py-12 px-4 shadow-2xl relative overflow-hidden">
                     <div className="absolute inset-0 bg-[url('https://iili.io/fj0D5Ga.png')] bg-cover bg-center opacity-10 mix-blend-overlay"></div>
                     <div className="container mx-auto max-w-4xl relative z-10">

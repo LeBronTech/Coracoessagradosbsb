@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/toaster';
+import { PwaRegister } from '@/components/pwa-register';
+import { DailyReminder } from '@/components/daily-reminder';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -14,7 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" suppressHydrationWarning className="bg-[#ede4d8]">
-      <head>
+      <head suppressHydrationWarning>
         <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
         <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
@@ -39,6 +41,8 @@ export default function RootLayout({
           aria-hidden="true"
         />
         {children}
+        <PwaRegister />
+        <DailyReminder />
         <Toaster />
       </body>
     </html>

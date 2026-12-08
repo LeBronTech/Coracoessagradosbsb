@@ -9,13 +9,21 @@ import { cn, formatSaintName, getProxiedImageUrl, getMainNameFontSize } from '@/
 import type { Saint } from '@/lib/data';
 import { novenaData } from '@/lib/data';
 import { Card, CardContent } from '@/components/ui/card';
-import { Heart, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Heart, ChevronLeft, ChevronRight, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { MartyrSymbol } from '@/components/martyr-symbol';
 
 const OPTIONS: EmblaOptionsType = { loop: false, align: 'center', containScroll: false, dragFree: false };
 type EmblaApi = UseEmblaCarouselType[1];
+
+function normalizeSearchText(value: string): string {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
 
 interface SaintSelectorProps {
   saints: Saint[];
@@ -25,6 +33,7 @@ interface SaintSelectorProps {
   selectedSaintId: string | null;
   onSaintSelect: (id: string) => void;
   closestSaintId?: string | null;
+  searchQuery?: string;
 }
 
 const MonthCarousel = memo(({ months, selectedMonth, onMonthChange }: Pick<SaintSelectorProps, 'months' | 'selectedMonth' | 'onMonthChange'>) => {
@@ -397,6 +406,7 @@ function SaintSelector({
   selectedSaintId,
   onSaintSelect,
   closestSaintId,
+  searchQuery = '',
 }: SaintSelectorProps) {
 
   const [todayNumbers, setTodayNumbers] = useState<{ day: number; month: number } | null>(null);
@@ -423,6 +433,17 @@ function SaintSelector({
       })
       .sort((a, b) => a.sortOrder - b.sortOrder);
   }, [saints]);
+
+  const normalizedQuery = useMemo(() => normalizeSearchText(searchQuery), [searchQuery]);
+
+  const filteredSaints = useMemo(() => {
+    if (!normalizedQuery) return allSortedSaints;
+    return allSortedSaints.filter((saint) => {
+      const novenaTitle = novenaData[saint.id]?.novenaTitle || '';
+      const haystack = normalizeSearchText(`${saint.name} ${novenaTitle} ${saint.month}`);
+      return haystack.includes(normalizedQuery);
+    });
+  }, [allSortedSaints, normalizedQuery]);
 
   // Índice do mês selecionado para priorizar imagens visíveis
   const currentMonthIdx = useMemo(() => {
@@ -624,7 +645,7 @@ function SaintSelector({
     const handleResize = () => checkScrollLimits();
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
-  }, [checkScrollLimits, allSortedSaints]);
+  }, [checkScrollLimits, filteredSaints]);
 
   const handleScroll = useCallback(() => {
     const container = navContainerRef.current;
@@ -668,6 +689,12 @@ function SaintSelector({
     }, 30);
   }, [onSaintSelect]);
 
+  useEffect(() => {
+    if (navContainerRef.current && normalizedQuery) {
+      navContainerRef.current.scrollLeft = 0;
+    }
+  }, [normalizedQuery]);
+
   return (
     <section className="w-full">
       <MonthCarousel months={months} selectedMonth={selectedMonth} onMonthChange={onMonthChange} />
@@ -704,9 +731,9 @@ function SaintSelector({
           }}
           className="saints-nav-container flex items-start gap-x-4 overflow-x-auto pb-2 border-t border-gray-300 pt-4"
         >
-          {allSortedSaints.length > 0 ? (
-            allSortedSaints.map((saint, idx) => {
-              const isFirstOfMonth = idx === 0 || saint.monthIndex !== allSortedSaints[idx - 1].monthIndex;
+          {filteredSaints.length > 0 ? (
+            filteredSaints.map((saint, idx) => {
+              const isFirstOfMonth = !normalizedQuery && (idx === 0 || saint.monthIndex !== filteredSaints[idx - 1].monthIndex);
               const [startDayStr, startMonthStr] = saint.startDate.split('/');
               const startDay = Number(startDayStr);
               const startMonth = Number(startMonthStr);
@@ -715,7 +742,7 @@ function SaintSelector({
               const shouldBlink = startsToday && !isSelected;
 
               const isNearbyMonth = Math.abs(saint.monthIndex - currentMonthIdx) <= 1;
-              const isPriority = isNearbyMonth || idx < 14;
+              const isPriority = Boolean(normalizedQuery) || isNearbyMonth || idx < 14;
 
               return (
                 <div
@@ -739,9 +766,11 @@ function SaintSelector({
             <div className="w-full flex justify-center">
               <Card className="w-full max-w-sm bg-gray-200/50 border-dashed">
                 <CardContent className="p-6 text-center">
-                  <Heart className="mx-auto h-12 w-12 text-primary/50 mb-4" strokeWidth={1} />
+                  <Search className="mx-auto h-10 w-10 text-primary/50 mb-3" strokeWidth={1.5} />
                   <p className="font-semibold text-gray-600">
-                    Logo logo teremos novenas aqui. Salve Maria!
+                    {normalizedQuery
+                      ? `Nenhuma novena encontrada para "${searchQuery.trim()}".`
+                      : 'Logo logo teremos novenas aqui. Salve Maria!'}
                   </p>
                 </CardContent>
               </Card>
