@@ -1,4 +1,4 @@
-const CACHE_NAME = 'coracoes-sagrados-v1';
+const CACHE_NAME = 'coracoes-sagrados-v2';
 const APP_SHELL = [
   '/',
   '/images/bg-main.jpg',
