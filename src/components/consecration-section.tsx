@@ -60,7 +60,6 @@ export function ConsecrationSection() {
   const [activeTab, setActiveTab] = useState<string>("dia-1");
 
   // Visualizadores adicionais
-  const [showFormula, setShowFormula] = useState(false);
   const [showMethod, setShowMethod] = useState(false);
   const [showPrayers, setShowPrayers] = useState(false);
   const [expandedPrayer, setExpandedPrayer] = useState<string | null>(null);
@@ -428,7 +427,6 @@ export function ConsecrationSection() {
         <Button
           variant={showMethod ? "default" : "outline"}
           onClick={() => {
-            setShowFormula(false);
             setShowPrayers(false);
             setShowMethod(!showMethod);
           }}
@@ -443,7 +441,6 @@ export function ConsecrationSection() {
           variant={showPrayers ? "default" : "outline"}
           onClick={() => {
             setShowMethod(false);
-            setShowFormula(false);
             setShowPrayers(!showPrayers);
           }}
           className={`font-semibold text-xs sm:text-sm rounded-xl transition-all ${showPrayers ? "bg-purple-700 text-white" : "border-purple-200 text-purple-900 dark:text-purple-200 hover:bg-purple-50"
@@ -453,19 +450,16 @@ export function ConsecrationSection() {
           {showPrayers ? "Ocultar Orações" : "Orações da Consagração"}
         </Button>
 
-        <Button
-          variant={showFormula ? "default" : "outline"}
-          onClick={() => {
-            setShowMethod(false);
-            setShowPrayers(false);
-            setShowFormula(!showFormula);
-          }}
-          className={`font-semibold text-xs sm:text-sm rounded-xl transition-all ${showFormula ? "bg-red-700 text-white" : "border-red-200 text-red-900 dark:text-red-200 hover:bg-red-50"
-            }`}
+        <a
+          href="https://drive.google.com/file/d/1VTgaTBlEVmh_ahCjsw0bEC2KXR7QFhih/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center font-semibold text-xs sm:text-sm rounded-xl border border-red-200 bg-red-700 hover:bg-red-800 text-white px-4 py-2 shadow-sm transition-all"
         >
-          <Heart className="w-4 h-4 mr-2 text-red-500" />
-          {showFormula ? "Ocultar Fórmula" : "Fórmula Solene de Consagração"}
-        </Button>
+          <Download className="w-4 h-4 mr-2" />
+          Baixar PDF (Fórmula Solene)
+          <ExternalLink className="w-3.5 h-3.5 ml-1.5 opacity-80" />
+        </a>
       </div>
 
       {/* ── Seção Expansível: Método de Meditação ── */}
@@ -708,52 +702,6 @@ em favor de Abraão e de sua descendência para sempre. Amém.`}
                 </div>
               )}
             </div>
-          </CardContent>
-        </Card>
-      )}
-
-      {/* ── Seção Expansível: Fórmula Solene de Consagração ── */}
-      {showFormula && (
-        <Card className="border-2 border-red-200 dark:border-red-900 shadow-xl bg-gradient-to-br from-red-50 to-rose-50 dark:from-slate-900 dark:to-red-950/30 animate-in fade-in duration-300">
-          <CardHeader className="bg-red-100/60 dark:bg-red-900/30 pb-3">
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-              <div>
-                <CardTitle className="text-xl font-bold font-brand text-red-900 dark:text-red-100 flex items-center gap-2">
-                  <Heart className="w-5 h-5 text-red-600 fill-red-500 shrink-0" />
-                  Fórmula Solene de Consagração a Jesus Cristo, a Sabedoria Encarnada, pelas Mãos de Maria
-                </CardTitle>
-                <CardDescription className="mt-1">Escrita por São Luís Maria Grignion de Montfort (rezada no 33º dia)</CardDescription>
-              </div>
-              <a
-                href="https://drive.google.com/file/d/1VTgaTBlEVmh_ahCjsw0bEC2KXR7QFhih/view?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-red-700 hover:bg-red-800 text-white text-xs sm:text-sm font-bold shadow-md transition-all hover:scale-[1.02] shrink-0"
-              >
-                <Download className="w-4 h-4" />
-                Baixar / Imprimir Fórmula (PDF)
-                <ExternalLink className="w-3.5 h-3.5 opacity-80" />
-              </a>
-            </div>
-          </CardHeader>
-          <CardContent className="pt-6 space-y-4 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed font-serif whitespace-pre-line bg-white/70 dark:bg-slate-800/60 p-6 rounded-2xl border border-red-200 dark:border-red-800 shadow-inner">
-            {`Ó Sabedoria eterna e encarnada! Ó amabilíssimo e adorável Jesus, verdadeiro Deus e verdadeiro homem, Filho único do Pai Eterno e de Maria, sempre Virgem! Adoro-Vos profundamente no seio e nos esplendores de vosso Pai, durante a eternidade; e adoro-Vos também no seio virginal de Maria, vossa digníssima Mãe, no tempo da vossa Encarnação.
-
-Agradeço-Vos por terdes aniquilado a Vós mesmo, tomando a forma de um escravo, para livrar-me do cruel cativeiro do demônio. Louvo-Vos e glorifico-Vos por terdes querido submeter-Vos a Maria, vossa santa Mãe, em todas as coisas, a fim de, por Ela, tornar-me vosso fiel escravo. Mas, ai de mim! Ingrato e infiel que sou, não guardei os votos e as promessas que tão solenemente Vos fiz no meu Batismo; não cumpri as minhas obrigações; não mereço ser chamado vosso filho, nem vosso escravo.
-
-Recorro, pois, à misericórdia e à intercessão de vossa Santíssima Mãe, que me destes por Medianeira junto de Vós, e é por seu intermédio que espero obter de Vós a contrição e o perdão dos meus pecados, a aquisição e a conservação da Sabedoria.
-
-Ave, pois, ó Maria Imaculada, Tabernáculo vivo da Divindade, onde a Sabedoria eterna oculta quer ser adorada pelos anjos e pelos homens! Ave, ó Rainha do Céu e da Terra, a cujo império está sujeito tudo o que está abaixo de Deus! Ave, ó refúgio seguro dos pecadores, cuja misericórdia a ninguém falta! Atendei aos desejos que tenho da divina Sabedoria e recebei para esse fim os votos e as ofertas que a minha baixeza Vos apresenta:
-
-Eu, [diga o seu nome completo], pecador infiel, renovo e ratifico hoje, em vossas mãos, as promessas do meu Batismo: renuncio para sempre a Satanás, às suas pompas e às suas obras, e dou-me inteiramente a Jesus Cristo, a Sabedoria Encarnada, para levar a minha cruz atrás d'Ele, todos os dias de minha vida, e a fim de Lhe ser mais fiel do que tenho sido até agora.
-
-Na presença de toda a corte celeste, escolho-Vos hoje para minha Mãe e Senhora. Entrego-Vos e consagro-Vos, na qualidade de escravo, o meu corpo e a minha alma, os meus bens interiores e exteriores, e o próprio valor das minhas boas ações passadas, presentes e futuras, deixando-Vos inteiro e pleno direito de dispor de mim e de tudo o que me pertence, sem exceção, segundo o vosso beneplácito, para a maior glória de Deus, no tempo e na eternidade.
-
-Recebei, ó Virgem benigna, esta pequena oferta da minha escravidão, em honra e união daquela submissão que a Sabedoria Eterna quis ter à vossa maternidade; em homenagem ao poder que tendes ambos sobre este vermezinho e miserável pecador; e em ação de graças pelos privilégios com que a Santíssima Trindade Vos favoreceu. Protesto que quero doravante, como vosso verdadeiro escravo, procurar a vossa honra e obedecer-Vos em todas as coisas.
-
-Ó Mãe admirável, apresentai-me ao vosso querido Filho na qualidade de escravo eterno, a fim de que, tendo-me Ele resgatado por Vós, por Vós me receba! Ó Mãe de misericórdia, concedei-me a graça de obter a verdadeira Sabedoria de Deus e de colocar-me, para esse fim, no número daqueles que amais, ensinais, guiais, sustentais e protegeis como vossos filhos e vossos escravos.
-
-Ó Virgem fiel, tornai-me em todas as coisas um tão perfeito discípulo, imitador e escravo da Sabedoria Encarnada, Jesus Cristo, vosso Filho, que eu chegue, por vossa intercessão e a vosso exemplo, à plenitude da sua idade na Terra e da sua glória no Céu. Amém!`}
           </CardContent>
         </Card>
       )}
@@ -1039,8 +987,7 @@ Recebei, ó Virgem benigna, esta pequena oferta da minha escravidão, em honra e
                   isCompleted={isDayCompleted(diaInfo.dia)}
                   onToggle={() => toggleDay(diaInfo.dia)}
                   onOpenFormula={() => {
-                    setShowFormula(true);
-                    window.scrollTo({ top: 300, behavior: "smooth" });
+                    window.open("https://drive.google.com/file/d/1VTgaTBlEVmh_ahCjsw0bEC2KXR7QFhih/view?usp=sharing", "_blank", "noopener,noreferrer");
                   }}
                 />
               </TabsContent>
