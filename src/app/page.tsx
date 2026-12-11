@@ -56,7 +56,7 @@ const marianDevotions = [
   { name: 'Apresentação de N.S.', imageUrl: '/images/postimg/3Js86PzK_image.png', novenaId: 'apresentacao_ns', feastDay: '21 de Novembro' },
   { name: 'N.S. da Saúde', imageUrl: '/images/postimg/RCdhqSqh_image.png', novenaId: 'ns_saude', feastDay: '21 de Novembro' },
   { name: 'N.S. das Graças', imageUrl: '/images/postimg/SsBDK7HJ_Design-sem-nome-2.png', novenaId: 'gracas', feastDay: '27 de Novembro' },
-  { name: 'Imaculada Conceição', imageUrl: 'https://iili.io/KpAtISf.png', novenaId: 'imaculada_conceicao', feastDay: '08 de Dezembro' },
+  { name: 'Imaculada Conceição', imageUrl: '/images/santos/ext_87fee87d8282.png', novenaId: 'imaculada_conceicao', feastDay: '08 de Dezembro' },
 ]
 
 
@@ -639,7 +639,7 @@ export default function Home() {
         return {
           id: 'natal_sao_leao',
           name: 'São Leão Magno',
-          imageUrl: 'https://iili.io/ffgFVsI.jpg',
+          imageUrl: '/images/santos/ext_b3599b38eead.jpg',
           month: 'Dezembro',
           startDate: '16/12',
           endDate: '24/12',
@@ -650,7 +650,7 @@ export default function Home() {
         return {
           id: 'natal_familia',
           name: 'Sagrada Família',
-          imageUrl: 'https://iili.io/ffgFVsI.jpg',
+          imageUrl: '/images/santos/ext_b3599b38eead.jpg',
           month: 'Dezembro',
           startDate: '16/12',
           endDate: '24/12',

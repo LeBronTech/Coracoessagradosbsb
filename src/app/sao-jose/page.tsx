@@ -80,7 +80,7 @@ export default function SaoJosePage() {
                 <header className="bg-gradient-to-r from-green-800 via-green-700 to-green-800 text-white py-16 px-4 shadow-2xl relative overflow-hidden">
                     <div
                         className="absolute inset-0 bg-cover bg-center opacity-10 mix-blend-overlay"
-                        style={{ backgroundImage: `url('${getProxiedImageUrl('https://iili.io/fj7jrtj.png')}')` }}
+                        style={{ backgroundImage: `url('${getProxiedImageUrl('/images/santos/ext_7bbd99bf4a61.png')}')` }}
                     ></div>
                     <div className="container mx-auto max-w-7xl relative z-10">
                         <Link href="/" onClick={handleBackTransition} className="inline-flex items-center text-green-100 hover:text-white mb-6 transition-colors">

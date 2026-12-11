@@ -73,7 +73,7 @@ export const LoadingScreen = ({ isLoading, theme = 'default', targetPath, onFini
       {activeTheme === 'sao-jose' && (
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-10 mix-blend-overlay pointer-events-none select-none"
-          style={{ backgroundImage: `url('${getProxiedImageUrl('https://iili.io/fj7jrtj.png')}')` }}
+          style={{ backgroundImage: `url('${getProxiedImageUrl('/images/santos/ext_7bbd99bf4a61.png')}')` }}
         />
       )}
 
