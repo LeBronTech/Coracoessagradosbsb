@@ -112,6 +112,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: "Novena a São José Operário",
     description: "Esta é uma novena tradicional em honra a São José, pai virginal de Nosso Senhor. A oração pode ser feita a qualquer tempo do ano, mas é especialmente recomendada do dia 22 ao 30 de abril, véspera da festa de São José Operário.",
     image: "/images/santos/ext_12bc678506d7.png",
+    image: "https://i.postimg.cc/9QfFWvTB/image.png",
     initialPrayer: `<p>Não me lembro de até hoje lhe ter pedido alguma coisa que não me tenha concedido, nem posso pensar sem admiração nas graças que Deus me tem concedido por sua intercessão e nos perigos de que me tem livrado, tanto para a alma como para o corpo. Parece-me que Deus concede aos outros santos a graça de nos auxiliar nesta ou naquela necessidade, mas sei por experiência que São José nos socorre em todas, como se Nosso Senhor quisesse fazer-nos compreender que, assim como Ele lhe era submisso na terra, porque estava no lugar de pai e como tal era chamado, também no céu não pode recusar-lhe nada. <em>(Santa Teresa d’Ávila)</em></p>`,
     finalPrayer: `<h4 class="section-title">Oração Final</h4><div class="prayer-block"><p>Glorioso São José, que fostes exaltado pelo Eterno Pai, obedecido pelo Verbo Encarnado, favorecido pelo Espírito Santo e amado pela Virgem Maria; louvo e bendigo a Santíssima Trindade pelos privilégios e méritos com que vos enriqueceu. Sois poderosíssimo e jamais se ouviu dizer que alguém tenha recorrido a vós e fosse por vós desamparado. Sois o consolador dos aflitos, o amparo dos míseros e o advogado dos pecadores. Acolhei, pois, com bondade paternal a quem vos invoca com filial confiança e alcançai-me as graças que vos peço nesta novena. Eu vos escolho por meu especial protetor. Sede, depois de Jesus e Maria, minha consolação nesta terra, meu refúgio nas desgraças, meu guia nas incertezas, meu conforto nas tribulações, meu pai solícito em todas as necessidades. Obtende-me, finalmente, como coroa dos vossos favores, uma boa e santa morte na graça de Nosso Senhor. Amém.</p></div>`,
     days: [
@@ -167,6 +168,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: "Novena a São José - 19 de Março",
     description: "Novena em honra a São José, esposo de Maria Santíssima e pai nutrício de Jesus, celebrada em preparação para sua festa em 19 de março.",
     image: "/images/santos/sao-jose-nazare.jpg",
+    image: "https://iili.io/fj7jrtj.png",
     finalPrayer: `<div class="final-prayer-text"><h4 class="section-title">Oração final para todos os dias</h4><div class="prayer-block"><p>Lembrai-vos, ó puríssimo Esposo da Virgem Maria, ó meu doce Protetor São José, que jamais se ouviu dizer que alguém tivesse invocado vossa proteção, implorando vosso socorro e não fosse por vós consolado.</p><p>Com grande confiança, venho a vossa presença recomendar-me fervorosamente a vós. Não desprezeis as minhas súplicas, ó pai adotivo do Redentor, mas dignai-vos acolhê-la piedosamente. Assim seja.</p><p class="mt-4"><b>ANT.</b> José, filho de Davi, não temas receber Maria, vossa Esposa Santíssima, em vossa companhia, porque o que ela leva em suas puríssimas entranhas é obra do Espírito Santo.</p><p class="mt-2">V. Rogai por nós, José santíssimo.<br>R. Para que sejamos dignos das promessas de Cristo.</p><p class="mt-4 font-semibold">Oremos: Ó Jesus, que por uma inefável providência, dignastes-Vos escolher o bem-aventurado esposo de Vossa Mãe Santíssima; concedei-nos que aquele mesmo que veneramos como protetor, mereçamos tê-lo no céu por nosso intercessor. Vós que viveis e reinais por todos os séculos dos séculos. Amém.</p><p class="mt-4 italic">Pede-se agora a graça que necessita conseguir.</p><p class="mt-2">Para melhor alcançar as graças pedidas, rezaremos sete Pais-Nossos, sete Ave-Marias e sete Glórias ao Pai em honra das alegrias e dores do glorioso patriarca.</p></div></div>`,
     days: [
       {
@@ -794,6 +796,14 @@ export const novenaData: Record<string, Novena> = {
         content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, mesmo pregado à cruz em forma de X durante dois dias, não cessastes de pregar o Evangelho aos que se aproximavam, até entregardes a vossa alma ao Pai no dia 30 de novembro.</p><p class="mt-3">Intercedei por mim e por todos os meus familiares para que alcancemos a graça da perseverança final e possamos contemplar a Deus face a face na eternidade.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor nosso Deus, pela intercessão de Santo André Apóstolo, concedei-nos a graça que humildemente Vos suplicamos nesta novena, se for para a Vossa maior glória e salvação da nossa alma. Amém.</p></div></div>`
       }
     ]
+    description: 'Irmão de São Pedro e primeiro a seguir o Cristo, Santo André é padroeiro da Escócia e intercede por todos que buscam vocações.',
+    initialPrayer: `<div class="prayer-block"><p>Oração Inicial para todos os dias.</p></div>`,
+    finalPrayer: `<div class="prayer-block"><p>Oração Final para todos os dias.</p></div>`,
+    days: Array.from({ length: 9 }, (_, i) => ({
+      day: `${i + 1}º Dia`,
+      title: `Oração do ${i + 1}º Dia`,
+      content: `<div class="day-specific-content"><p>Conteúdo da oração para o ${i + 1}º dia da novena.</p></div>`
+    }))
   },
   /* imaculada_conceicao moved to the end of novenaData to appear last in lists */
   teresinha: {
@@ -801,6 +811,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena Milagrosa de Santa Terezinha do Menino Jesus',
     description: 'A Novena das Rosas — “Do céu eu farei cair sobre a Terra uma chuva de Rosas”.',
     image: '/images/santos/ext_4991795d56c5.png',
+    image: 'https://i.postimg.cc/G2y7k85b/image.png',
     initialPrayer: `<div class="initial-prayer-text w-full flex justify-center"><div class="novena-rosas-container w-full text-center py-2 my-2"><span class="novena-rosas-title font-novena-rosas text-4xl sm:text-5xl md:text-6xl text-rose-200 font-normal tracking-wide whitespace-nowrap drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] inline-block">Novena das Rosas</span></div></div>`,
     finalPrayer: `<div class="final-prayer-text"><div class="p-4 bg-rose-50/60 dark:bg-rose-950/20 border border-rose-200/60 dark:border-rose-900/30 rounded-xl text-center mt-4"><p class="text-sm sm:text-base font-serif italic text-rose-800 dark:text-rose-200 font-medium">“Do céu eu farei cair sobre a Terra uma chuva de Rosas”</p><p class="text-xs sm:text-sm font-semibold text-rose-900 dark:text-rose-200 mt-2">Santa Terezinha do Menino Jesus e da Sagrada Face, rogai por nós <span class="font-normal italic">(por mim ou nome da pessoa por quem está intercedendo)</span>.</p></div></div>`,
     days: [
@@ -857,6 +868,8 @@ export const novenaData: Record<string, Novena> = {
     description: 'Padroeiro dos médicos e artistas, reze pela saúde e pela inspiração divina.',
     initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial (Para todos os dias)</h4><p class="font-semibold italic mb-2">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><p class="mb-2">Glorioso São Lucas, que tivestes a graça de ser inspirado por Deus Altíssimo para escrever o Seu santo Evangelho, rogai por todos nós, para que sejamos sempre fiéis estudiosos das Sagradas Escrituras e confiantes seguidores de Cristo. Santo evangelista, intercedei por nós!</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mt-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Ó São Lucas, glorioso apóstolo e evangelista, eu vos saúdo pelo Coração de Jesus; e pela alegria e doçura que o vosso coração sentiu ao registrar os ensinamentos do Divino Mestre. Alcançai-me a graça de seguir com fidelidade a Jesus, pelo seu caminho, com a sua verdade em favor da vida. Ó meu bom São Lucas, médico que, com vossas santas mãos — invocando o nome de Deus —, curastes tantos enfermos de graves enfermidades, rogai ao bom Jesus que me livre das enfermidades do corpo e do espírito, se for do agrado de Deus, para a maior glória por toda a eternidade. Amém!</p></div></div></div>`,
     finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 3 Pai-Nossos, 3 Ave-Marias e 3 Glórias ao Pai.</div><p class="text-center font-bold text-primary mt-2">São Lucas Evangelista, rogai por nós!</p></div></div>`,
+    initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><p>Comecemos, Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><p>Caro São Lucas, amo-te de todo o coração. Inflamar meu coração com um amor ardente a Deus e adoração à Trindade.</p><p class="italic my-4">Por favor, interceda por mim e ajude-me nesta necessidade: (pense em sua necessidade)</p><p>São Lucas, por favor, ajude-me a crescer na graça e na santidade, mas acima de tudo, para que eu possa descansar contigo na eternidade, ajude-me a fazer a vontade de Deus a cada dia com o melhor de minha capacidade. Ajude-me a ouvir a voz do meu Pai e amar a todos com todo o meu coração. Querido São Lucas, eu te amo.</p></div></div>`,
+    finalPrayer: `<div class="final-prayer-text"><p class="mt-4 font-semibold">Rezar um Pai Nosso, uma Ave Maria e um Glória ao Pai.</p></div>`,
     days: [
       { day: 'Primeiro Dia', title: 'São Lucas, Evangelista da Misericórdia', content: `<div class="day-specific-content"><p>São Lucas, médico e evangelista, foste escolhido pelo Espírito Santo para escrever o Evangelho que revela o rosto misericordioso de Jesus. No teu relato, encontramos as parábolas do Filho Pródigo, do Bom Samaritano e do Publicano — sinais concretos do amor de Deus que perdoa e acolhe.</p><p>Neste primeiro dia, peço tua intercessão para que meu coração se abra à misericórdia divina. Ajuda-me a reconhecer minha necessidade de Deus e a acolher o Seu perdão com gratidão.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que escolhestes São Lucas para anunciar com palavras e escritos o mistério do vosso amor, concedei pela sua intercessão que possamos crescer na fé e na caridade. Por Cristo nosso Senhor. Amém.</p></div>` },
       { day: 'Segundo Dia', title: 'São Lucas, Padroeiro dos Médicos', content: `<div class="day-specific-content"><p>São Lucas, foste médico do corpo e da alma. Acompanhastes São Paulo em suas viagens missionárias e cuidastes dos enfermos com caridade e competência. O teu Evangelho mostra Jesus curando os doentes, libertando os oprimidos e restaurando a saúde de corpo e espírito.</p><p>Neste segundo dia, encomendo à tua intercessão todas as pessoas que sofrem de enfermidades físicas e mentais. Peço especialmente pela saúde de [minha intenção]. Intercede junto ao Divino Médico para que traga alívio, cura e consolo.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, fonte de toda cura, pela intercessão de São Lucas, abençoai os médicos, enfermeiros e todos os cuidadores da saúde. Concedei alívio aos doentes e restauração segundo a vossa vontade. Por Cristo nosso Senhor. Amém.</p></div>` },
@@ -867,6 +880,15 @@ export const novenaData: Record<string, Novena> = {
       { day: 'Sétimo Dia', title: 'São Lucas, Oração pelos Doentes', content: `<div class="day-specific-content"><p>São Lucas, foste fiel companheiro de São Paulo e testemunha do poder de cura que Jesus concedeu aos seus apóstolos. No teu Evangelho, vemos Jesus impondo as mãos sobre os doentes e restaurando-lhes a saúde e a dignidade.</p><p>Neste sétimo dia, encomendo à tua intercessão todas as pessoas internadas em hospitais, em tratamento médico ou passando por sofrimento físico. Peço alívio nas dores, força nos corações e cura segundo a vontade de Deus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que curais as nossas enfermidades e consolais os corações atribulados, pela intercessão de São Lucas, derramai a vossa bênção sobre todos os doentes e concedei-lhes alívio e esperança. Por Cristo nosso Senhor. Amém.</p></div>` },
       { day: 'Oitavo Dia', title: 'São Lucas, Modelo de Fidelidade', content: `<div class="day-specific-content"><p>São Lucas, foste um discípulo fiel, que acompanhou Paulo até o fim e deixaste para a Igreja um testemunho escrito do amor de Cristo. Ensina-nos a ser fiéis na oração, no serviço e no amor ao Evangelho.</p><p>Neste oitavo dia, peço tua intercessão para que eu seja perseverante na fé, mesmo diante das dificuldades. Que eu possa seguir Jesus com alegria e entregar a minha vida ao serviço do Reino de Deus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que chamais cada um de nós à santidade e ao serviço, pela intercessão de São Lucas, concedei-nos a graça de ser fiéis discípulos de vosso Filho, testemunhando o vosso amor em tudo o que fizermos. Por Cristo nosso Senhor. Amém.</p></div>` },
       { day: 'Nono Dia', title: 'São Lucas, Intercessor pela Salvação', content: `<div class="day-specific-content"><p>São Lucas, no teu Evangelho, mostras que Jesus veio "buscar e salvar o que estava perdido". Ensina-nos que ninguém está fora do alcance da misericórdia de Deus e que a salvação está disponível para todos que se arrependem e crêem.</p><p>Neste nono e último dia, encomendo à tua intercessão a minha salvação e a de todos os meus entes queridos. Peço que, ao final da vida, possamos contemplar o rosto de Deus na eternidade.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Salvador, pela intercessão de São Lucas, concedei-nos a graça da perseverança final e a alegria de contemplar-vos face a face no céu. Por Cristo nosso Senhor. Amém.</p></div>` }
+      { day: 'Primeiro Dia', title: '', content: '' },
+      { day: 'Segundo Dia', title: '', content: '' },
+      { day: 'Terceiro Dia', title: '', content: '' },
+      { day: 'Quarto Dia', title: '', content: '' },
+      { day: 'Quinto Dia', title: '', content: '' },
+      { day: 'Sexto Dia', title: '', content: '' },
+      { day: 'Sétimo Dia', title: '', content: '' },
+      { day: 'Oitavo Dia', title: '', content: '' },
+      { day: 'Nono Dia', title: '', content: '' }
     ]
   },
   pedro_alcantara: {
@@ -1289,6 +1311,13 @@ export const novenaData: Record<string, Novena> = {
         content: contents[i]
       };
     })
+    initialPrayer: '',
+    finalPrayer: '',
+    days: Array.from({ length: 9 }, (_, i) => ({
+      day: `${i + 1}º Dia`,
+      title: '',
+      content: ''
+    }))
   },
   joao_xxiii: {
     saintName: 'São João XXIII',
@@ -1325,6 +1354,13 @@ export const novenaData: Record<string, Novena> = {
         content: contents[i]
       };
     })
+    initialPrayer: '',
+    finalPrayer: '',
+    days: Array.from({ length: 9 }, (_, i) => ({
+      day: `${i + 1}º Dia`,
+      title: '',
+      content: ''
+    }))
   },
   imaculada_conceicao: {
     saintName: 'Imaculada Conceição',
@@ -1427,6 +1463,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena de N.S. de Guadalupe',
     description: 'Padroeira das Américas. Reze pedindo proteção e consolo maternal.',
     image: '/images/santos/ext_1cbb1875c348.jpg',
+    image: 'https://images.cdn-files-a.com/uploads/5860772/2000_63cdf81a70b88.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <p class="italic">Pelo Sinal da Santa Cruz ♱<br/>Vinde Espírito Santo ❦</p>
         <h4 class="section-title">Oração inicial para todos os dias</h4>
@@ -1542,6 +1579,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena a Santa Luzia',
     description: 'Padroeira dos olhos. Peça pela saúde da visão física e espiritual.',
     image: '/images/santos/ext_9bc32805b453.png',
+    image: 'https://iili.io/ffgqFiN.png',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração Preparatória</h4>
         <p class="italic mb-4">Reza-se no início de todos os dias da novena, antes da meditação.</p>
@@ -1646,6 +1684,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena a São João da Cruz',
     description: 'Doutor da Igreja. Mestre da vida espiritual na busca pela união com Deus.',
     image: '/images/santos/ext_1e31b74701c7.jpg',
+    image: 'https://iili.io/ffgFMWN.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração Inicial</h4>
         <div class="prayer-block">
@@ -1801,6 +1840,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena de Natal (São Leão Magno)',
     description: 'Prepare-se para o Natal com as meditações profundas de São Leão Magno.',
     image: '/images/santos/ext_b3599b38eead.jpg',
+    image: 'https://iili.io/ffgFVsI.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração Inicial</h4>
         <div class="prayer-block">
@@ -1912,6 +1952,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena de Natal em Família',
     description: 'Reúna sua família para celebrar o nascimento de Jesus com meditações diárias.',
     image: '/images/santos/ext_b3599b38eead.jpg',
+    image: 'https://iili.io/ffgFVsI.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração Inicial</h4>
         <div class="prayer-block">
@@ -2055,6 +2096,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena a Santa Maria Mãe de Deus',
     description: 'Comece o ano novo sob a proteção da Mãe de Deus e da Igreja.',
     image: '/images/santos/ext_8e01115f07b6.png',
+    image: 'https://iili.io/ffrKfol.png',
     initialPrayer: `<div class="initial-prayer-text">
         <p class="italic">Pelo Sinal da Santa Cruz ♱<br/>Em nome do Pai e do Filho e do Espírito Santo.</p>
         <h4 class="section-title">Oração inicial para todos os dias</h4>
@@ -2159,6 +2201,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena da Epifania',
     description: 'Contemple a manifestação de Jesus aos Reis Magos e a todos os povos.',
     image: '/images/santos/ext_faa999b310cc.jpg',
+    image: 'https://iili.io/ffgF6ge.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração para todos os dias</h4>
         <div class="prayer-block">
@@ -2259,6 +2302,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena a Santo Antão',
     description: 'Pai do monaquismo cristão e protetor contra as tentações.',
     image: '/images/santos/ext_64390e2a396c.jpg',
+    image: 'https://i.pinimg.com/736x/cf/a9/b6/cfa9b672576ad12bf372aecd49d2ef60.jpg',
     initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><p>Pelo sinal da Santa Cruz, livrai-nos, Deus, nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém.</p></div></div>`,
     finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração Final</h4><div class="prayer-block"><p>Ó Deus, que permitistes que, mesmo na solidão de uma gruta, no deserto, o demónio perturbasse Santo Antão com violentas tentações, mas lhe destes força de vencê-las, enviai-me, do céu, o Vosso socorro, because eu vivo num ambiente minado de tentações que me agridem, pelo celular, rádio, televisão, novelas, bailes, cinemas, revistas, propagandas e maus companheiros.</p><p>Santo Antão, ficai sempre ao meu lado; vós que vencestes o demônio, na aparência de um bicho imundo, me dareis força na tentação. Amém.</p><p class="mt-4 font-semibold">Santo Antão, rogai por nós!</p></div></div>`,
     days: [
@@ -2314,6 +2358,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena de São Sebastião',
     description: 'Novena em honra a São Sebastião, mártir da fé e protetor contra pestes e adversidades.',
     image: '/images/santos/ext_f027a13a351b.png',
+    image: 'https://iili.io/fWNLcba.png',
     initialPrayer: `<div class="initial-prayer-text">
       <div class="prayer-block">
         <p>Em nome do Pai, do Filho e do Espirito Santo. Amém.</p>
@@ -2515,6 +2560,7 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena de São Francisco de Sales',
     description: 'Doutor da Igreja, mestre da mansidão e padroeiro dos escritores.',
     image: '/images/santos/ext_fdd9b976b6de.png',
+    image: 'https://iili.io/fWNLRUP.png',
     initialPrayer: `<div class="initial-prayer-text">
       <div class="prayer-block">
         <p>Ó bem-aventurado São Francisco de Sales, em tua vida sobressaíste em todas as virtudes, no amor à Deus e ao próximo, no exemplo de mansidão e amabilidade e no fervor missionário.</p>
@@ -2572,10 +2618,11 @@ export const novenaData: Record<string, Novena> = {
           <p class="mt-4">Na defesa da fé conduziu-o tanto o seu amor pela Igreja como também seu zelo pela salvação dos homens. Francisco estava convencido de que “quem fala com amor, prega suficientemente contra a heresia”. No seu memorial mostra-se disposto a concessões amplas “desde que se conserve a Fé” a qual defende com toda força e com todo o amor.</p>
         </div>`
       },
+      ...[truncated for diff preview]
       {
-        day: '4º Dia',
-        title: 'O Renovador da Igreja',
-        content: `<div class="day-specific-content">
+  day: '4º Dia',
+    title: 'O Renovador da Igreja',
+      content: `<div class="day-specific-content">
           <h4 class="section-title">Meditação</h4>
           <p>No seu discurso inaugural como Preboste, Francisco de Sales confessou a culpa coletiva da Igreja no cisma: culpa coletiva pelos males entre o clero e a decadência na vida religiosa. Como bispo, trabalhava sistematicamente na reforma da Igreja, cujo efeito repercutia além das fronteiras de sua diocese.</p>
           <p class="mt-4">Antes de tudo, exortava os sacerdotes ao estudo, pois, dizia ele: “A ciência é o oitavo sacramento para o clero”. Deu-lhes uma instrução fundamental sobre a administração do sacramento da Penitência e decretou, nos sínodos diocesanos, as diretrizes necessárias para a renovação da pastoral. Para a admissão à Ordem sacerdotal e para a transmissão de uma paróquia, ele insistia na aptidão necessária. Nomeava sacerdotes exemplares e capacitados para os cargos importantes e lhes dava a sua total confiança.</p>
@@ -2583,11 +2630,11 @@ export const novenaData: Record<string, Novena> = {
           <p class="mt-4">Primeiramente Francisco catequizava pessoalmente na sé episcopal e organizava, mais tarde, a catequese em toda a diocese, para remediar a ignorância do povo. Ele promovia o ensino para todos, nomeando religiosos com o fim de fundarem e dirigirem escolas.</p>
           <p class="mt-4">A força motriz mais eficaz da renovação era o exemplo de sua própria vida, que se distinguia fundamentalmente da conduta de muitos bispos daquela época. Nas suas visitas canônicas ele chegava aos lugares mais remotos de sua diocese. Ele pregava, administrava o sacramento da Crisma, mas também aconselhava e consolava. Assim, os fieis chegaram a conhecer, estimar e amar o seu bispo; e com isso o coração se lhes abriu para a renovação da vida cristã.</p>
         </div>`
-      },
-      {
-        day: '5º Dia',
-        title: 'O Guia da Perfeição',
-        content: `<div class="day-specific-content">
+},
+{
+  day: '5º Dia',
+    title: 'O Guia da Perfeição',
+      content: `<div class="day-specific-content">
           <h4 class="section-title">Meditação</h4>
           <p>Vida verdadeiramente religiosa não pode restringir-se a cumprir mais ou menos os deveres religiosos e, fora disso, levar uma vida de ateu. Já antes de sua ordenação sacerdotal, Francisco fundara a confraria da Santa Cruz, que obrigava os seus membros à recepção mais frequente dos sacramentos, a prática da caridade fraterna e à ação apostólica. Mais tarde, graças a seus sermões, um número cada vez maior de fieis de diversos estados de vida, sentia-se atraído a uma vida religiosa mais intensa e lhe pedia instruções mais explícitas.</p>
           <p class="mt-4">Apesar de todo o peso que lhe causaram os deveres do encargo de administrar e de reformar a diocese, o bispo assumiu pessoalmente a direção espiritual de tais pessoas, mediante escritos básicos, entrevistas e inúmeras cartas, demonstrava-lhes um caminho para a plenitude da vida cristã, apropriado para o estado e nas circunstâncias de vida em questão.</p>
@@ -2595,11 +2642,11 @@ export const novenaData: Record<string, Novena> = {
           <p class="mt-4">Para que, no entanto, cada um possa escolher o caminho que lhe é apropriado, Francisco recomenda insistentemente confiar-se a um guia espiritual experimentado, o qual poderá ser consultado conforme a necessidade. Francisco era o mais excelente guia para a perfeição.</p>
           <p class="mt-4">Pela sua “Filoteia” Francisco de Sales é reconhecido como mestre de piedade. O Concílio Vaticano II confirmou sua doutrina sobre a vocação de todos à santidade. O Papa São Paulo VI o chama de “novo professor da vida espiritual”.</p>
         </div>`
-      },
-      {
-        day: '6º Dia',
-        title: 'O Doutor do Amor de Deus',
-        content: `<div class="day-specific-content">
+},
+{
+  day: '6º Dia',
+    title: 'O Doutor do Amor de Deus',
+      content: `<div class="day-specific-content">
           <h4 class="section-title">Meditação</h4>
           <p>“A devoção não é mais do que uma agilidade e vivacidade espiritual com que a caridade produz em nós as suas obras, ou nós as fazemos por ela, com prontidão e complacência”; ela é “um degrau mais alto do amor”. No “Tratado do Amor de Deus” Francisco de Sales fundamentou teologicamente e levou até o mais alto grau da mística esta constatação já apresentada no primeiro capítulo da Filoteia.</p>
           <p class="mt-4">Fundamento de sua doutrina é, em contraposição à doutrina de Calvino, a imagem otimista de Deus e do homem. A essência de Deus é o amor, o imanente fluxo divino da vida. É próprio do amor difundir-se e comunicar-se. Por isso Deus criou o mundo como revelação de sua essência e o ser humano como sua coroação, conforme sua imagem e semelhança.</p>
@@ -2607,48 +2654,48 @@ export const novenaData: Record<string, Novena> = {
           <p class="mt-4">Por amor, Deus uniu-se à natureza humana na pessoa do Verbo encarnado. Mediante a graça santificante – Francisco de Sales a chama de ‘santo amor’ – que nos faz membros do seu Corpo Místico, seremos participantes da vida divina e capacitados a corresponder ao amor. “O amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado” (Rm 5,5).</p>
           <p class="mt-4">“Em que consiste a perfeição? É seguro que ela consiste no santo amor, que abrange o amor a Deus e ao próximo. No entanto, segundo opinião comum, não são chamados perfeitos aqueles que possuem o santo amor, mas somente os que o possuem num grau sublime e primoroso, quer dizer, aqueles que têm um excelente amor a Deus e ao próximo” (DA 12, 172).</p>
         </div>`
-      },
-      {
-        day: '7º Dia',
-        title: 'O Fundador de Ordem Religiosa',
-        content: `<div class="day-specific-content">
+},
+{
+  day: '7º Dia',
+    title: 'O Fundador de Ordem Religiosa',
+      content: `<div class="day-specific-content">
           <h4 class="section-title">Meditação</h4>
           <p>A aspiração à perfeição, na escola de São Francisco de Sales, despertava em algumas pessoas o desejo de se consagrarem exclusivamente a Deus na vida religiosa. Para homens haviam novas ordem florescentes. Mulheres, porém, idosas ou viúvas, moças de frágil constituição ou com defeitos corporais, não conseguiam ser admitidas nas Ordens existentes. Para elas Francisco de Sales, juntamente com Joana Francisca de Chantal, criou um “refúgio” na Visitação: sem austeridades externas e sem o Ofício prolongado no coro, porém com a abnegação radical ao amor próprio. Suas filhas espirituais deveriam ter “os pés calçados, porém o coração descalço”.</p>
           <p class="mt-4">Na primeira fase da Visitação até a mudança em uma Ordem enclausurada, as Irmãs não fizeram votos solenes, mas, mediante uma simples oblação, dedicavam-se a Deus e ao serviço na comunidade. “Nós não temos nenhum outro vínculo senão o vínculo do amor”, escrevera o fundador no livro das profissões, “pois ele é o vínculo da perfeição”.</p>
           <p class="mt-4">Antes de tudo, ele queria dar a Deus “Filhas de Oração”. E isso aconteceu. Elas progrediram muito na aspiração à perfeição e algumas aos mais elevados graus da oração. Assim, na pessoa de Santa Margarida Maria Alacoque, a Visitação estava preparada para receber e para guardar as revelações do Sagrado Coração de Jesus.</p>
           <p class="mt-4">Conforme a intenção do Santo Fundador, as Irmãs deveriam unir o serviço de Maria aos pés do Mestre ao serviço de Marta. Por isso, nos primeiros tempos elas desempenhavam o serviço aos pobres e enfermos fora do mosteiro e aceitavam temporariamente algumas senhoras que aspiravam a uma vida cristã, para os exercícios na sua comunidade. Quando, por motivo da clausura papal, isso não foi mais possível, restava, pela prática do amor cordial entre as Irmãs, ainda bastante oportunidade para o serviço de Marta. Desde o início o espírito da Visitação era um espírito de humildade e suavidade.</p>
         </div>`
-      },
-      {
-        day: '8º Dia',
-        title: 'O Homem de Oração',
-        content: `<div class="day-specific-content">
+},
+{
+  day: '8º Dia',
+    title: 'O Homem de Oração',
+      content: `<div class="day-specific-content">
           <h4 class="section-title">Meditação</h4>
           <p>O relacionamento entre Deus e o homem possibilita a “elevação do coração” a Deus na oração. Para Francisco de Sales a oração é expressão do amor e, juntamente com os sacramentos, o alimento principal para o seu crescimento.</p>
           <p class="mt-4">Francisco de Sales apreciava todas as formas de oração comunitária, especialmente a oração litúrgica da Igreja. Ele louvava o Ofício solene do seu cabido e participava dele de boa vontade. Defendia a oração precatória e a invocação dos Santos, especialmente de N.S.. Pela sua intercessão, em Paris, viu-se livre de mais profunda angústia. Em agradecimento ele fez a promessa de rezar o rosário todos os dias, o que cumpriu até o fim da vida.</p>
           <p class="mt-4">Na sua vida de oração e na sua doutrina sobre a vida espiritual, Francisco de Sales dá a preferência à oração interior. Para exercer-se nela, ele ofereceu um método simples. Nas dificuldades oferecia conselhos concretos, de maneira comum na “Filoteia” e, de modo individual, em muitas cartas. Pelo exercício fiel, sob a influência da graça, esse método pode ser simplificado ou até se tornar desnecessário; então, no diálogo do amor, a oração meditativa passa para a contemplativa. Francisco de Sales descreveu isso no “Tratado do Amor de Deus” em suas diversas formas e degraus.</p>
           <p class="mt-4">A oração interior não deve ser isolada da vida, ela deve levar a uma convivência íntima com Deus no recolhimento espiritual, deve levar à expressão espontânea do amor na situação concreta da vida, por meio de pensamentos frequentes em Deus em curtas e fervorosas elevações do coração. “Ora, é neste exercício de recolhimento espiritual e das orações jaculatórias que se estriba a grande obra da devoção; pode suprir a falta de todas as outras orações, mas a falta dele quase não pode ser compensado por nenhum outro meio. Sem ele, não se pode seguir bem a vida contemplativa e nem tampouco desempenhar bem a vida ativa.”</p>
         </div>`
-      },
-      {
-        day: '9º Dia',
-        title: 'Todo Dedicado a Deus',
-        content: `<div class="day-specific-content">
+},
+{
+  day: '9º Dia',
+    title: 'Todo Dedicado a Deus',
+      content: `<div class="day-specific-content">
           <h4 class="section-title">Meditação</h4>
           <p>O amor não apenas se manifesta na oração, enchendo-nos de “entusiasmo e de fogo abrasador de Deus”, mas, se ele for autêntico, “difundirá em nós a sólida resolução, a firmeza de ânimo e a inviolável obediência requerida para cumprir as determinações da Vontade divina” (TAD VI, 1). Francisco de Sales vivia de modo exemplar este amor ativo.</p>
           <p class="mt-4">Ele não conhece apenas a vontade de Deus revelada nos mandamentos, conselhos e inspirações, que podemos aceitar ou rejeitar, mas também a Vontade do seu beneplácito, reconhecível nos acontecimentos, nos desígnios da Providência. “Contemplando o mal em si, certamente ninguém o pode amar; contemplando-o, no entanto, na sua origem, isto é, na Providência divina, então ele se torna infinitamente amável” (TAD IX, 8), pois a Vontade de Deus é sempre o seu amor”.</p>
           <p class="mt-4">A entrega à Vontade de Deus capacita São Francisco de Sales, mesmo em momentos dolorosíssimos – como a morte de sua mãe extremamente amada – de dizer com perfeita resignação: “Deus seja bendito!”. Logo após a fundação da Visitação, quando a Madre Chantal adoecera gravissimamente, ele aguardava o desfecho da doença com santa resignação; estava disposto a aceitar a Vontade de Deus.</p>
           <p class="mt-4">“Quando fui sagrado bispo”, confessa ele mais tarde, “Deus me tirou de mim mesmo, para me querer só para si; então ele me deu ao povo, quer dizer, ele me transformou de tal maneira que de lá por diante não vivia mais para mim”, porém para o seu povo. É esse o mais profundo mistério de sua santidade: o êxtase da ação ou da vida. Nisso ele vê realizada a palavra de São Paulo: “Eu vivo, mas já não sou eu, é Cristo que vive em mim” (Gl 2, 20).</p>
         </div>`
-      }
+}
     ]
   },
-  ns_candeias: {
-    saintName: 'N.S. das Candeias',
+ns_candeias: {
+  saintName: 'N.S. das Candeias',
     novenaTitle: 'Novena a N.S. das Candeias',
-    description: 'Celebração da Apresentação do Senhor e Purificação de Maria.',
-    image: '/images/santos/ext_ea121d46c497.jpg',
-    initialPrayer: `<div class="initial-prayer-text">
+      description: 'Celebração da Apresentação do Senhor e Purificação de Maria.',
+        image: 'https://i.postimg.cc/d1wh01Cn/ns-candeias.jpg',
+          initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Como rezar esta Novena</h4>
         <p>Inicia-se com o Sinal da Cruz: Em nome do Pai e do Filho e do Espírito Santo. Amém.</p>
         <p>Reza-se todos os dias as 3 saudações e jaculatórias;</p>
@@ -2663,7 +2710,7 @@ export const novenaData: Record<string, Novena> = {
         <p class="mt-4"><b>III. Saudação:</b> Saudamos-vos, Senhora das Candeias, doce Mãe de Deus, por bondade satisfazeis aos romeiros que de todas as partes acorrem aos vossos pés, para pedir as graças desejadas, e a todos atendei com entranhas de Mãe extremosa. Por essa grande do vosso materno coração, fazei que entreguemos a Deus, sem reservas e obtenhamos a graça de que vos pedimos nesta Novena… <i>(peça a graça especial que deseja alcançar)</i> Para o bem da nossa alma e para a glória do vosso bendito Filho. Amém.</p>
         <p class="mt-4"><b>Jaculatória:</b> Por vossos grandes milagres, rogamos Mãe de Jesus, que nos livreis do pecado e nos deis a vossa Luz. <i>Ave Maria.</i></p>
     </div>`,
-    finalPrayer: `<div class="final-prayer-text">
+            finalPrayer: `<div class="final-prayer-text">
         <h4 class="section-title">Ladainha a N.S.</h4>
         <p>Senhor, tende piedade de nós.<br>
         Jesus Cristo, tende piedade de nós.<br>
@@ -2731,11 +2778,11 @@ export const novenaData: Record<string, Novena> = {
         ℟. Para que sejamos dignos das promessas de Cristo.</p>
         <p class="mt-4"><b>Oremos:</b> Senhor Deus, nós Vos suplicamos que concedais aos vossos servos perpétua saúde de alma e de corpo; e que, pela gloriosa intercessão da bem-aventurada sempre Virgem Maria, sejamos livres da presente tristeza e gozemos da eterna alegria. Por Cristo Nosso Senhor. Amém.</p>
     </div>`,
-    days: [
-      {
-        day: '1º Dia',
-        title: 'O Sim de Maria e a Obediência da Fé',
-        content: `<div class="day-specific-content">
+              days: [
+                {
+                  day: '1º Dia',
+                  title: 'O Sim de Maria e a Obediência da Fé',
+                  content: `<div class="day-specific-content">
                 <h4>A Obediência de Maria e José à Vontade Divina</h4>
                 <p>No primeiro dia da nossa novena, contemplamos Maria Santíssima e São José preparando-se para subir a Jerusalém e apresentar o Menino Jesus no Templo. A lei exigia a purificação da mãe e a apresentação do primogênito. Maria, a Imaculada, livre de toda mancha, não precisava de purificação. Jesus, o próprio Deus encarnado, não precisava ser resgatado. No entanto, por humildade e perfeito amor à vontade do Pai, eles se submetem à Lei.</p>
                 <p class="mt-4">A obediência de Maria é a luz que brilha no início de sua jornada materna. Aprendamos com a Mãe das Candeias a amar os mandamentos de Deus e a praticá-los com alegria, mesmo quando não compreendemos plenamente os desígnios divinos.</p>
@@ -2743,11 +2790,11 @@ export const novenaData: Record<string, Novena> = {
                 <p>Ó Virgem das Candeias, Mãe obediente e humilde, ensinai-nos a acolher com docilidade a Palavra de Deus e a submeter a nossa vontade à Sua santa vontade. Livrai-nos da soberba e do orgulho, para que nossa vida seja um reflexo do vosso "Fiat". Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Ó Virgem Mãe das Candeias, estrela resplandecente, guiai nossa obediência a Deus e iluminai nossa mente. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '2º Dia',
-        title: 'A Purificação e a Busca pela Santidade',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '2º Dia',
+                  title: 'A Purificação e a Busca pela Santidade',
+                  content: `<div class="day-specific-content">
                 <h4>A Limpeza da Alma e o Exemplo de Maria</h4>
                 <p>A Purificação de Maria nos convida a olhar para o nosso próprio interior. Se a Virgem Santíssima, a mais pura das criaturas, quis se submeter ao rito da purificação, quanto mais nós necessitamos purificar nossas almas do pecado e das imperfeições!</p>
                 <p class="mt-4">A luz das Candeias deve iluminar os cantos escuros do nosso coração, revelando nossas fraquezas e nos movendo a buscar o sacramento da Reconciliação. Que a busca pela pureza de intenção, de pensamentos e de ações seja a nossa oferta a Deus neste dia.</p>
@@ -2755,11 +2802,11 @@ export const novenaData: Record<string, Novena> = {
                 <p>Doce Senhora da Candelária, purificai o nosso coração de todo apego ao pecado, de todo ressentimento e vaidade. Que o vosso olhar materno nos guie a uma sincera conversão, para que possamos nos apresentar dignamente diante de vosso Divino Filho. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Das vossas divinas graças, nossas almas estão cheias, purificai o nosso coração, ó Mãe de Deus das Candeias. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '3º Dia',
-        title: 'O Encontro no Templo e a Luz das Nações',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '3º Dia',
+                  title: 'O Encontro no Templo e a Luz das Nações',
+                  content: `<div class="day-specific-content">
                 <h4>Simeão Reconhece a Luz do Mundo</h4>
                 <p>Ao entrarem no Templo, Maria e José levavam nos braços a Luz do Mundo. O ancião Simeão, homem justo e piedoso que esperava a consolação de Israel, foi movido pelo Espírito Santo a ir ao Templo. Ao ver o Menino Jesus, tomou-O em seus braços e bendisse a Deus, proclamando-O como a "Luz para iluminar as nações".</p>
                 <p class="mt-4">A devoção a Nossa Senhora das Candeias nos recorda que Maria nos traz a verdadeira Luz, que dissipa as trevas da morte e do desespero. Deixemo-nos iluminar por Cristo e permitamos que Ele seja a única luz a guiar nossos passos.</p>
@@ -2767,11 +2814,11 @@ export const novenaData: Record<string, Novena> = {
                 <p>Ó Maria, que trouxestes em vossos braços a Luz do mundo, apresentai-nos também a Jesus. Que em meio às trevas das dificuldades do mundo, saibamos sempre fixar nossos olhos em Cristo, nossa Salvação e nossa Luz. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Por vossos grandes milagres, rogamos Mãe de Jesus, que nos livreis do pecado e nos deis a vossa Luz. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '4º Dia',
-        title: 'A Espada de Dor e a Força na Tribulação',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '4º Dia',
+                  title: 'A Espada de Dor e a Força na Tribulação',
+                  content: `<div class="day-specific-content">
                 <h4>A Profecia de Simeão a Maria</h4>
                 <p>Logo após proclamar Jesus como a Luz do mundo, o profeta Simeão profetizou a Maria: "Uma espada transpassará a tua própria alma". Essa profecia revela que a missão de Maria está intimamente unida à Cruz de seu Filho. A luz que Maria carrega não apaga o sofrimento, mas dá sentido a ele.</p>
                 <p class="mt-4">Nossa Senhora das Candeias é a mãe que permanece firme ao lado da Cruz, iluminando os nossos momentos de dor com a esperança da Ressurreição. Quando as cruzes da vida pesarem sobre nós, recorramos a ela para encontrar consolo e fortaleza.</p>
@@ -2779,11 +2826,11 @@ export const novenaData: Record<string, Novena> = {
                 <p>Mãe das Candeias, Senhora das Dores, que permanecestes firme ao pé da Cruz, dai-nos a força necessária para carregar as nossas cruzes diárias. Que a espada da dor não nos afaste da fé, mas nos aproxime do mistério do amor redentor de vosso Filho. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Ó Virgem Mãe das Candeias, nas horas de provação, sede a luz que nos guia e nos dá consolação. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '5º Dia',
-        title: 'O Testemunho e a Profecia de Ana',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '5º Dia',
+                  title: 'O Testemunho e a Profecia de Ana',
+                  content: `<div class="day-specific-content">
                 <h4>A Perseverança e o Louvor da Profetisa</h4>
                 <p>No Templo estava também a profetisa Ana, uma viúva de oitenta e quatro anos que não se afastava do Templo, servindo a Deus dia e noite com jejuns e orações. Ao ver o Menino Jesus, ela começou a louvar a Deus e a falar d'Ele a todos os que esperavam a redenção de Jerusalém.</p>
                 <p class="mt-4">O testemunho de Ana nos convida à perseverança na oração e ao anúncio corajoso do Evangelho. Nossa Senhora das Candeias nos ensina a sermos, como Ana, testemunhas fiéis da presença de Jesus em nosso meio, espalhando Sua luz através de nossas palavras e ações.</p>
@@ -2791,11 +2838,11 @@ export const novenaData: Record<string, Novena> = {
                 <p>Ó Senhora da Luz, ensinai-nos a perseverar na oração diária e na fidelidade à Igreja. Dai-nos um coração missionário para anunciar as maravilhas de vosso Filho àqueles que ainda caminham nas trevas da incredulidade e do abandono. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Candeia acesa de amor, ó Mãe do bom Salvador, ajudai-nos a anunciar Jesus Cristo com fervor. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '6º Dia',
-        title: 'A Aparição em Tenerife e as Velas da Fé',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '6º Dia',
+                  title: 'A Aparição em Tenerife e as Velas da Fé',
+                  content: `<div class="day-specific-content">
                 <h4>O Encontro da Virgem com os Povos</h4>
                 <p>A história de Nossa Senhora das Candeias (Candelária) recorda sua aparição milagrosa a pastores guanches em Tenerife, nas Ilhas Canárias, no final do século XIV. Aqueles homens, que ainda não conheciam o Evangelho, encontraram a imagem esculpida na rocha e testemunharam velas sustentadas por anjos que iluminavam a gruta sagrada.</p>
                 <p class="mt-4">Esse milagre nos ensina que a Virgem Maria vai ao encontro de todos os povos, mesmo os mais afastados, para levar-lhes a fé. As velas acesas em sua honra simbolizam a fé que nos foi transmitida e que devemos manter sempre acesa em nossas vidas, mesmo contra os ventos das provações.</p>
@@ -2803,11 +2850,11 @@ export const novenaData: Record<string, Novena> = {
                 <p>Ó Virgem da Candelária, que manifestastes vosso amor materno em terras distantes, abençoai a nossa pátria e as nossas famílias. Mantende sempre viva e brilhante em nossos corações a chama da fé católica, protegendo-nos do ceticismo e da frieza espiritual. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Ó estrela das Canárias, que a todos povos atendeis, iluminai nossa vida com a luz que nos trazeis. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '7º Dia',
-        title: 'A Procissão das Candeias e a Caminhada da Vida',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '7º Dia',
+                  title: 'A Procissão das Candeias e a Caminhada da Vida',
+                  content: `<div class="day-specific-content">
                 <h4>Caminhar Sob a Luz de Cristo</h4>
                 <p>Liturgicamente, a festa de 2 de fevereiro é celebrada com uma procissão solene de velas acesas. Caminhar com as velas acesas simboliza a nossa jornada terrestre guiada pela luz de Cristo. Somos peregrinos a caminho da Pátria Celeste e, nesta caminhada, enfrentamos a escuridão do mundo, os ventos das tentações e o cansaço do caminho.</p>
                 <p class="mt-4">Nossa Senhora caminha conosco como a "Estrela do Mar" e a "Guia dos Navegantes", garantindo que a nossa luz não se apague e que cheguemos seguros ao porto da salvação.</p>
@@ -2815,11 +2862,11 @@ export const novenaData: Record<string, Novena> = {
                 <p>Estrela da Manhã, guia de nossa caminhada, não permitais que nos desviemos do caminho do Céu. Quando as tempestades da vida ameaçarem apagar a chama da nossa fé e da nossa caridade, protegei-nos sob o vosso manto e reacendei em nós o amor divino. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Guia dos navegantes, estrela do mar profundo, iluminai nossa rota nas tempestades do mundo. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '8º Dia',
-        title: 'A Proteção contra os Raios e Tempestades',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '8º Dia',
+                  title: 'A Proteção contra os Raios e Tempestades',
+                  content: `<div class="day-specific-content">
                 <h4>O Amparo da Mãe nos Perigos e Tormentas</h4>
                 <p>Tradicionalmente, os fiéis recorrem a Nossa Senhora das Candeias como protetora contra as tempestades, trovões, raios e flagelos da natureza. Em muitos lares cristãos, acende-se uma vela benta no dia da Candelária durante tempestades violentas, rezando com fé à Mãe de Deus.</p>
                 <p class="mt-4">Essa devoção nos lembra que Maria também nos protege contra as tempestades espirituais: as tentações violentas, as crises de desespero, os conflitos familiares e as aflições do coração. Ela acalma o mar agitado de nossas almas e traz de volta a paz de Cristo.</p>
@@ -2827,27 +2874,26 @@ export const novenaData: Record<string, Novena> = {
                 <p>Protetora contra as tempestades, ó Mãe das Candeias, afastai de nossas casas e de nossas almas todos os perigos físicos e espirituais. Acalmai os ventos do ódio, da divisão e da discórdia, e reinai em nossos lares com a vossa doce paz. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Das tormentas e dos raios, livrai-nos por vosso amor, ó Virgem das Candeias, doce Mãe do Redentor. <i>Ave Maria.</i></p>
             </div>`
-      },
-      {
-        day: '9º Dia',
-        title: 'Sede Luz no Mundo',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '9º Dia',
+                  title: 'Sede Luz no Mundo',
+                  content: `<div class="day-specific-content">
                 <h4>O Chamado a Brilhar nas Trevas do Mundo</h4>
                 <p>No último dia da nossa novena, contemplamos o nosso chamado como filhos de Nossa Senhora das Candeias. Jesus nos disse no Evangelho: "Vós sois a luz do mundo". Não podemos esconder essa luz sob a mesa, mas devemos colocá-la no candelabro para iluminar a todos.</p>
-                <p class="mt-4">Ao final desta novena, consagremo-nos inteiramente a Nossa Senhora da Luz, pedindo que ela nos transforme em pequenas candeias vivas, levando a caridade aos necessitados, a esperança aos desanimados e a verdade aos que erram.</p>
                 <h4 class="mt-4">Oração para o Dia:</h4>
                 <p>Ó Maria Santíssima, Senhora das Candeias, ao encerrarmos esta novena, nós nos consagramos a vós. Que a nossa vida seja uma vela que se consome por amor a Deus e ao próximo. Ajudai-nos a brilhar nas trevas deste mundo até o dia em que nos alegraremos convosco na Luz Eterna do Céu. Amém.</p>
                 <p class="mt-4 italic"><b>Jaculatória:</b> Ó Virgem das Candeias, nossa prece escutai, guiai-nos até a pátria que nos prometeu o Pai. <i>Ave Maria.</i></p>
             </div>`
-      }
-    ]
-  },
-  sao_bras: {
-    saintName: 'São Brás',
+                }
+              ]
+},
+sao_bras: {
+  saintName: 'São Brás',
     novenaTitle: 'Novena a São Brás',
-    description: 'Protetor contra os males da garganta.',
-    image: '/images/santos/ext_79344898a755.jpg',
-    initialPrayer: `<div class="initial-prayer-text">
+      description: 'Protetor contra os males da garganta.',
+        image: 'https://i.postimg.cc/3wLskf4q/sao-bras.jpg',
+          initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Como rezar esta Novena</h4>
         <p>Inicia-se com o Sinal da Cruz: Em nome do Pai e do Filho e do Espírito Santo. Amém.</p>
         <p>Reza-se todos os dias a oração inicial;</p>
@@ -2858,255 +2904,255 @@ export const novenaData: Record<string, Novena> = {
         <h4 class="section-title">Oração inicial para todos os dias da Novena</h4>
         <p>Creio fiel e verdadeiramente no mistério da Santíssima Trindade, Pai, filho e Espírito Santo, três pessoas distintas e um só Deus verdadeiro, em quem confio firmissimamente conseguir a perfeição da dor que tenho de ter ofendido Sua Majestade Santíssima, intercedendo aos méritos de meu Senhor Jesus Cristo, os de sua Santíssima Mãe e os de meu glorioso advogado São Brás, suplicando ao Senhor que conserve em mim sempre esta fé viva, me dê o perdão de minhas culpas, o remédio de minhas necessidades, e o que peço nesta Novena <i>(fazer o pedido)</i>, sendo para honra sua e bem de minha alma. Se não, vivo resignado em Sua santa vontade, como coisa que mais me convém. Amém.</p>
     </div>`,
-    finalPrayer: `<div class="final-prayer-text">
+            finalPrayer: `<div class="final-prayer-text">
         <h4 class="section-title">Orações finais para todos os dias</h4>
         <p>Santíssimo Pontífice de Deus, São Brás, protetor sagrado dos que vos invocam, dado por Deus para que em nossas aflições e quebrantos nos valhamos de vosso poderoso patrocínio.</p>
         <p>Eu vos suplico e rogo, me alcanceis da piedade e divina, o remédio em minha necessidade, favor que vos peço nesta Novena, e que seja exaltada sua santíssima fé, que dê saúde ao Sumo Pontífice, refrigério às Almas do Purgatório, remissão aos que estão em pecado mortal, perseverança na fé, e nos conserve em sua graça, para que possa fazer-vos companhia, cantando as divinas adorações pelos séculos dos séculos. Amém.</p>
         <div class="w-16 h-px bg-white/20 my-6 mx-auto"></div>
         <p>Altíssimo e misericordioso Deus que estimaste tanto a humildade, que quiseste que vosso Filho Jesus Cristo viesse ao mundo desconhecido, e vivesse depreciado de Seu mesmo povo, eu Vos ofereço os méritos de Vossa humildade e desapreço, de Vosso invicto mártir São Brás, que se retirando oculto, viveu apartado dos olhos do mundo, conhecido somente das feras, e Vos suplico que me apartes de todos os perigos que no mundo me ameaçam, e das delícias aparentes que me oferecem para que Vos sirva com maior perfeição, querendo somente as delícias da glória. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
     </div>`,
-    days: [
-      {
-        day: '1º Dia',
-        title: 'Primeiro Dia',
-        content: `<div class="day-specific-content">
+              days: [
+                {
+                  day: '1º Dia',
+                  title: 'Primeiro Dia',
+                  content: `<div class="day-specific-content">
                 <p>Oh! Pai de misericórdias e Deus de todo esperança, que o comunicas às almas que te buscam na solidão e retiro, e nos ensinaste com o exemplo de Vosso Filho Jesus Cristo, que se retirava a orar na solidão e no deserto, eu Vos ofereço os méritos de Sua elevada Oração, e os de Vosso esclarecido mártir São Brás, que no retiro da cova se ocupava dia e noite na contemplação das coisas divinas, e em pedir a paz à Vossa Igreja. Vos suplico que me dês um total desapego deste mundo, para que livre e sem ruído, possa no retiro de meu coração adorar a Deus, e aproveitar de Vossa santa conversação. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '2º Dia',
-        title: 'Segundo Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '2º Dia',
+                  title: 'Segundo Dia',
+                  content: `<div class="day-specific-content">
                 <p>Senhor, Deus forte e poderoso, que ostentas o poderoso infinito de Vossa fortaleza, Vos ofereço os méritos de Vosso valoroso mártir São Brás, a fortaleza ea  constância com que se ofereceu aos ministros do tirano que o buscavam, a imitação de Vosso Filho Jesus Cristo, que no horto saiu ao encontro e Se ofereceu aos judeus que vinham a prendê-Lo, eu Vos suplico me dês uma firme constância para imitar seus passos e uma constante fortaleza para fazer face aos perigos que possa ter no mundo. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '3º Dia',
-        title: 'Terceiro Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '3º Dia',
+                  title: 'Terceiro Dia',
+                  content: `<div class="day-specific-content">
                 <p>Único Senhor da Criação, Deus zeloso das almas, eu Vos ofereço os méritos de Vosso Filho Jesus Cristo, que levado do seio de Vossa casa, veneração e culto de Vosso nome, enfrentou os sacrílegos que profanavam Vosso templo, e, à Sua imitação, Vosso esforçado mártir São Brás desprezou os ídolos do tirano, confessando a Vós como Deus único e verdadeiro; eu Vos suplico pelos méritos de Vosso valente mártir, que me dês a graça para confessar Vosso Santo Nome, e saúde na garganta para bendizer e cantar Vossos louvores. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '4º Dia',
-        title: 'Quarto Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '4º Dia',
+                  title: 'Quarto Dia',
+                  content: `<div class="day-specific-content">
                 <p>Pacientíssimo Deus e Senhor meu, que Por Vossa infinita caridade enviaste a Vosso Unigênito Filho a redimir ao mundo a custa de tormentos, açoites e afrontas em uma cruz, eu Vos ofereço o Sangue que derramou em toda a Sua Paixão, e os tormentos e açoites que padeceu Vosso escolhido mártir São Brás, quando colocado em uma cruz riam e maltratavam seu corpo, gloriando-se de padecer pela confissão da fé; eu Vos suplico que me dês paciência em meus tormentos, para que meus sacrifícios sejam meritórios e aceitos em Vosso amor, até chegar à pátria celeste. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '5º Dia',
-        title: 'Quinto Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '5º Dia',
+                  title: 'Quinto Dia',
+                  content: `<div class="day-specific-content">
                 <p>Liberalíssimo Senhor e Deus de toda a Criação, que com altíssima providência repartistes os tesouros que encerras em Vossas mãos, eu Vos ofereço os méritos de Vosso agradecido mártir São Brás, que preso no cárcere, aceitou a ajuda da pobre viúva, oferecendo favorecer aos que celebrassem Vossa memória, a exemplo de Vosso Filho Jesus Cristo, que agradecido ao obsequio das irmãs de Lázaro, encheu a casa de bênçãos, confortando-as em sua aflição. Eu Vos suplico, seja eu agradecido a Vossos favores, para que me empenhando em fazer bem aos pobres e necessitados, receba de Vossas mãos os tesouros do Céu. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '6º Dia',
-        title: 'Sexto Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '6º Dia',
+                  title: 'Sexto Dia',
+                  content: `<div class="day-specific-content">
                 <p>Onipotente Senhor do céu e da terra, que para mostrar o domínio que tem sobre os elementos, mandaste a Vosso Apóstolo São Pedro vir a Vós seguro sobre as água, eu Vos ofereço os méritos de Vosso glorioso mártir São Brás, que armado com o sinal da cruz, andava sobre as água como por terra firme, manifestando Vossa virtude e poder. Eu Vos suplico, que de tal sorte me adorne com esta sagrada insígnia, que me livre dos afogos que me oferece o mar tempestuoso deste mundo, e respire em Vós, descanso único em minha peregrinação. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '7º Dia',
-        title: 'Sétimo Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '7º Dia',
+                  title: 'Sétimo Dia',
+                  content: `<div class="day-specific-content">
                 <p>Misericordiosíssimo Deus e Senhor meu, que no Nome de Jesus, Vosso Filho, nos deixaste universal medicina para todas nossas doenças, oferecendo a seus Apóstolos que com a invocação deste dulcíssimo nome, curariam todas as enfermidades, eu Vos ofereço os méritos de Vosso esforçado mártir São Brás, a quem concedeste estando próximo à morte, o pedido que Vos fez de favorecer a todos os que em suas enfermidades e afogos invocassem Vosso nome. Eu Vos suplico, que me concedas a graça de ter sempre em meus lábios a invocação deste Santo Nome, para que menosprezando as amarguras do mundo, consiga a saúde da alma e corpo. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '8º Dia',
-        title: 'Oitavo Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '8º Dia',
+                  title: 'Oitavo Dia',
+                  content: `<div class="day-specific-content">
                 <p>Senhor Deus das bem-aventuranças, que com a morte de Vosso Unigênito Filho Vos tendes por satisfeito dos agravos e injúrias da linhagem humana, eu Vos ofereço os méritos de Vossa morte e os de Vosso esclarecido mártir São Brás, que pela confissão de Vosso Nome ofereceu sua vida em holocausto. Eu Vos suplico, que me assistais com Vossa graça, para que cortando a cabeça de meus vícios e paixões, possa oferecer-me como sacrifício em odor de suavidade no altar da glória. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      },
-      {
-        day: '9º Dia',
-        title: 'Nono Dia',
-        content: `<div class="day-specific-content">
+                },
+                {
+                  day: '9º Dia',
+                  title: 'Nono Dia',
+                  content: `<div class="day-specific-content">
                 <h4>História de São Brás</h4>
                 <p>São Brás, bispo de Sebaste, foi martirizado em 316 e é conhecido por interceder em curas milagrosas, especialmente em doenças de garganta. Sua devoção se espalhou no Ocidente após a transladação de suas relíquias durante as cruzadas.</p>
                 <p>Em sua festa, celebrada em 3 de fevereiro, é comum a bênção de São Brás para proteção da saúde. O santo é invocado especialmente para proteção contra males da garganta, devido ao milagre de ter salvado uma criança que estava sufocando com uma espinha de peixe.</p>
                 <p class="mt-4 italic">São Brás viveu como eremita em uma caverna, onde os animais selvagens o visitavam e ele os curava. Quando foi descoberto e preso por ser cristão, manteve sua fé até o martírio, tornando-se um exemplo de coragem e confiança em Deus.</p>
                 <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
             </div>`
-      }
-    ]
-  },
-  menino_jesus_praga: {
-    saintName: 'Menino Jesus de Praga',
+                }
+              ]
+},
+menino_jesus_praga: {
+  saintName: 'Menino Jesus de Praga',
     novenaTitle: 'Novena ao Menino Jesus de Praga',
-    description: 'Peça as graças da infância espiritual e a proteção do Divino Infante com esta poderosa novena.',
-    initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração Inicial para todos os dias</h4><div class="prayer-block"><p>Ó Jesus, que dissestes no vosso Evangelho: “Pedi e recebereis, procurai e achareis, batei à porta e ela se abrirá”!</p><p>Por intermédio de Maria, vossa Mãe Santíssima, com fé e confiança eu bato à porta do vosso Coração e humildemente peço a vossa Divina Graça. Atendei, Senhor, à humilde prece que nesse dia vos dirijo.</p><p class="italic my-4 font-semibold text-center">(Mencione o seu pedido)</p><p>Ó Jesus, que prometestes: “Tudo que pedirdes ao Meu Pai em Meu Nome, Ele vo-lo concederá”!</p><p>A Deus, vosso Pai e Meu Pai celestial, apresento a minha Oração. Intercedei junto ao Pai de bondade e Deus de toda consolação para que Ele ouça nesta hora a minha súplica.</p><p class="italic my-4 font-semibold text-center">(Glória ao Pai)</p><p>Ó Jesus, que afirmastes: “Passarão o céu e a terra, mas as minhas palavras não passarão”!</p><p>Confio em vossa promessa, Senhor, e tenho a esperança de que vosso poder e imensa bondade me consolarão e me darão o que vos peço nesta momento.</p><p class="italic my-4 font-semibold text-center">(Glória ao Pai)</p><p class="mt-4 font-semibold">Em união com Jesus, rezar um pai-nosso a Deus e, em seguida, três ave-marias pedindo a intercessão de N.S. junto a Seu Filho, o Menino Jesus.</p></div></div>`,
-    finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração Final</h4><div class="prayer-block"><p>Por vossa Divina Infância, ó Jesus, concedei-me a graça que insistentemente vos peço, se for para o meu bem e conforme vossa vontade!</p><p class="italic my-4 font-semibold text-center">(Faça seu pedido)</p><p>Não olheis os meus pecados, mas a minha fé e a vossa grande misericórdia!</p></div><h4 class="section-title">Hino ao Santíssimo Nome de Jesus</h4><div class="prayer-block"><p>Jesus, doce memória,<br/>do coração harmonia,<br/>mais que o vinho, mais que tudo,<br/>tua presença é alegria.</p><p>Teu canto é o mais suave<br/>e o mais agradável ao ouvido;<br/>teu pensamento é o mais doce,<br/>Jesus, Filho de Deus e meu Rei.</p><p>Esperança do penitente,<br/>benigno com quem te invoca,<br/>bondoso com quem te busca,<br/>Como será o encontrar-te?</p><p>A língua não pode dizer,<br/>nem a palavra expressar,<br/>somente quem te encontrou,<br/>sabe o que é amar.</p><p>Jesus, és nossa alegria,<br/>és nosso prêmio eterno;<br/>em Ti está nossa glória<br/>agora e pelos séculos.<br/>Amém.</p><p>Bendito seja o nome do Senhor.<br/>Agora e por todo o sempre.</p></div><h4 class="section-title">Oração</h4><div class="prayer-block"><p>Ó Deus, que constituístes vosso Filho Unigênito como Salvador do gênero humano e lhe destes o nome de Jesus, concedei-nos um dia poder contemplar no céu Aquele cujo Santo Nome veneramos na terra. Amém.</p></div></div>`,
-    days: [
-      {
-        day: 'Primeiro Dia',
-        title: 'Oração do 1º Dia',
-        content: `<div class="day-specific-content"><p>Ó dulcíssimo Menino Jesus, consciente de minha pequenez, prostrado a vossos pés me dirijo a Vós, que sois todo meu. Tenho grande necessidade de vossa ajuda. Lançai-me o vosso olhar de piedade. Vós, que sois onipotente, vinde socorrer-me em minha necessidade!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Segundo Dia',
-        title: 'Oração do 2º Dia',
-        content: `<div class="day-specific-content"><p>Ó celeste esplendor do Pai, em quem brilha a divindade, profundamente vos adoro e vos confesso verdadeiro Filho de Deus! Ofereço-vos a humilde homenagem de todo o meu ser. Não permitais que jamais me separe de Vós, meu Sumo Bem!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Terceiro Dia',
-        title: 'Oração do 3º Dia',
-        content: `<div class="day-specific-content"><p>Ó Menino Jesus, ao contemplar a vossa face, sinto uma grande confiança em Vós. Sim, tudo espero de vossa bondade. Irradiai, ó Jesus, vossas graças sobre mim e meus entes queridos. Assim poderei cantar vossa infinita misericórdia.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Quarto Dia',
-        title: 'Oração do 4º Dia',
-        content: `<div class="day-specific-content"><p>Ó Jesus, reconheço-vos como meu soberano absoluto. Não quero servir ao demônio, nem às minhas paixões e pecados. Reinai, ó Jesus, neste pobre coração e tornai-o vosso para sempre!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Quinto Dia',
-        title: 'Oração do 5º Dia',
-        content: `<div class="day-specific-content"><p>Eu vos contemplo, ó Dulcíssimo Redentor, revestido de um manto de púrpura. Este é o vosso uniforme real. Como me evoca o sangue, sangue derramado por mim! Fazei, ó Jesus, que eu corresponda a tamanho sacrifício e não recuse nenhum sofrimento por vossa causa.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Sexto Dia',
-        title: 'Oração do 6º Dia',
-        content: `<div class="day-specific-content"><p>Ó amabilíssimo Menino, ao contemplar-vos segurando o mundo, meu coração se enche de alegria! Também a mim sustentais em todos os momentos de minha vida e me guardais como vossa propriedade. Cuidai de mim, ó Jesus, e socorrei-me em todas as minhas necessidades!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Sétimo Dia',
-        title: 'Oração do 7º Dia',
-        content: `<div class="day-specific-content"><p>Sobre vosso peito, ó Menino Jesus, brilha uma cruz; eis o estandarte de nossa redenção! Eu também tenho minha cruz, ó Divino Salvador, bem mais leve que a vossa, mas, ainda assim, ela me angustia. Ajudai-me a carregá-la, para que eu possa colher os seus frutos. Bem sabeis quanto sou fraco!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Oitavo Dia',
-        title: 'Oração do 8º Dia',
-        content: `<div class="day-specific-content"><p>Junto à Cruz, vislumbro sobre vosso peito, ó Menino Jesus, a imagem de vosso coração. Sois o verdadeiro Amigo, que generosamente vos repartis e imolais por todos os que são objeto de vosso amor. Enchei-me de caridade, ó Jesus, e ensinai-me a corresponder ao vosso Amor!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      },
-      {
-        day: 'Nono Dia',
-        title: 'Oração do 9º Dia',
-        content: `<div class="day-specific-content"><p>Vossa Destra Onipotente, ó Menino Jesus, quantas bênçãos derrama sobre aqueles que vos honram e vos invocam! Abençoai-me também e bendizei toda a minha vida. Abençoai meus bons propósitos e socorrei-me em minhas necessidades. Escutai benigno os meus pedidos e bendirei o vosso Santo Nome cada dia de minha vida.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-      }
-    ]
-  },
-  sao_joao_bosco: {
-    saintName: 'São João Bosco',
+      description: 'Peça as graças da infância espiritual e a proteção do Divino Infante com esta poderosa novena.',
+        initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração Inicial para todos os dias</h4><div class="prayer-block"><p>Ó Jesus, que dissestes no vosso Evangelho: “Pedi e recebereis, procurai e achareis, batei à porta e ela se abrirá”!</p><p>Por intermédio de Maria, vossa Mãe Santíssima, com fé e confiança eu bato à porta do vosso Coração e humildemente peço a vossa Divina Graça. Atendei, Senhor, à humilde prece que nesse dia vos dirijo.</p><p class="italic my-4 font-semibold text-center">(Mencione o seu pedido)</p><p>Ó Jesus, que prometestes: “Tudo que pedirdes ao Meu Pai em Meu Nome, Ele vo-lo concederá”!</p><p>A Deus, vosso Pai e Meu Pai celestial, apresento a minha Oração. Intercedei junto ao Pai de bondade e Deus de toda consolação para que Ele ouça nesta hora a minha súplica.</p><p class="italic my-4 font-semibold text-center">(Glória ao Pai)</p><p>Ó Jesus, que afirmastes: “Passarão o céu e a terra, mas as minhas palavras não passarão”!</p><p>Confio em vossa promessa, Senhor, e tenho a esperança de que vosso poder e imensa bondade me consolarão e me darão o que vos peço nesta momento.</p><p class="italic my-4 font-semibold text-center">(Glória ao Pai)</p><p class="mt-4 font-semibold">Em união com Jesus, rezar um pai-nosso a Deus e, em seguida, três ave-marias pedindo a intercessão de N.S. junto a Seu Filho, o Menino Jesus.</p></div></div>`,
+          finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração Final</h4><div class="prayer-block"><p>Por vossa Divina Infância, ó Jesus, concedei-me a graça que insistentemente vos peço, se for para o meu bem e conforme vossa vontade!</p><p class="italic my-4 font-semibold text-center">(Faça seu pedido)</p><p>Não olheis os meus pecados, mas a minha fé e a vossa grande misericórdia!</p></div><h4 class="section-title">Hino ao Santíssimo Nome de Jesus</h4><div class="prayer-block"><p>Jesus, doce memória,<br/>do coração harmonia,<br/>mais que o vinho, mais que tudo,<br/>tua presença é alegria.</p><p>Teu canto é o mais suave<br/>e o mais agradável ao ouvido;<br/>teu pensamento é o mais doce,<br/>Jesus, Filho de Deus e meu Rei.</p><p>Esperança do penitente,<br/>benigno com quem te invoca,<br/>bondoso com quem te busca,<br/>Como será o encontrar-te?</p><p>A língua não pode dizer,<br/>nem a palavra expressar,<br/>somente quem te encontrou,<br/>sabe o que é amar.</p><p>Jesus, és nossa alegria,<br/>és nosso prêmio eterno;<br/>em Ti está nossa glória<br/>agora e pelos séculos.<br/>Amém.</p><p>Bendito seja o nome do Senhor.<br/>Agora e por todo o sempre.</p></div><h4 class="section-title">Oração</h4><div class="prayer-block"><p>Ó Deus, que constituístes vosso Filho Unigênito como Salvador do gênero humano e lhe destes o nome de Jesus, concedei-nos um dia poder contemplar no céu Aquele cujo Santo Nome veneramos na terra. Amém.</p></div></div>`,
+            days: [
+              {
+                day: 'Primeiro Dia',
+                title: 'Oração do 1º Dia',
+                content: `<div class="day-specific-content"><p>Ó dulcíssimo Menino Jesus, consciente de minha pequenez, prostrado a vossos pés me dirijo a Vós, que sois todo meu. Tenho grande necessidade de vossa ajuda. Lançai-me o vosso olhar de piedade. Vós, que sois onipotente, vinde socorrer-me em minha necessidade!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Segundo Dia',
+                title: 'Oração do 2º Dia',
+                content: `<div class="day-specific-content"><p>Ó celeste esplendor do Pai, em quem brilha a divindade, profundamente vos adoro e vos confesso verdadeiro Filho de Deus! Ofereço-vos a humilde homenagem de todo o meu ser. Não permitais que jamais me separe de Vós, meu Sumo Bem!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Terceiro Dia',
+                title: 'Oração do 3º Dia',
+                content: `<div class="day-specific-content"><p>Ó Menino Jesus, ao contemplar a vossa face, sinto uma grande confiança em Vós. Sim, tudo espero de vossa bondade. Irradiai, ó Jesus, vossas graças sobre mim e meus entes queridos. Assim poderei cantar vossa infinita misericórdia.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Quarto Dia',
+                title: 'Oração do 4º Dia',
+                content: `<div class="day-specific-content"><p>Ó Jesus, reconheço-vos como meu soberano absoluto. Não quero servir ao demônio, nem às minhas paixões e pecados. Reinai, ó Jesus, neste pobre coração e tornai-o vosso para sempre!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Quinto Dia',
+                title: 'Oração do 5º Dia',
+                content: `<div class="day-specific-content"><p>Eu vos contemplo, ó Dulcíssimo Redentor, revestido de um manto de púrpura. Este é o vosso uniforme real. Como me evoca o sangue, sangue derramado por mim! Fazei, ó Jesus, que eu corresponda a tamanho sacrifício e não recuse nenhum sofrimento por vossa causa.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Sexto Dia',
+                title: 'Oração do 6º Dia',
+                content: `<div class="day-specific-content"><p>Ó amabilíssimo Menino, ao contemplar-vos segurando o mundo, meu coração se enche de alegria! Também a mim sustentais em todos os momentos de minha vida e me guardais como vossa propriedade. Cuidai de mim, ó Jesus, e socorrei-me em todas as minhas necessidades!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Sétimo Dia',
+                title: 'Oração do 7º Dia',
+                content: `<div class="day-specific-content"><p>Sobre vosso peito, ó Menino Jesus, brilha uma cruz; eis o estandarte de nossa redenção! Eu também tenho minha cruz, ó Divino Salvador, bem mais leve que a vossa, mas, ainda assim, ela me angustia. Ajudai-me a carregá-la, para que eu possa colher os seus frutos. Bem sabeis quanto sou fraco!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Oitavo Dia',
+                title: 'Oração do 8º Dia',
+                content: `<div class="day-specific-content"><p>Junto à Cruz, vislumbro sobre vosso peito, ó Menino Jesus, a imagem de vosso coração. Sois o verdadeiro Amigo, que generosamente vos repartis e imolais por todos os que são objeto de vosso amor. Enchei-me de caridade, ó Jesus, e ensinai-me a corresponder ao vosso Amor!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              },
+              {
+                day: 'Nono Dia',
+                title: 'Oração do 9º Dia',
+                content: `<div class="day-specific-content"><p>Vossa Destra Onipotente, ó Menino Jesus, quantas bênçãos derrama sobre aqueles que vos honram e vos invocam! Abençoai-me também e bendizei toda a minha vida. Abençoai meus bons propósitos e socorrei-me em minhas necessidades. Escutai benigno os meus pedidos e bendirei o vosso Santo Nome cada dia de minha vida.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
+              }
+            ]
+},
+sao_joao_bosco: {
+  saintName: 'São João Bosco',
     novenaTitle: 'Novena a São João Bosco',
-    description: 'Pai e mestre da juventude, São João Bosco dedicou sua vida à educação e salvação dos jovens. Peça sua intercessão para a juventude e para todos que trabalham na educação.',
-    initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração Inicial (todos os dias)</h4><div class="prayer-block"><p>Em nome do Pai e do Filho e do Espírito Santo. Amém.</p><p><strong>Vinde Espírito Santo</strong>,<br/>enchei os corações dos vossos fiéis<br/>e acendei neles o fogo do vosso amor.</p><p>℣. Enviai o vosso Espírito e tudo será criado,<br/>℟. E renovareis a face da terra.</p><p><strong>Oremos:</strong> Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, fazei que apreciemos retamente todas as coisas, segundo o mesmo Espírito, e gozemos sempre da sua consolação. Por Cristo Senhor Nosso. Amém.</p><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração a Dom Bosco</h4><p>Ó Glorioso São João Bosco, quando estáveis nesta terra, não havia ninguém que, acudindo a vós, não fosse por vós mesmo benignamente recebido, consolado e ajudado. Agora no céu, onde a caridade atinge a perfeição, quanto deve arder vosso grande coração em amor aos necessitados!</p><p>Vede, pois, as minhas presentes necessidades e ajudai-me, obtendo-me do Senhor a graça... <em>(pede-se a graça)</em>.</p><p>Também vós haveis experimentado durante a vida as privações, as enfermidades, as contradições, a incerteza do porvir, as ingratidões, as afrontas, as calúnias, as perseguições e sabeis que coisa é sofrer. Por isso, ó Dom Bosco santo, volvei até mim vosso bondoso olhar e obtende do Senhor quanto vos peço, se for vantajoso para minha alma; e se assim não o for, obtende alguma outra graça que me seja ainda mais útil e uma conformidade filial à divina vontade em todas as coisas, ao mesmo tempo que uma vida virtuosa e uma santa morte. Amém.</p></div></div>`,
-    finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-8 mx-auto"></div><h4 class="section-title">Oração Final (todos os dias)</h4><div class="prayer-block"><p>Deus, qui sanctum Joánnem Confessórem tuum<br/>adolescéntium patrem et magístrum excitásti,<br/>ac per eum, auxiliatríce Vírgine María,<br/>novas in Ecclésia tua famílias floréscere voluísti:<br/>concéde, quǽsumus;<br/>ut, eódem caritátis igne succénsi,<br/>ánimas quǽrere, tibíque soli servíre valeámus.<br/>Per Dóminum nostrum Iesum Christum, Filium tuum:<br/>Qui tecum vivit et regnat<br/>in unitáte Spíritus Sancti, Deus:<br/>per omnia sǽcula sǽculorum. ℟. Amen.</p><p>Ó Deus, que suscitaste São João, vosso Confessor, como pai e mestre dos jovens e por ele, auxiliado pela Virgem Maria, quisestes florescessem novas famílias em vossa Igreja, concedei, vos rogamos, que, inflamados pelo mesmo fogo da caridade, busquemos as almas e a vós somente sirvamos. Por nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo. ℟. Amém.</p><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração a N.S. Auxiliadora</h4><p class="italic">(composta por São João Bosco)</p><p>O Maria, Vergine potente,<br/>Tu grande illustre presidio della Chiesa;<br/>Tu aiuto meraviglioso dei Cristiani;<br/>Tu terribile come esercito schierato a battaglia;<br/>Tu sola hai distrutto ogni eresia in tutto il mondo;<br/>Tu nelle angustie, nelle lotte, nelle strettezze<br/>difendici dal nemico e nell'ora della morte<br/>accogli l'anima nostra in Paradiso!<br/>Amen.</p><p>Ó Maria, Virgem poderosa, vós, grande e ilustre defensora da Igreja; vós, Auxílio maravilhoso dos cristãos, vós, terrível como um exército em ordem de batalha; vós, que, sozinha, destruístes toda heresia no mundo inteiro; nas angústias, nas lutas, nas aflições, defendei-nos do inimigo; e, na hora da morte, acolhei a nossa alma no Paraíso! Amém.</p></div></div>`,
-    days: [
-      {
-        day: 'Primeiro Dia',
-        title: 'Jesus Sacramentado',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quereis que o Senhor vos conceda muitas graças? Visitai-o frequentemente. Quereis que Ele vos conceda poucas? Visitai-o raramente."</p></blockquote><p>Glorioso São João Bosco, pelo amor ardente que tivestes a Jesus Sacramentado e pelo zelo com que propagastes seu culto, sobretudo com a assistência da Santa Missa, com a Comunhão frequente e com a visita cotidiana ao Santíssimo Sacramento; alcançai-nos a graça de crescer cada vez mais no amor e na prática de tão santas devoções, e de terminar nossos dias fortalecidos e confortados pelo celestial alimento da Divina Eucaristia.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Segundo Dia',
-        title: 'Maria Auxiliadora',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quem confia em Maria nunca ficará desiludido"</p></blockquote><p>Glorioso São João Bosco, pelo amor que tivestes à Virgem Auxiliadora, vossa mãe e mestra; alcançai-nos uma verdadeira e constante devoção a tão dulcíssima mãe, a fim de que, como filhos seus devotíssimos, possamos merecer seu valioso patrocínio nesta vida e de um modo especial na hora de nossa morte.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Terceiro Dia',
-        title: 'Amor à Igreja',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"A oração é o primeiro alimento, como o pão é o alimento do corpo. Há que rezar com uma ilimitada esperança de ser ouvidos"</p></blockquote><p>Glorioso São João Bosco, pelo amor filial que tivestes à Santa Igreja e ao Sumo Pontífice, a quem defendestes constantemente; alcançai-nos a graça de ser sempre dignos filhos da Igreja Católica, e de amar o Papa e venerar nele a infalibilidade de Vigário de Nosso Senhor Jesus Cristo.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Quarto Dia',
-        title: 'Amor à Juventude',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Em cada manhã entregai a Deus as ocupações do dia; e fazei cada coisa como se fosse a última da vossa vida"</p></blockquote><p>Glorioso São João Bosco, pelo grande amor com que amastes a juventude, fazendo-se pai e mestre dela, e pelos heroicos sacrifícios que fizestes por sua salvação; fazei que também nós amemos com um amor santo e generoso a esta porção eleita do Sagrado Coração de Jesus, e que em todo jovem contemplemos a pessoa adorável de nosso divino Salvador.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Quinto Dia',
-        title: 'Família Salesiana',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"A oração faz violência ao coração de Deus"</p></blockquote><p>Glorioso São João Bosco, vós que, a fim de continuar a estender sempre mais vosso santo apostolado, fundastes a Sociedade Salesiana e o Instituto das Filhas de Maria Auxiliadora; fazei que os membros destas duas famílias religiosas estejam sempre cheios de vosso espírito e sejam fiéis imitadores de vossas heroicas virtudes.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Sexto Dia',
-        title: 'Cooperadores Salesianos',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Dom Bosco, em sua vida, jamais será capaz de afastar quem lhe peça para ficar com ele"</p></blockquote><p>Glorioso São João Bosco, vós que a fim de obter no mundo mais abundantes frutos de exercício da fé e de terníssima caridade, instituístes a União dos Cooperadores Salesianos; fazei que estes sejam sempre modelos das virtudes cristãs e providenciais ajudantes de vossas obras.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Sétimo Dia',
-        title: 'Zelo pelas Almas',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Ajude sempre os seus colegas. Mesmo que lhe custe sacrifício. A santidade está toda aqui"</p></blockquote><p>Glorioso São João Bosco, vós que amastes com amor inefável a todas as almas, e que para salvá-las enviastes vossos filhos até os últimos confins da terra; fazei que também nós pensemos continuamente na salvação de nossas almas e cooperemos com todos os meios possíveis para salvar tantos pobres irmãos nossos.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Oitavo Dia',
-        title: 'Pureza',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Amem muito a castidade. Lembrem-se, para conservá-la é precioso trabalhar e rezar."</p></blockquote><p>Glorioso São João Bosco, vós que amastes com um amor de predileção a bela virtude da pureza, e a tomastes como exemplo, com a palavra e com os escritos; fazei que também nós, enamorados de tão indispensável virtude, a pratiquemos constantemente e a difundamos com todas nossas forças.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      },
-      {
-        day: 'Nono Dia',
-        title: 'Perseverança Final',
-        content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quem perseverar até o fim, será salvo"</p></blockquote><p>Glorioso São João Bosco, vós que fostes sempre tão compassivo com as humanas desventuras, dirigi um olhar a nós, tão necessitados de vosso auxílio. Fazei descer sobre nós e sobre nossas famílias as maternais bênçãos de Maria Auxiliadora; alcançai-nos todas aquelas graças espirituais e temporais de que necessitamos: intercedei por nós na vida e na morte, a fim de que possamos cantar eternamente as divinas misericórdias no Paraíso Celestial.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-      }
-    ]
-  },
+      description: 'Pai e mestre da juventude, São João Bosco dedicou sua vida à educação e salvação dos jovens. Peça sua intercessão para a juventude e para todos que trabalham na educação.',
+        initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração Inicial (todos os dias)</h4><div class="prayer-block"><p>Em nome do Pai e do Filho e do Espírito Santo. Amém.</p><p><strong>Vinde Espírito Santo</strong>,<br/>enchei os corações dos vossos fiéis<br/>e acendei neles o fogo do vosso amor.</p><p>℣. Enviai o vosso Espírito e tudo será criado,<br/>℟. E renovareis a face da terra.</p><p><strong>Oremos:</strong> Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, fazei que apreciemos retamente todas as coisas, segundo o mesmo Espírito, e gozemos sempre da sua consolação. Por Cristo Senhor Nosso. Amém.</p><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração a Dom Bosco</h4><p>Ó Glorioso São João Bosco, quando estáveis nesta terra, não havia ninguém que, acudindo a vós, não fosse por vós mesmo benignamente recebido, consolado e ajudado. Agora no céu, onde a caridade atinge a perfeição, quanto deve arder vosso grande coração em amor aos necessitados!</p><p>Vede, pois, as minhas presentes necessidades e ajudai-me, obtendo-me do Senhor a graça... <em>(pede-se a graça)</em>.</p><p>Também vós haveis experimentado durante a vida as privações, as enfermidades, as contradições, a incerteza do porvir, as ingratidões, as afrontas, as calúnias, as perseguições e sabeis que coisa é sofrer. Por isso, ó Dom Bosco santo, volvei até mim vosso bondoso olhar e obtende do Senhor quanto vos peço, se for vantajoso para minha alma; e se assim não o for, obtende alguma outra graça que me seja ainda mais útil e uma conformidade filial à divina vontade em todas as coisas, ao mesmo tempo que uma vida virtuosa e uma santa morte. Amém.</p></div></div>`,
+          finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-8 mx-auto"></div><h4 class="section-title">Oração Final (todos os dias)</h4><div class="prayer-block"><p>Deus, qui sanctum Joánnem Confessórem tuum<br/>adolescéntium patrem et magístrum excitásti,<br/>ac per eum, auxiliatríce Vírgine María,<br/>novas in Ecclésia tua famílias floréscere voluísti:<br/>concéde, quǽsumus;<br/>ut, eódem caritátis igne succénsi,<br/>ánimas quǽrere, tibíque soli servíre valeámus.<br/>Per Dóminum nostrum Iesum Christum, Filium tuum:<br/>Qui tecum vivit et regnat<br/>in unitáte Spíritus Sancti, Deus:<br/>per omnia sǽcula sǽculorum. ℟. Amen.</p><p>Ó Deus, que suscitaste São João, vosso Confessor, como pai e mestre dos jovens e por ele, auxiliado pela Virgem Maria, quisestes florescessem novas famílias em vossa Igreja, concedei, vos rogamos, que, inflamados pelo mesmo fogo da caridade, busquemos as almas e a vós somente sirvamos. Por nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo. ℟. Amém.</p><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração a N.S. Auxiliadora</h4><p class="italic">(composta por São João Bosco)</p><p>O Maria, Vergine potente,<br/>Tu grande illustre presidio della Chiesa;<br/>Tu aiuto meraviglioso dei Cristiani;<br/>Tu terribile come esercito schierato a battaglia;<br/>Tu sola hai distrutto ogni eresia in tutto il mondo;<br/>Tu nelle angustie, nelle lotte, nelle strettezze<br/>difendici dal nemico e nell'ora della morte<br/>accogli l'anima nostra in Paradiso!<br/>Amen.</p><p>Ó Maria, Virgem poderosa, vós, grande e ilustre defensora da Igreja; vós, Auxílio maravilhoso dos cristãos, vós, terrível como um exército em ordem de batalha; vós, que, sozinha, destruístes toda heresia no mundo inteiro; nas angústias, nas lutas, nas aflições, defendei-nos do inimigo; e, na hora da morte, acolhei a nossa alma no Paraíso! Amém.</p></div></div>`,
+            days: [
+              {
+                day: 'Primeiro Dia',
+                title: 'Jesus Sacramentado',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quereis que o Senhor vos conceda muitas graças? Visitai-o frequentemente. Quereis que Ele vos conceda poucas? Visitai-o raramente."</p></blockquote><p>Glorioso São João Bosco, pelo amor ardente que tivestes a Jesus Sacramentado e pelo zelo com que propagastes seu culto, sobretudo com a assistência da Santa Missa, com a Comunhão frequente e com a visita cotidiana ao Santíssimo Sacramento; alcançai-nos a graça de crescer cada vez mais no amor e na prática de tão santas devoções, e de terminar nossos dias fortalecidos e confortados pelo celestial alimento da Divina Eucaristia.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Segundo Dia',
+                title: 'Maria Auxiliadora',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quem confia em Maria nunca ficará desiludido"</p></blockquote><p>Glorioso São João Bosco, pelo amor que tivestes à Virgem Auxiliadora, vossa mãe e mestra; alcançai-nos uma verdadeira e constante devoção a tão dulcíssima mãe, a fim de que, como filhos seus devotíssimos, possamos merecer seu valioso patrocínio nesta vida e de um modo especial na hora de nossa morte.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Terceiro Dia',
+                title: 'Amor à Igreja',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"A oração é o primeiro alimento, como o pão é o alimento do corpo. Há que rezar com uma ilimitada esperança de ser ouvidos"</p></blockquote><p>Glorioso São João Bosco, pelo amor filial que tivestes à Santa Igreja e ao Sumo Pontífice, a quem defendestes constantemente; alcançai-nos a graça de ser sempre dignos filhos da Igreja Católica, e de amar o Papa e venerar nele a infalibilidade de Vigário de Nosso Senhor Jesus Cristo.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Quarto Dia',
+                title: 'Amor à Juventude',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Em cada manhã entregai a Deus as ocupações do dia; e fazei cada coisa como se fosse a última da vossa vida"</p></blockquote><p>Glorioso São João Bosco, pelo grande amor com que amastes a juventude, fazendo-se pai e mestre dela, e pelos heroicos sacrifícios que fizestes por sua salvação; fazei que também nós amemos com um amor santo e generoso a esta porção eleita do Sagrado Coração de Jesus, e que em todo jovem contemplemos a pessoa adorável de nosso divino Salvador.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Quinto Dia',
+                title: 'Família Salesiana',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"A oração faz violência ao coração de Deus"</p></blockquote><p>Glorioso São João Bosco, vós que, a fim de continuar a estender sempre mais vosso santo apostolado, fundastes a Sociedade Salesiana e o Instituto das Filhas de Maria Auxiliadora; fazei que os membros destas duas famílias religiosas estejam sempre cheios de vosso espírito e sejam fiéis imitadores de vossas heroicas virtudes.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Sexto Dia',
+                title: 'Cooperadores Salesianos',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Dom Bosco, em sua vida, jamais será capaz de afastar quem lhe peça para ficar com ele"</p></blockquote><p>Glorioso São João Bosco, vós que a fim de obter no mundo mais abundantes frutos de exercício da fé e de terníssima caridade, instituístes a União dos Cooperadores Salesianos; fazei que estes sejam sempre modelos das virtudes cristãs e providenciais ajudantes de vossas obras.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Sétimo Dia',
+                title: 'Zelo pelas Almas',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Ajude sempre os seus colegas. Mesmo que lhe custe sacrifício. A santidade está toda aqui"</p></blockquote><p>Glorioso São João Bosco, vós que amastes com amor inefável a todas as almas, e que para salvá-las enviastes vossos filhos até os últimos confins da terra; fazei que também nós pensemos continuamente na salvação de nossas almas e cooperemos com todos os meios possíveis para salvar tantos pobres irmãos nossos.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Oitavo Dia',
+                title: 'Pureza',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Amem muito a castidade. Lembrem-se, para conservá-la é precioso trabalhar e rezar."</p></blockquote><p>Glorioso São João Bosco, vós que amastes com um amor de predileção a bela virtude da pureza, e a tomastes como exemplo, com a palavra e com os escritos; fazei que também nós, enamorados de tão indispensável virtude, a pratiquemos constantemente e a difundamos com todas nossas forças.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              },
+              {
+                day: 'Nono Dia',
+                title: 'Perseverança Final',
+                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quem perseverar até o fim, será salvo"</p></blockquote><p>Glorioso São João Bosco, vós que fostes sempre tão compassivo com as humanas desventuras, dirigi um olhar a nós, tão necessitados de vosso auxílio. Fazei descer sobre nós e sobre nossas famílias as maternais bênçãos de Maria Auxiliadora; alcançai-nos todas aquelas graças espirituais e temporais de que necessitamos: intercedei por nós na vida e na morte, a fim de que possamos cantar eternamente as divinas misericórdias no Paraíso Celestial.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
+              }
+            ]
+},
 
-  sao_luis_montfort: {
-    saintName: "São Luís Maria Grignion de Montfort",
+sao_luis_montfort: {
+  saintName: "São Luís Maria Grignion de Montfort",
     novenaTitle: "Novena de São Luís Maria Grignion de Montfort",
-    description: "Grande propagador da devoção à Virgem Maria e autor do Tratado da Verdadeira Devoção. (19 a 27 de abril)",
-    image: "/images/santos/ext_321511fd1b68.jpg",
-    initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p><strong>Salve Maria!</strong></p><p>Pelo sinal da Santa Cruz, livrai-me Deus nosso Senhor, dos nossos inimigos. Em nome do Pai e do Filho e do Espírito Santo. Amém.</p><div class="mt-4 p-4 bg-primary/10 rounded-lg border-l-4 border-primary italic"><p><strong>Ato de Contrição</strong> (Refletir sobre seus pecados)</p><p>Senhor meu, Jesus Cristo, Deus e homem verdadeiro, Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o meu coração, de Vos ter ofendido; pesa-me, também, de ter perdido o Céu e merecido o Inferno; e proponho-me firmemente, ajudado com o auxílio da vossa divina graça, emendar-me e nunca mais Vos tornar a ofender. Espero alcançar o perdão de minhas culpas pela vossa infinita misericórdia. Amém.</p></div></div>`,
-    finalPrayer: "",
-    days: [
-      {
-        day: "Dia 1",
-        title: "1º Dia - Um homem para nossos tempos",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>São Luís Maria foi um homem de convicção, homem de fé e compromisso. Fala sobre Deus porque antes tomou tempo para falar com Ele no recolhimento e no silêncio da vida interior. Um homem de profunda oração e um grande observador. Cheio de ousadia e entusiasmo, apaixonado por Jesus, por Maria e pela Cruz. Missionário fervoroso e zeloso, incansável na salvação das almas... Pobre e amante da santa pobreza de Cristo.</p><p class="mt-4">Que Ele nos conceda nesse primeiro dia de novena sua coragem e audácia. Hoje nos diz São Luís: <em>"Se não se arriscar algo por Deus, nada de grande se fará"</em>.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>AMANTE DA SANTÍSSIMA VIRGEM MARIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 2",
-        title: "2º Dia - Amante da Santíssima Virgem Maria",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><blockquote class="brand-border pl-4 italic my-4"><p>"Quando chegará, meu irmão, esse feliz tempo, esse século de Maria, em que muitas almas escolhidas e obtidas do Altíssimo por Maria, perdendo-se a si mesmas no abismo de seu interior, se transformem em cópias vivas da Santíssima Virgem para amar e glorificar a Jesus Cristo?! Esse tempo só chegará quando os corações conhecerem e viverem a devoção que eu ensino: 'Para que venha o Reino de Jesus, venha o Reino de Maria!!!' (T.V.D 217)"</p></blockquote><p>Peçamos à São Luís, nesse segundo dia de novena, a graça de um amor filial e verdadeiro à N.S.. <em>"Se queres ser um grande santo, seja um grande devoto da Santíssima Virgem Maria"</em>. (São Luís Maria)</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>AMANTE DA SANTÍSSIMA VIRGEM MARIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 3",
-        title: "3º Dia - Perfeito escravo de amor",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Nesses tempos modernos pode ser difícil falar de "escravidão de amor", porém, sabemos que existe "uma liberdade que escraviza e uma escravidão que liberta". Tal é a escravidão Mariana, que transforma nossas correntes não em um peso, mas em asas que nos fazem voar para Deus. Ela foi quem primeiramente se consagrou a Deus quando assim falou ao arcanjo Gabriel: "Eis aqui a serva do Senhor".</p><p class="mt-2">Escravo é aquele que está totalmente dedicado ao seu dono, de tal forma que ele não precisa dizer uma palavra, pois basta que o seu dono faça um sinal; e rapidamente executa a sua ordem. A vontade do escravo é a vontade do seu Senhor.</p><p class="mt-4 italic">Diz-nos São Luís: "Queres chegar a ser santo, muito santo? Não se preocupe demais com o que fazer ou o que não fazer, olha para Maria, torne-te seu escravo de Amor, abandonando-te como uma pequena criança em seu colo, que teus olhos não se afaste de Maria. Caminharás por um caminho seguro e logo chegarás à santidade!"</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>PERFEITO ESCRAVO DE AMOR</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 4",
-        title: "4º Dia - Apaixonado da cruz",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Apoiando-se naquela máxima de Jesus Cristo, de que para pertencer ao número de seus discípulos deve-se renunciar a si mesmo, carregar a sua cruz todos os dias e segui-Lo, São Luís procurava inspirar a todas as pessoas ao amor à cruz: enfermidades, injúrias, humilhações, desprezos.</p><blockquote class="brand-border pl-4 italic my-4"><p>"Um amigo da Cruz é um homem escolhido por Deus, entre dez mil, para ser unicamente um homem todo divino e elevado acima da razão, por uma vida e uma luz de pura fé e por um amor ardente pela Cruz. Pelo amor às humilhações, esmaga o orgulho de Satanás; pelo amor à pobreza, triunfa da avareza do mundo; pelo amor à dor, amortece a sensualidade da carne." (São Luís, carta aos amigos da Cruz)</p></blockquote><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>APAIXONADO DA CRUZ</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 5",
-        title: "5º Dia - Modelo de sacerdote e amante da Eucaristia",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>No dia da sua ordenação sacerdotal, depois da cerimônia, passou o restante do dia diante do sacrário, um sacrário solitário e escondido. Desde a sua ordenação até a sua primeira Missa passou oito dias em retiro absoluto.</p><p class="mt-4 p-4 bg-stone-50 rounded italic text-center">"Assisti a sua primeira Missa, disse Blain, no altar parecia mais um anjo do que um homem".</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>MODELO DE SACERDOTE E AMANTE DA EUCARISTIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 6",
-        title: "6º Dia - Incansável missionário",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Era todo fogo na pregação!!! Onde Montfort chegava o pecado teria que sair correndo. Mas não era ele que conseguia as conversões, era a Virgem Maria a quem ele invocava constantemente. Ela rogava a Jesus e Jesus tocava os corações.</p><p class="mt-4">São Luís deixou escrito: <em>"Nasceu em mim uma grande confiança sem limites em Jesus e na sua Santíssima Mãe. Não tenho medo em ir nas fazendas, nos campos, nos jogos, nem nos lugares de perdições"</em>. Levava sempre consigo um crucifixo e uma imagem da Virgem Maria; Jesus e Maria se comportavam como os seus defensores!</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>INCANSÁVEL MISSIONÁRIO</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 7",
-        title: "7º Dia - Homem de vida interior",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>São Luís passava horas e horas em oração, tinha uma fé viva. Em seu livro, "O Amor à Sabedoria Eterna", nos diz: <em>"devemos rezar com uma fé viva e perseverante, sem titubear, com uma Fé Pura, sem necessidade em consolações sensíveis, sem visões ou revelações privadas"</em>.</p><p class="mt-2">A oração é um diálogo com Deus, e o meio que São Luís nos dá é Maria Santíssima. Ela é o caminho fácil, curto, perfeito e seguro. É Nela que São Luís vivia uma contínua oração: <em>"Maria Santíssima é o Santuário onde encontramos o Divino Salvador"</em>.</p><p class="mt-4">Peçamos a São Luís, neste sétimo dia de novena, a graça de sermos almas de uma profunda vida interior.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>HOMEM DE VIDA INTERIOR</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 8",
-        title: "8º Dia - Devoto de Jesus e Maria",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>O maior mistério que se honra e se celebra na devoção da escravidão de amor é o Mistério da Encarnação. O mistério de Jesus Cristo presente no seio da Virgem Maria. Nele contemplamos a escravidão de Jesus em Maria, e pedimos a graça de viver como Jesus em Maria, segundo aquela bonita oração: <em>"Ó Jesus que viveis em Maria, vinde a viver em vossos servos"</em>.</p><p class="mt-2">Eles estão tão intimamente unidos, que um está totalmente unido ao outro. Jesus está todo em Maria, e Maria toda em Jesus; ou melhor, Ela não vive mais, é Jesus que vive nela. Antes separamos a luz do Sol do que Maria de Jesus.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>DEVOTO DE JESUS E MARIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      },
-      {
-        day: "Dia 9",
-        title: "9º Dia - Homem de caridade ardente",
-        content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Havia no coração do santo uma caridade ardente pelo próximo. Por isso Montfort amava ardentemente os pobres materialmente e espiritualmente. Dos primeiros estava sempre à disposição, fazia-se seu escravo e buscava ajudá-los como podia. Muitas vezes trocava suas roupas com os pobres, chegando um dia a ser confundido como mendigo.</p><p class="mt-4 text-center italic font-brand text-xl text-primary">O Reino de Jesus Cristo por Maria.</p><p class="mt-4">Fazê-la conhecida e amada, para fazer Jesus conhecido e amado. Conduzir as almas acorrentadas pelo amor aos pés de Maria, para que esta boa Mãe as conduza a seu Divino filho: é o belo programa que Montfort idealizou e ao qual consagrou sua existência.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>HOMEM DE CARIDADE ARDENTE</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
-      }
-    ]
-  },
+      description: "Grande propagador da devoção à Virgem Maria e autor do Tratado da Verdadeira Devoção. (19 a 27 de abril)",
+        image: "https://i.pinimg.com/736x/de/a5/30/dea530bc046eef333dcde4daec597717.jpg",
+          initialPrayer: `<div class="prayer-block"><h4 class="section-title">Oração Inicial</h4><p><strong>Salve Maria!</strong></p><p>Pelo sinal da Santa Cruz, livrai-me Deus nosso Senhor, dos nossos inimigos. Em nome do Pai e do Filho e do Espírito Santo. Amém.</p><div class="mt-4 p-4 bg-primary/10 rounded-lg border-l-4 border-primary italic"><p><strong>Ato de Contrição</strong> (Refletir sobre seus pecados)</p><p>Senhor meu, Jesus Cristo, Deus e homem verdadeiro, Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o meu coração, de Vos ter ofendido; pesa-me, também, de ter perdido o Céu e merecido o Inferno; e proponho-me firmemente, ajudado com o auxílio da vossa divina graça, emendar-me e nunca mais Vos tornar a ofender. Espero alcançar o perdão de minhas culpas pela vossa infinita misericórdia. Amém.</p></div></div>`,
+            finalPrayer: "",
+              days: [
+                {
+                  day: "Dia 1",
+                  title: "1º Dia - Um homem para nossos tempos",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>São Luís Maria foi um homem de convicção, homem de fé e compromisso. Fala sobre Deus porque antes tomou tempo para falar com Ele no recolhimento e no silêncio da vida interior. Um homem de profunda oração e um grande observador. Cheio de ousadia e entusiasmo, apaixonado por Jesus, por Maria e pela Cruz. Missionário fervoroso e zeloso, incansável na salvação das almas... Pobre e amante da santa pobreza de Cristo.</p><p class="mt-4">Que Ele nos conceda nesse primeiro dia de novena sua coragem e audácia. Hoje nos diz São Luís: <em>"Se não se arriscar algo por Deus, nada de grande se fará"</em>.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>AMANTE DA SANTÍSSIMA VIRGEM MARIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 2",
+                  title: "2º Dia - Amante da Santíssima Virgem Maria",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><blockquote class="brand-border pl-4 italic my-4"><p>"Quando chegará, meu irmão, esse feliz tempo, esse século de Maria, em que muitas almas escolhidas e obtidas do Altíssimo por Maria, perdendo-se a si mesmas no abismo de seu interior, se transformem em cópias vivas da Santíssima Virgem para amar e glorificar a Jesus Cristo?! Esse tempo só chegará quando os corações conhecerem e viverem a devoção que eu ensino: 'Para que venha o Reino de Jesus, venha o Reino de Maria!!!' (T.V.D 217)"</p></blockquote><p>Peçamos à São Luís, nesse segundo dia de novena, a graça de um amor filial e verdadeiro à N.S.. <em>"Se queres ser um grande santo, seja um grande devoto da Santíssima Virgem Maria"</em>. (São Luís Maria)</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>AMANTE DA SANTÍSSIMA VIRGEM MARIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 3",
+                  title: "3º Dia - Perfeito escravo de amor",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Nesses tempos modernos pode ser difícil falar de "escravidão de amor", porém, sabemos que existe "uma liberdade que escraviza e uma escravidão que liberta". Tal é a escravidão Mariana, que transforma nossas correntes não em um peso, mas em asas que nos fazem voar para Deus. Ela foi quem primeiramente se consagrou a Deus quando assim falou ao arcanjo Gabriel: "Eis aqui a serva do Senhor".</p><p class="mt-2">Escravo é aquele que está totalmente dedicado ao seu dono, de tal forma que ele não precisa dizer uma palavra, pois basta que o seu dono faça um sinal; e rapidamente executa a sua ordem. A vontade do escravo é a vontade do seu Senhor.</p><p class="mt-4 italic">Diz-nos São Luís: "Queres chegar a ser santo, muito santo? Não se preocupe demais com o que fazer ou o que não fazer, olha para Maria, torne-te seu escravo de Amor, abandonando-te como uma pequena criança em seu colo, que teus olhos não se afaste de Maria. Caminharás por um caminho seguro e logo chegarás à santidade!"</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>PERFEITO ESCRAVO DE AMOR</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 4",
+                  title: "4º Dia - Apaixonado da cruz",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Apoiando-se naquela máxima de Jesus Cristo, de que para pertencer ao número de seus discípulos deve-se renunciar a si mesmo, carregar a sua cruz todos os dias e segui-Lo, São Luís procurava inspirar a todas as pessoas ao amor à cruz: enfermidades, injúrias, humilhações, desprezos.</p><blockquote class="brand-border pl-4 italic my-4"><p>"Um amigo da Cruz é um homem escolhido por Deus, entre dez mil, para ser unicamente um homem todo divino e elevado acima da razão, por uma vida e uma luz de pura fé e por um amor ardente pela Cruz. Pelo amor às humilhações, esmaga o orgulho de Satanás; pelo amor à pobreza, triunfa da avareza do mundo; pelo amor à dor, amortece a sensualidade da carne." (São Luís, carta aos amigos da Cruz)</p></blockquote><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>APAIXONADO DA CRUZ</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 5",
+                  title: "5º Dia - Modelo de sacerdote e amante da Eucaristia",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>No dia da sua ordenação sacerdotal, depois da cerimônia, passou o restante do dia diante do sacrário, um sacrário solitário e escondido. Desde a sua ordenação até a sua primeira Missa passou oito dias em retiro absoluto.</p><p class="mt-4 p-4 bg-stone-50 rounded italic text-center">"Assisti a sua primeira Missa, disse Blain, no altar parecia mais um anjo do que um homem".</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>MODELO DE SACERDOTE E AMANTE DA EUCARISTIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 6",
+                  title: "6º Dia - Incansável missionário",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Era todo fogo na pregação!!! Onde Montfort chegava o pecado teria que sair correndo. Mas não era ele que conseguia as conversões, era a Virgem Maria a quem ele invocava constantemente. Ela rogava a Jesus e Jesus tocava os corações.</p><p class="mt-4">São Luís deixou escrito: <em>"Nasceu em mim uma grande confiança sem limites em Jesus e na sua Santíssima Mãe. Não tenho medo em ir nas fazendas, nos campos, nos jogos, nem nos lugares de perdições"</em>. Levava sempre consigo um crucifixo e uma imagem da Virgem Maria; Jesus e Maria se comportavam como os seus defensores!</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>INCANSÁVEL MISSIONÁRIO</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 7",
+                  title: "7º Dia - Homem de vida interior",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>São Luís passava horas e horas em oração, tinha uma fé viva. Em seu livro, "O Amor à Sabedoria Eterna", nos diz: <em>"devemos rezar com uma fé viva e perseverante, sem titubear, com uma Fé Pura, sem necessidade em consolações sensíveis, sem visões ou revelações privadas"</em>.</p><p class="mt-2">A oração é um diálogo com Deus, e o meio que São Luís nos dá é Maria Santíssima. Ela é o caminho fácil, curto, perfeito e seguro. É Nela que São Luís vivia uma contínua oração: <em>"Maria Santíssima é o Santuário onde encontramos o Divino Salvador"</em>.</p><p class="mt-4">Peçamos a São Luís, neste sétimo dia de novena, a graça de sermos almas de uma profunda vida interior.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>HOMEM DE VIDA INTERIOR</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 8",
+                  title: "8º Dia - Devoto de Jesus e Maria",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>O maior mistério que se honra e se celebra na devoção da escravidão de amor é o Mistério da Encarnação. O mistério de Jesus Cristo presente no seio da Virgem Maria. Nele contemplamos a escravidão de Jesus em Maria, e pedimos a graça de viver como Jesus em Maria, segundo aquela bonita oração: <em>"Ó Jesus que viveis em Maria, vinde a viver em vossos servos"</em>.</p><p class="mt-2">Eles estão tão intimamente unidos, que um está totalmente unido ao outro. Jesus está todo em Maria, e Maria toda em Jesus; ou melhor, Ela não vive mais, é Jesus que vive nela. Antes separamos a luz do Sol do que Maria de Jesus.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>DEVOTO DE JESUS E MARIA</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                },
+                {
+                  day: "Dia 9",
+                  title: "9º Dia - Homem de caridade ardente",
+                  content: `<div class="day-specific-content"><h5 class="font-bold text-lg">Meditação:</h5><p>Havia no coração do santo uma caridade ardente pelo próximo. Por isso Montfort amava ardentemente os pobres materialmente e espiritualmente. Dos primeiros estava sempre à disposição, fazia-se seu escravo e buscava ajudá-los como podia. Muitas vezes trocava suas roupas com os pobres, chegando um dia a ser confundido como mendigo.</p><p class="mt-4 text-center italic font-brand text-xl text-primary">O Reino de Jesus Cristo por Maria.</p><p class="mt-4">Fazê-la conhecida e amada, para fazer Jesus conhecido e amado. Conduzir as almas acorrentadas pelo amor aos pés de Maria, para que esta boa Mãe as conduza a seu Divino filho: é o belo programa que Montfort idealizou e ao qual consagrou sua existência.</p><div class="mt-6 text-center font-semibold text-primary"><p>Pai Nosso, 3 Ave-Marias, Glória.</p></div><div class="mt-8 p-6 bg-stone-100/50 rounded-xl border border-stone-200"><h4 class="section-title text-center">Oração Final</h4><p>Ó meu Amado Jesus, olho nesse momento para Vós, e peço-Vos por intercessão de São Luís Maria Grignion de Montfort que foi digno ser exaltado como <strong>HOMEM DE CARIDADE ARDENTE</strong> a graça que necessito (peça aqui a graça). Desde já vos agradeço Senhor, pela vossa bondade em escutar a minha oração.</p><p class="mt-4 text-center font-bold">São Luís Maria Grignion de Montfort, rogai por nós!</p><p class="text-center text-sm opacity-70">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p></div></div>`
+                }
+              ]
+},
 };
 
 // Merge novenas de Fevereiro a Setembro
@@ -3163,136 +3209,136 @@ novenaData.santos_anjos_guarda = novenaData.anjo_guarda;
 
 export const saints: Saint[] = [
   // Janeiro
-  { id: 'menino_jesus_praga', name: 'Menino Jesus de Praga', imageUrl: '/images/santos/ext_5bac69c16f60.png', month: 'Janeiro', startDate: '05/01', endDate: '13/01', feastDay: '14/Jan' }, // Generic feast
-  { id: 'santo_antao', name: 'Santo Antão', imageUrl: '/images/santos/ext_64390e2a396c.jpg', month: 'Janeiro', startDate: '08/01', endDate: '16/01', feastDay: '17/Jan' },
-  { id: 'sao_sebastiao', name: 'São Sebastião', imageUrl: '/images/santos/ext_f027a13a351b.png', month: 'Janeiro', startDate: '11/01', endDate: '19/01', feastDay: '20/Jan', isMartyr: true },
-  { id: 'sao_francisco_sales', name: 'São Francisco de Sales', imageUrl: '/images/santos/ext_fdd9b976b6de.png', month: 'Janeiro', startDate: '15/01', endDate: '23/01', feastDay: '24/Jan' },
-  { id: 'santo_tomas_aquino', name: 'Santo Tomás de Aquino', imageUrl: '/images/santos/ext_6b438ddc7d26.png', month: 'Janeiro', startDate: '19/01', endDate: '27/01', feastDay: '28/Jan' },
-  { id: 'sao_joao_bosco', name: 'São João Bosco', imageUrl: '/images/santos/ext_54c93f6d5ab8.png', month: 'Janeiro', startDate: '22/01', endDate: '30/01', feastDay: '31/Jan' },
-  { id: 'ns_candeias', name: 'N.S. das Candeias', imageUrl: '/images/santos/ext_ea121d46c497.jpg', month: 'Janeiro/Fevereiro', startDate: '24/01', endDate: '01/02', feastDay: '02/Fev' },
-  { id: 'sao_bras', name: 'São Brás', imageUrl: '/images/santos/ext_79344898a755.jpg', month: 'Janeiro/Fevereiro', startDate: '25/01', endDate: '02/02', feastDay: '03/Fev', isMartyr: true },
-  { id: 'santa_josefina_bakhita', name: 'Santa Josefina Bakhita', imageUrl: '/images/santos/ext_599f6a463865.png', month: 'Janeiro/Fevereiro', startDate: '30/01', endDate: '07/02', feastDay: '08/Fev' },
+  { id: 'menino_jesus_praga', name: 'Menino Jesus de Praga', imageUrl: 'https://iili.io/fj7eCDg.png', month: 'Janeiro', startDate: '05/01', endDate: '13/01', feastDay: '14/Jan' }, // Generic feast
+  { id: 'santo_antao', name: 'Santo Antão', imageUrl: 'https://i.pinimg.com/736x/cf/a9/b6/cfa9b672576ad12bf372aecd49d2ef60.jpg', month: 'Janeiro', startDate: '08/01', endDate: '16/01', feastDay: '17/Jan' },
+  { id: 'sao_sebastiao', name: 'São Sebastião', imageUrl: 'https://iili.io/fWNLcba.png', month: 'Janeiro', startDate: '11/01', endDate: '19/01', feastDay: '20/Jan', isMartyr: true },
+  { id: 'sao_francisco_sales', name: 'São Francisco de Sales', imageUrl: 'https://iili.io/fWNLRUP.png', month: 'Janeiro', startDate: '15/01', endDate: '23/01', feastDay: '24/Jan' },
+  { id: 'santo_tomas_aquino', name: 'Santo Tomás de Aquino', imageUrl: 'https://iili.io/fWNLA0B.png', month: 'Janeiro', startDate: '19/01', endDate: '27/01', feastDay: '28/Jan' },
+  { id: 'sao_joao_bosco', name: 'São João Bosco', imageUrl: 'https://iili.io/fWNLufV.png', month: 'Janeiro', startDate: '22/01', endDate: '30/01', feastDay: '31/Jan' },
+  { id: 'ns_candeias', name: 'N.S. das Candeias', imageUrl: 'https://i.postimg.cc/d1wh01Cn/ns-candeias.jpg', month: 'Janeiro/Fevereiro', startDate: '24/01', endDate: '01/02', feastDay: '02/Fev' },
+  { id: 'sao_bras', name: 'São Brás', imageUrl: 'https://i.postimg.cc/3wLskf4q/sao-bras.jpg', month: 'Janeiro/Fevereiro', startDate: '25/01', endDate: '02/02', feastDay: '03/Fev', isMartyr: true },
+  { id: 'santa_josefina_bakhita', name: 'Santa Josefina Bakhita', imageUrl: 'https://iili.io/f6UqHve.png', month: 'Janeiro/Fevereiro', startDate: '30/01', endDate: '07/02', feastDay: '08/Fev' },
 
   // Fevereiro
-  { id: 'nossa_senhora_lourdes', name: 'N.S. de Lourdes', imageUrl: '/images/santos/ext_406c686c3b4c.jpg', month: 'Fevereiro', startDate: '02/02', endDate: '10/02', feastDay: '11/Fev' },
-  { id: 'sagrada_face', name: 'Sagrada Face', imageUrl: '/images/santos/ext_c86ee618b478.jpg', month: 'Fevereiro', startDate: '08/02', endDate: '16/02', feastDay: '17/Fev' },
-  { id: 'catedra_sao_pedro', name: 'Cátedra S. Pedro', imageUrl: '/images/santos/ext_e486655077e1.jpg', month: 'Fevereiro', startDate: '13/02', endDate: '21/02', feastDay: '22/Fev' },
-  { id: 'sao_casimiro', name: 'São Casimiro', imageUrl: '/images/santos/ext_7735cb4e8d49.png', month: 'Fevereiro/Março', startDate: '24/02', endDate: '03/03', feastDay: '04/Mar' },
-  { id: 'sao_gabriel_dores', name: 'São Gabriel das Dores', imageUrl: '/images/santos/ext_496b5174be05.jpg', month: 'Fevereiro', startDate: '18/02', endDate: '26/02', feastDay: '27/Fev' },
-  { id: 'sao_joao_de_deus', name: 'São João de Deus', imageUrl: '/images/santos/ext_c2e638ee3d41.jpg', month: 'Fevereiro/Março', startDate: '27/02', endDate: '07/03', feastDay: '08/Mar' },
+  { id: 'nossa_senhora_lourdes', name: 'N.S. de Lourdes', imageUrl: 'https://i.postimg.cc/RF4W0Ftw/ns-lourdes.jpg', month: 'Fevereiro', startDate: '02/02', endDate: '10/02', feastDay: '11/Fev' },
+  { id: 'sagrada_face', name: 'Sagrada Face', imageUrl: 'https://iili.io/f6UfDCl.jpg', month: 'Fevereiro', startDate: '08/02', endDate: '16/02', feastDay: '17/Fev' },
+  { id: 'catedra_sao_pedro', name: 'Cátedra S. Pedro', imageUrl: 'https://iili.io/f6UfQjf.jpg', month: 'Fevereiro', startDate: '13/02', endDate: '21/02', feastDay: '22/Fev' },
+  { id: 'sao_casimiro', name: 'São Casimiro', imageUrl: 'https://i.postimg.cc/8zRMHqTg/sao-casimiro-alt.png', month: 'Fevereiro/Março', startDate: '24/02', endDate: '03/03', feastDay: '04/Mar' },
+  { id: 'sao_gabriel_dores', name: 'São Gabriel das Dores', imageUrl: 'https://i.postimg.cc/qvV22kVL/sao-gabriel-dores.jpg', month: 'Fevereiro', startDate: '18/02', endDate: '26/02', feastDay: '27/Fev' },
+  { id: 'sao_joao_de_deus', name: 'São João de Deus', imageUrl: 'https://i.postimg.cc/JzVjj1VN/sao-joao-de-deus.jpg', month: 'Fevereiro/Março', startDate: '27/02', endDate: '07/03', feastDay: '08/Mar' },
 
   // Março
-  { id: 'sao_patricio', name: 'São Patrício', imageUrl: '/images/santos/ext_d18a92b2b30d.png', month: 'Março', startDate: '08/03', endDate: '16/03', feastDay: '17/Mar' },
+  { id: 'sao_patricio', name: 'São Patrício', imageUrl: 'https://i.postimg.cc/jq1HdH8R/sao-patricio.png', month: 'Março', startDate: '08/03', endDate: '16/03', feastDay: '17/Mar' },
   { id: 'sao_jose_19_marco', name: 'São José de Nazaré', imageUrl: '/images/santos/sao-jose-nazare.jpg', month: 'Março', startDate: '10/03', endDate: '18/03', feastDay: '19/Mar' },
-  { id: 'sao_bento_transito', name: 'São Bento (Trânsito)', imageUrl: '/images/santos/ext_8f068f6be323.png', month: 'Março', startDate: '12/03', endDate: '20/03', feastDay: '21/Mar' },
-  { id: 'anunciacao', name: 'Anunciação', imageUrl: '/images/santos/ext_36013c0a6198.png', month: 'Março', startDate: '16/03', endDate: '24/03', feastDay: '25/Mar' },
+  { id: 'sao_bento_transito', name: 'São Bento (Trânsito)', imageUrl: 'https://i.postimg.cc/3JSmbgvb/sao-bento.png', month: 'Março', startDate: '12/03', endDate: '20/03', feastDay: '21/Mar' },
+  { id: 'anunciacao', name: 'Anunciação', imageUrl: 'https://i.postimg.cc/KjsjQDHk/anunciacao.png', month: 'Março', startDate: '16/03', endDate: '24/03', feastDay: '25/Mar' },
 
   // Abril
-  { id: 'sao_vicente_ferrer', name: 'São Vicente Ferrer', imageUrl: '/images/santos/ext_42bc7e2cd3ce.jpg', month: 'Março/Abril', startDate: '27/03', endDate: '04/04', feastDay: '05/Abr' },
-  { id: 'santa_gemma_galgani', name: 'Santa Gemma Galgani', imageUrl: '/images/santos/ext_c8282a403a49.jpg', imageObjectPosition: "top", month: 'Abril', startDate: '02/04', endDate: '10/04', feastDay: '11/Abr' },
-  { id: 'divina_misericordia', name: 'Divina Misericórdia', imageUrl: '/images/santos/ext_34c56a20a588.jpg', imageObjectPosition: "top", month: 'Abril', startDate: '03/04', endDate: '11/04', feastDay: '12/Abr' },
+  { id: 'sao_vicente_ferrer', name: 'São Vicente Ferrer', imageUrl: 'https://i.pinimg.com/736x/e9/43/97/e943975488f8321ecfebee550dd3435c.jpg', month: 'Março/Abril', startDate: '27/03', endDate: '04/04', feastDay: '05/Abr' },
+  { id: 'santa_gemma_galgani', name: 'Santa Gemma Galgani', imageUrl: 'https://i.pinimg.com/1200x/8a/e9/88/8ae9882bcb83a868f759277dc575965d.jpg', imageObjectPosition: "top", month: 'Abril', startDate: '02/04', endDate: '10/04', feastDay: '11/Abr' },
+  { id: 'divina_misericordia', name: 'Divina Misericórdia', imageUrl: 'https://i.pinimg.com/736x/07/32/73/073273a0d0f34f3e0241377c516aa140.jpg', imageObjectPosition: "top", month: 'Abril', startDate: '03/04', endDate: '11/04', feastDay: '12/Abr' },
 
-  { id: 'santo_expedito', name: 'Santo Expedito', imageUrl: '/images/santos/ext_fb062ce270c3.jpg', imageObjectPosition: "top", month: 'Abril', startDate: '10/04', endDate: '18/04', feastDay: '19/Abr', isMartyr: true },
-  { id: 'sao_jorge', name: 'São Jorge', imageUrl: '/images/santos/ext_b11885e4e821.jpg', month: 'Abril', startDate: '14/04', endDate: '22/04', feastDay: '23/Abr', isMartyr: true },
-  { id: 'sao_marcos', name: 'São Marcos Evangelista', imageUrl: '/images/santos/ext_7c08032089e2.jpg', month: 'Abril', startDate: '16/04', endDate: '24/04', feastDay: '25/Abr' },
-  { id: 'sao_luis_montfort', name: 'São Luís de Montfort', imageUrl: '/images/santos/ext_321511fd1b68.jpg', month: 'Abril', startDate: '19/04', endDate: '27/04', feastDay: '28/Abr' },
-  { id: 'santa_gianna_beretta', name: 'Santa Gianna Beretta Molla', imageUrl: '/images/santos/ext_e50ae1253828.jpg', month: 'Abril', startDate: '19/04', endDate: '27/04', feastDay: '28/Abr' },
-  { id: 'santa_catarina_siena', name: 'Santa Catarina de Sena', imageUrl: '/images/santos/ext_5b6b5b0629dd.jpg', month: 'Abril', startDate: '20/04', endDate: '28/04', feastDay: '29/Abr' },
-  { id: 'sao_jose_operario', name: 'São José Operário', imageUrl: '/images/santos/ext_12bc678506d7.png', month: 'Abril/Maio', startDate: '22/04', endDate: '30/04', feastDay: '01/Mai', isImportant: true },
-  { id: 'santo_atanasio', name: 'Santo Atanásio Diácono', imageUrl: '/images/santos/ext_99dfa2863ec3.jpg', month: 'Abril/Maio', startDate: '23/04', endDate: '01/05', feastDay: '02/Mai' },
+  { id: 'santo_expedito', name: 'Santo Expedito', imageUrl: 'https://i.pinimg.com/1200x/b7/44/62/b7446207d5dd9ed23c8adba86d6f432f.jpg', imageObjectPosition: "top", month: 'Abril', startDate: '10/04', endDate: '18/04', feastDay: '19/Abr', isMartyr: true },
+  { id: 'sao_jorge', name: 'São Jorge', imageUrl: 'https://i.pinimg.com/736x/5a/04/7d/5a047d8750cc4fced440dbc6d3c6e40a.jpg', month: 'Abril', startDate: '14/04', endDate: '22/04', feastDay: '23/Abr', isMartyr: true },
+  { id: 'sao_marcos', name: 'São Marcos Evangelista', imageUrl: 'https://i.pinimg.com/1200x/13/d9/a0/13d9a05cfc1153588391d66d6ce20c88.jpg', month: 'Abril', startDate: '16/04', endDate: '24/04', feastDay: '25/Abr' },
+  { id: 'sao_luis_montfort', name: 'São Luís de Montfort', imageUrl: 'https://i.pinimg.com/736x/de/a5/30/dea530bc046eef333dcde4daec597717.jpg', month: 'Abril', startDate: '19/04', endDate: '27/04', feastDay: '28/Abr' },
+  { id: 'santa_gianna_beretta', name: 'Santa Gianna Beretta Molla', imageUrl: 'https://i.pinimg.com/1200x/3e/f0/b2/3ef0b28700ca5d1dbeba832b30a43ff3.jpg', month: 'Abril', startDate: '19/04', endDate: '27/04', feastDay: '28/Abr' },
+  { id: 'santa_catarina_siena', name: 'Santa Catarina de Sena', imageUrl: 'https://i.pinimg.com/736x/fc/e8/7d/fce87d41f3daf1f431638303ccb0d14c.jpg', month: 'Abril', startDate: '20/04', endDate: '28/04', feastDay: '29/Abr' },
+  { id: 'ns_africa', name: 'N.S. da África', imageUrl: 'https://www.a12.com/source/files/originals/Nossa_Senhora_da_Africa.jpg', imageObjectPosition: "top", month: 'Abril', startDate: '21/04', endDate: '29/04', feastDay: '30/Abr' },
+  { id: 'sao_jose_operario', name: 'São José Operário', imageUrl: 'https://i.postimg.cc/9QfFWvTB/image.png', month: 'Abril/Maio', startDate: '22/04', endDate: '30/04', feastDay: '01/Mai', isImportant: true },
+  { id: 'santo_atanasio', name: 'Santo Atanásio Diácono', imageUrl: 'https://i.pinimg.com/1200x/d6/90/61/d69061c1e40057ed9e54e0cd189b1e5e.jpg', month: 'Abril/Maio', startDate: '23/04', endDate: '01/05', feastDay: '02/Mai' },
 
   // Maio
-  { id: 'nossa_senhora_fatima', name: 'N.S. de Fátima', imageUrl: '/images/santos/ext_141626b01c36.jpg', month: 'Maio', startDate: '04/05', endDate: '12/05', feastDay: '13/Mai', isImportant: true },
+  { id: 'nossa_senhora_fatima', name: 'N.S. de Fátima', imageUrl: 'https://i.postimg.cc/cH0vJH31/ns-fatima.jpg', month: 'Maio', startDate: '04/05', endDate: '12/05', feastDay: '13/Mai', isImportant: true },
 
-  { id: 'santa_rita_cassia', name: 'Santa Rita de Cássia', imageUrl: '/images/santos/ext_6385778db00f.jpg', month: 'Maio', startDate: '13/05', endDate: '21/05', feastDay: '22/Mai' },
-  { id: 'pentecostes', name: 'Pentecostes - Solenidade', imageUrl: '/images/santos/ext_d44bd9b6b6e5.jpg', month: 'Maio', startDate: '15/05', endDate: '23/05', feastDay: '24/Mai' },
-  { id: 'nossa_senhora_auxiliadora', name: 'N.S. Auxiliadora', imageUrl: '/images/santos/ext_a21559a17c03.jpg', month: 'Maio', startDate: '15/05', endDate: '23/05', feastDay: '24/Mai' },
-  { id: 'sao_filipe_neri', name: 'São Filipe Néri', imageUrl: '/images/santos/ext_e2fb9e6cd5a5.jpg', month: 'Maio', startDate: '17/05', endDate: '25/05', feastDay: '26/Mai' },
+  { id: 'santa_rita_cassia', name: 'Santa Rita de Cássia', imageUrl: 'https://i.pinimg.com/736x/db/68/3f/db683f0e1b68ee4b60800f26ae5ca7f0.jpg', month: 'Maio', startDate: '13/05', endDate: '21/05', feastDay: '22/Mai' },
+  { id: 'pentecostes', name: 'Pentecostes - Solenidade', imageUrl: 'https://i.pinimg.com/736x/a8/8d/d8/a88dd8930bd3ecfa5be8cdff0601516d.jpg', month: 'Maio', startDate: '15/05', endDate: '23/05', feastDay: '24/Mai' },
+  { id: 'nossa_senhora_auxiliadora', name: 'N.S. Auxiliadora', imageUrl: 'https://i.pinimg.com/736x/13/4d/b4/134db4459382d5e9ecc6f4ce276edd5e.jpg', month: 'Maio', startDate: '15/05', endDate: '23/05', feastDay: '24/Mai' },
+  { id: 'sao_filipe_neri', name: 'São Filipe Néri', imageUrl: 'https://i.pinimg.com/736x/2c/9d/d7/2c9dd74d2a6cfd7ceae29962c5613d9c.jpg', month: 'Maio', startDate: '17/05', endDate: '25/05', feastDay: '26/Mai' },
 
-  { id: 'visitacao', name: 'Visitação - Nossa Senhora', imageUrl: '/images/santos/ext_b95042bafa5e.jpg', imageObjectPosition: 'top', month: 'Maio', startDate: '22/05', endDate: '30/05', feastDay: '31/Mai' },
-  { id: 'santissima_trindade', name: 'Santíssima Trindade', imageUrl: '/images/santos/ext_79b7bdc96250.jpg', month: 'Maio', startDate: '22/05', endDate: '30/05', feastDay: '31/Mai' },
-  { id: 'sao_jose_anchieta', name: 'São José de Anchieta', imageUrl: '/images/santos/ext_8ecb46deaf3e.jpg', month: 'Maio/Junho', startDate: '31/05', endDate: '08/06', feastDay: '09/Jun', isImportant: true },
-  { id: 'santo_antonio_padua', name: 'Santo Antônio', imageUrl: '/images/santos/ext_7fb559c1e6f3.jpg', month: 'Maio/Junho', startDate: '31/05', endDate: '12/06', feastDay: '13/Jun', isImportant: true },
+  { id: 'visitacao', name: 'Visitação - Nossa Senhora', imageUrl: 'https://i.pinimg.com/736x/46/49/63/464963169ef6da9d7829305e5e6727e8.jpg', imageObjectPosition: 'top', month: 'Maio', startDate: '22/05', endDate: '30/05', feastDay: '31/Mai' },
+  { id: 'santissima_trindade', name: 'Santíssima Trindade', imageUrl: 'https://cruzterrasanta.com.br/_global/_ssf/ssf.aspx?d=/_upload/significados_de_santos/&arquivo=20230622182805-santissima-trindade_680.jpg', month: 'Maio', startDate: '22/05', endDate: '30/05', feastDay: '31/Mai' },
+  { id: 'sao_jose_anchieta', name: 'São José de Anchieta', imageUrl: 'https://i.pinimg.com/736x/ae/1f/8b/ae1f8b16557fdbac53a42c25380cf301.jpg', month: 'Maio/Junho', startDate: '31/05', endDate: '08/06', feastDay: '09/Jun', isImportant: true },
+  { id: 'santo_antonio_padua', name: 'Santo Antônio', imageUrl: 'https://i.pinimg.com/736x/51/68/18/516818cb2bec324df6aecb722aea3d48.jpg', month: 'Maio/Junho', startDate: '31/05', endDate: '12/06', feastDay: '13/Jun', isImportant: true },
 
   // Junho
-  { id: 'sagrado_coracao', name: 'Sagrado Coração', imageUrl: '/images/santos/ext_fb5ae6f57110.jpg', month: 'Junho', startDate: '03/06', endDate: '11/06', feastDay: '12/Jun' },
-  { id: 'santo_onofre', name: 'Santo Onofre do Egito', imageUrl: '/images/santos/ext_e074935d53ad.jpg', month: 'Junho', startDate: '03/06', endDate: '11/06', feastDay: '12/Jun' },
-  { id: 'imaculado_coracao', name: 'Imaculado Coração', imageUrl: '/images/santos/ext_963c97ffd4ce.jpg', month: 'Junho', startDate: '04/06', endDate: '12/06', feastDay: '13/Jun' },
-  { id: 'sao_joao_batista', name: 'São João Batista', imageUrl: '/images/santos/ext_6d6a54a9f8e7.jpg', month: 'Junho', startDate: '14/06', endDate: '23/06', feastDay: '24/Jun', isImportant: true },
+  { id: 'sagrado_coracao', name: 'Sagrado Coração', imageUrl: 'https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/ottobre/22/sacro-cuore2AEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg', month: 'Junho', startDate: '03/06', endDate: '11/06', feastDay: '12/Jun' },
+  { id: 'santo_onofre', name: 'Santo Onofre do Egito', imageUrl: 'https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/bd34/live/17a73f20-27e7-11ef-b0c1-85d9ceb9fef8.jpg.webp', month: 'Junho', startDate: '03/06', endDate: '11/06', feastDay: '12/Jun' },
+  { id: 'imaculado_coracao', name: 'Imaculado Coração', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/6/2023/06/formacao_imaculado-coracao-de-maria--768x432.jpg', month: 'Junho', startDate: '04/06', endDate: '12/06', feastDay: '13/Jun' },
+  { id: 'sao_joao_batista', name: 'São João Batista', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/06/santododia-solenidade-do-nascimento-de-joao-batista-2-300x225.jpg', month: 'Junho', startDate: '14/06', endDate: '23/06', feastDay: '24/Jun', isImportant: true },
   { id: 'sao_josemaria_escriva', name: 'São Josemaria Escrivá', imageUrl: 'https://imgs.search.brave.com/pQJ3bX40nmh-Vf5ww0ZVAzn3JcfSlv2-qLrmV0Wq7uA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWdz/LnNlYXJjaC5icmF2/ZS5jb20vckpUOXBl/dTN2MG1kREY2a2U3/T1JxSWlNS2Z4dTdx/UVVYaWk1cmRjcFh3/US9yczpmaXQ6NTAw/OjA6MDowL2c6Y2Uv/YUhSMGNEb3ZMMkpz/YjJjdS9ZMkZ1WTJG/dmJtOTJZUzVqL2Iy/MHZabVZzYVhCbFlY/RjEvYVc1dkwyWnBi/R1Z6THpJdy9NVFV2/TURRdmFtOXpaVzFo/L2NtbGhMV1Z6WTNK/cGRtRXQvT0MweU1E/aDRNekF3TG1wdy9a/dw', month: 'Junho', startDate: '17/06', endDate: '25/06', feastDay: '26/Jun', isImportant: true },
-  { id: 'nossa_senhora_perpetuo_socorro', name: 'N.S. Perpétuo Socorro', imageUrl: '/images/santos/ext_56508dea2898.jpg', month: 'Junho', startDate: '18/06', endDate: '26/06', feastDay: '27/Jun' },
-  { id: 'sao_pedro_paulo', name: 'São Pedro e São Paulo', imageUrl: '/images/santos/ext_8760c0f51995.jpg', month: 'Junho', startDate: '20/06', endDate: '28/06', feastDay: '29/Jun', isImportant: true },
-  { id: 'santa_paulina', name: 'Santa Paulina do Brasil', imageUrl: '/images/santos/ext_faba0c4a02a2.jpg', month: 'Junho/Julho', startDate: '30/06', endDate: '08/07', feastDay: '09/Jul' },
+  { id: 'nossa_senhora_perpetuo_socorro', name: 'N.S. Perpétuo Socorro', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/6/2015/06/formacao_1600x1200-conheca-a-novena-a-nossa-senhora-do-perpetuo-socorro-768x576.jpg', month: 'Junho', startDate: '18/06', endDate: '26/06', feastDay: '27/Jun' },
+  { id: 'sao_pedro_paulo', name: 'São Pedro e São Paulo', imageUrl: 'https://i.pinimg.com/736x/57/cc/70/57cc709acf0ab6b69ae01b230bb2c1e5.jpg', month: 'Junho', startDate: '20/06', endDate: '28/06', feastDay: '29/Jun', isImportant: true },
+  { id: 'santa_paulina', name: 'Santa Paulina do Brasil', imageUrl: 'https://cdnv2.moovin.com.br/sjo/imagens/produtos/det/santinhos_de_papel-santa_paulina_-_frente.jpg', month: 'Junho/Julho', startDate: '30/06', endDate: '08/07', feastDay: '09/Jul' },
 
   // Julho
-  { id: 'sao_bento', name: 'São Bento Abade', imageUrl: '/images/santos/ext_d5d60cae3f9e.jpg', month: 'Julho', startDate: '02/07', endDate: '10/07', feastDay: '11/Jul' },
-  { id: 'luis_zelia_martin', name: 'São Luís e Santa Zélia Martin', imageUrl: '/images/santos/ext_4e481b56107a.jpg', month: 'Julho', startDate: '03/07', endDate: '11/07', feastDay: '12/Jul' },
+  { id: 'sao_bento', name: 'São Bento Abade', imageUrl: 'https://igrejadoscapuchinhos.org/wp-content/uploads/4ad94e1ccf05dc4df776c5a881864a4f.jpg', month: 'Julho', startDate: '02/07', endDate: '10/07', feastDay: '11/Jul' },
+  { id: 'luis_zelia_martin', name: 'São Luís e Santa Zélia Martin', imageUrl: 'https://comshalom.org/wp-content/uploads/2020/07/louis-et-zlie-martin-dalenon-840x502.jpg', month: 'Julho', startDate: '03/07', endDate: '11/07', feastDay: '12/Jul' },
   { id: 'nossa_senhora_carmo', name: 'N.S. do Carmo', imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0K3bRQTrYCLAaf6mIt3aqOikoZlGiCAkMZQ&s', month: 'Julho', startDate: '07/07', endDate: '15/07', feastDay: '16/Jul' },
   { id: 'santa_maria_madalena', name: 'Santa Maria Madalena', imageUrl: '/images/santos/santa-maria-madalena.jpg', month: 'Julho', startDate: '13/07', endDate: '21/07', feastDay: '22/Jul' },
   { id: 'sao_cristovao', name: 'São Cristóvão', imageUrl: '/images/santos/sao-cristovao.jpg', month: 'Julho', startDate: '16/07', endDate: '24/07', feastDay: '25/Jul', isMartyr: true },
   { id: 'santa_ana_joaquim', name: 'Sant\'Ana e São Joaquim', imageUrl: '/images/santos/santa-ana-sao-joaquim.jpg', month: 'Julho', startDate: '17/07', endDate: '25/07', feastDay: '26/Jul' },
   { id: 'santa_marta', name: 'Santa Marta', imageUrl: '/images/santos/santa-marta.jpg', month: 'Julho', startDate: '20/07', endDate: '28/07', feastDay: '29/Jul' },
   { id: 'santo_inacio_loyola', name: 'Santo Inácio de Loyola', imageUrl: '/images/santos/santo-inacio-loyola.jpg', month: 'Julho', startDate: '22/07', endDate: '30/07', feastDay: '31/Jul' },
-  { id: 'sao_joao_vianney', name: 'São João Vianney', imageUrl: '/images/santos/ext_3f0d0fb723de.jpg', month: 'Julho/Agosto', startDate: '26/07', endDate: '03/08', feastDay: '04/Ago' },
+  { id: 'sao_joao_vianney', name: 'São João Vianney', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/08/S%C3%A3o-Jo%C3%A3o-Maria-Vianney-padroeiro-dos-sacerdotes-1-300x225.jpg', month: 'Julho/Agosto', startDate: '26/07', endDate: '03/08', feastDay: '04/Ago' },
 
   // Agosto
-  { id: 'santo_afonso_ligorio', name: 'Santo Afonso Maria de Ligório', imageUrl: '/images/santos/ext_0e4754567d31.jpg', imageObjectPosition: 'top', month: 'Julho/Agosto', startDate: '23/07', endDate: '31/07', feastDay: '01/Ago' },
-  { id: 'santa_clara', name: 'Santa Clara de Assis', imageUrl: '/images/santos/ext_b5e73bae4dfa.jpg', imageObjectPosition: 'top', month: 'Agosto', startDate: '02/08', endDate: '10/08', feastDay: '11/Ago' },
+  { id: 'santo_afonso_ligorio', name: 'Santo Afonso Maria de Ligório', imageUrl: 'https://i.pinimg.com/736x/33/ed/95/33ed9547ad83c347108e5904154f27d5.jpg', imageObjectPosition: 'top', month: 'Julho/Agosto', startDate: '23/07', endDate: '31/07', feastDay: '01/Ago' },
+  { id: 'santa_clara', name: 'Santa Clara de Assis', imageUrl: 'https://i.pinimg.com/1200x/d7/b0/23/d7b0236f1f90e81037fe208b1459b797.jpg', imageObjectPosition: 'top', month: 'Agosto', startDate: '02/08', endDate: '10/08', feastDay: '11/Ago' },
   { id: 'santa_filomena', name: 'Santa Filomena', imageUrl: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuLi6GT6v9yke7mPy5LxdsSRrK0d54SrfOve_Ij9Nk575fvhtkZUAZhLlJ2b490Amg-VXICRo6xkJGbAyHtHHa3jvKvbiJdMUQiNvdUYFotoaOIDKLlu-K3yKbdb-P41fAPGOmBW0tnXY/s1600/Santa+Filomena,+Virgem+e+M%C3%A1rtir+(1).jpg', month: 'Agosto', startDate: '01/08', endDate: '09/08', feastDay: '10/Ago', isMartyr: true },
-  { id: 'santa_dulce_pobres', name: 'Santa Dulce dos Pobres', imageUrl: '/images/santos/ext_5e33311b3f62.jpg', imageObjectPosition: 'top', month: 'Agosto', startDate: '04/08', endDate: '12/08', feastDay: '13/Ago' },
+  { id: 'santa_dulce_pobres', name: 'Santa Dulce dos Pobres', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/6/2023/07/formacao_reze-a-novena-a-santa-dulce-dos-pobres-1-768x432.jpg', imageObjectPosition: 'top', month: 'Agosto', startDate: '04/08', endDate: '12/08', feastDay: '13/Ago' },
   { id: 'sao_maximiliano_kolbe', name: 'São Maximiliano Kolbe', imageUrl: '/images/santos/sao-maximiliano-kolbe.jpg', imageObjectPosition: 'top', month: 'Agosto', startDate: '05/08', endDate: '13/08', feastDay: '14/Ago', isMartyr: true },
-  { id: 'assuncao_nossa_senhora', name: 'Assunção de N.S.', imageUrl: '/images/santos/ext_b475d03b0c81.jpg', imageObjectPosition: 'top', month: 'Agosto', startDate: '07/08', endDate: '15/08', feastDay: '16/Ago' },
+  { id: 'assuncao_nossa_senhora', name: 'Assunção de N.S.', imageUrl: 'https://i.pinimg.com/736x/68/ae/53/68ae533a2ee7848b55ad14301a45bb72.jpg', imageObjectPosition: 'top', month: 'Agosto', startDate: '07/08', endDate: '15/08', feastDay: '16/Ago' },
   { id: 'quaresma_sao_miguel', name: 'Quaresma S. Miguel Arcanjo', imageUrl: 'https://r2.padrepauloricardo.org/a5ymh72r8njhd15g6mxf18mjx5s7', month: 'Agosto/Setembro', startDate: '15/08', endDate: '29/09', feastDay: '29/Set' },
-  { id: 'santa_monica', name: 'Santa Mônica', imageUrl: '/images/santos/ext_c97b62e97f0c.jpg', month: 'Agosto', startDate: '18/08', endDate: '26/08', feastDay: '27/Ago' },
-  { id: 'santo_agostinho', name: 'Santo Agostinho Bispo', imageUrl: '/images/santos/ext_18b60d088851.jpg', month: 'Agosto', startDate: '19/08', endDate: '27/08', feastDay: '28/Ago' },
+  { id: 'santa_monica', name: 'Santa Mônica', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/08/Santa-M%C3%B4nica-2-300x225.jpg', month: 'Agosto', startDate: '18/08', endDate: '26/08', feastDay: '27/Ago' },
+  { id: 'santo_agostinho', name: 'Santo Agostinho Bispo', imageUrl: 'https://i.pinimg.com/736x/1a/32/7c/1a327cf0340885bef002e94d4b8c5704.jpg', month: 'Agosto', startDate: '19/08', endDate: '27/08', feastDay: '28/Ago' },
 
   // Setembro
-  { id: 'natividade_nossa_senhora', name: 'Natividade N.S.', imageUrl: '/images/santos/ext_3e08927690ef.jpg', month: 'Agosto/Setembro', startDate: '30/08', endDate: '07/09', feastDay: '08/Set' },
+  { id: 'natividade_nossa_senhora', name: 'Natividade N.S.', imageUrl: 'https://i.postimg.cc/xdrkWgTH/ns-natividade.jpg', month: 'Agosto/Setembro', startDate: '30/08', endDate: '07/09', feastDay: '08/Set' },
   { id: 'exaltacao_santa_cruz', name: 'Exaltação Santa Cruz', imageUrl: 'https://r2.padrepauloricardo.org/nof4tf5546glvqmyt87zehnvqere', month: 'Setembro', startDate: '05/09', endDate: '13/09', feastDay: '14/Set' },
-  { id: 'nossa_senhora_dores', name: 'N.S. das Dores', imageUrl: '/images/santos/ext_c6d2e77e6e53.jpg', month: 'Setembro', startDate: '06/09', endDate: '14/09', feastDay: '15/Set' },
-  { id: 'sao_pio_pietrelcina', name: 'São Pio de Pietrelcina', imageUrl: '/images/santos/ext_0b54383644cd.jpg', month: 'Setembro', startDate: '14/09', endDate: '22/09', feastDay: '23/Set' },
-  { id: 'sao_cosme_damiao', name: 'São Cosme e Damião', imageUrl: '/images/santos/ext_ae4acd50eec6.jpg', month: 'Setembro', startDate: '17/09', endDate: '25/09', feastDay: '26/Set' },
+  { id: 'nossa_senhora_dores', name: 'N.S. das Dores', imageUrl: 'https://i.postimg.cc/mkrhQ58s/ns-dores-setembro.jpg', month: 'Setembro', startDate: '06/09', endDate: '14/09', feastDay: '15/Set' },
+  { id: 'sao_pio_pietrelcina', name: 'São Pio de Pietrelcina', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2022/09/23-S%C3%A3o-Pio-de-Pietrelcina-2.jpg', month: 'Setembro', startDate: '14/09', endDate: '22/09', feastDay: '23/Set' },
+  { id: 'sao_cosme_damiao', name: 'São Cosme e Damião', imageUrl: 'https://cleofas.com.br/wp-content/uploads/2017/09/cosme-damiao.jpg', month: 'Setembro', startDate: '17/09', endDate: '25/09', feastDay: '26/Set' },
   { id: 'sao_miguel_arcanjo', name: 'São Miguel Arcanjo', imageUrl: 'https://r2.padrepauloricardo.org/a5ymh72r8njhd15g6mxf18mjx5s7', month: 'Setembro', startDate: '20/09', endDate: '28/09', feastDay: '29/Set' },
-  { id: 'santa_teresinha', name: 'Santa Teresinha', imageUrl: '/images/santos/ext_4991795d56c5.png', month: 'Setembro/Outubro', startDate: '22/09', endDate: '30/09', feastDay: '01/Out' },
-  { id: 'anjo_guarda', name: 'Anjo da Guarda', imageUrl: '/images/santos/ext_92d21d88ab58.png', month: 'Setembro/Outubro', startDate: '23/09', endDate: '01/10', feastDay: '02/Out' },
-  { id: 'sao_francisco_assis', name: 'São Francisco de Assis', imageUrl: '/images/santos/ext_1030cdb6f90e.jpg', month: 'Setembro/Outubro', startDate: '25/09', endDate: '03/10', feastDay: '04/Out' },
-  { id: 'faustina', name: 'Santa Faustina Kowalska', imageUrl: '/images/santos/ext_54ecf73aceed.jpg', month: 'Setembro/Outubro', startDate: '26/09', endDate: '04/10', feastDay: '05/Out' },
-  { id: 'rosario', name: 'N.S. do Rosário', imageUrl: '/images/santos/ext_a11ae112250d.jpg', month: 'Setembro/Outubro', startDate: '28/09', endDate: '06/10', feastDay: '07/Out' },
-  { id: 'john_henry_newman', name: 'São John Henry Newman', imageUrl: '/images/santos/ext_25e4944e38fd.jpg', month: 'Setembro/Outubro', startDate: '30/09', endDate: '08/10', feastDay: '09/Out' },
+  { id: 'santa_teresinha', name: 'Santa Teresinha', imageUrl: 'https://i.postimg.cc/G2y7k85b/image.png', month: 'Setembro/Outubro', startDate: '22/09', endDate: '30/09', feastDay: '01/Out' },
+  { id: 'anjo_guarda', name: 'Anjo da Guarda', imageUrl: 'https://i.postimg.cc/251LGdkn/image.png', month: 'Setembro/Outubro', startDate: '23/09', endDate: '01/10', feastDay: '02/Out' },
+  { id: 'sao_francisco_assis', name: 'São Francisco de Assis', imageUrl: 'https://i.postimg.cc/fVs0LZz6/sao-francisco-assis.jpg', month: 'Setembro/Outubro', startDate: '25/09', endDate: '03/10', feastDay: '04/Out' },
+  { id: 'faustina', name: 'Santa Faustina Kowalska', imageUrl: 'https://i.postimg.cc/qBKkbHTj/39a80df1d720976f7e55e00f40eadc90-1.jpg', month: 'Setembro/Outubro', startDate: '26/09', endDate: '04/10', feastDay: '05/Out' },
+  { id: 'rosario', name: 'N.S. do Rosário', imageUrl: 'https://i.postimg.cc/2669v1gr/nsr.jpg', month: 'Setembro/Outubro', startDate: '28/09', endDate: '06/10', feastDay: '07/Out' },
+  { id: 'john_henry_newman', name: 'São John Henry Newman', imageUrl: 'https://i.postimg.cc/9fCw5mrL/Photo-of-John-Henry-Newman.jpg', month: 'Setembro/Outubro', startDate: '30/09', endDate: '08/10', feastDay: '09/Out' },
 
   // Outubro
-  { id: 'joao_xxiii', name: 'São João XXIII', imageUrl: '/images/santos/ext_1373d81ce672.jpg', month: 'Outubro', startDate: '02/10', endDate: '10/10', feastDay: '11/Out' },
-  { id: 'aparecida', name: 'N.S. Aparecida', imageUrl: '/images/santos/ext_07f16b99cf50.jpg', month: 'Outubro', startDate: '03/10', endDate: '11/10', feastDay: '12/Out' },
-  { id: 'carlo_acutis', name: 'São Carlo Acutis', imageUrl: '/images/santos/ext_df8687a400b5.jpg', month: 'Outubro', startDate: '03/10', endDate: '11/10', feastDay: '12/Out' },
-  { id: 'teresa_avila', name: 'Santa Teresa de Ávila', imageUrl: '/images/santos/ext_03b70ebe932d.jpg', month: 'Outubro', startDate: '06/10', endDate: '14/10', feastDay: '15/Out' },
-  { id: 'edwiges', name: 'Santa Edwiges', imageUrl: '/images/santos/ext_265c3e81fbc7.jpg', month: 'Outubro', startDate: '07/10', endDate: '15/10', feastDay: '16/Out' },
-  { id: 'margarida_alacoque', name: 'Santa Margarida Maria Alacoque', imageUrl: '/images/santos/ext_88e9c59fd1e4.jpg', month: 'Outubro', startDate: '07/10', endDate: '15/10', feastDay: '16/Out' },
-  { id: 'inacio_antioquia', name: 'São Inácio de Antioquia', imageUrl: '/images/santos/ext_13620a8dd82d.png', month: 'Outubro', startDate: '08/10', endDate: '16/10', feastDay: '17/Out', isMartyr: true },
-  { id: 'lucas', name: 'São Lucas Evangelista', imageUrl: '/images/santos/ext_1c0231c2da8b.png', month: 'Outubro', startDate: '09/10', endDate: '17/10', feastDay: '18/Out', isMartyr: true },
-  { id: 'pedro_alcantara', name: 'São Pedro de Alcântara', imageUrl: '/images/santos/ext_2a5fc2a2fdc5.png', month: 'Outubro', startDate: '10/10', endDate: '18/10', feastDay: '19/Out' },
-  { id: 'jp2', name: 'São João Paulo II', imageUrl: '/images/santos/ext_bc476bee33ba.png', month: 'Outubro', startDate: '13/10', endDate: '21/10', feastDay: '22/Out' },
-  { id: 'frei_galvao', name: 'São Frei Galvão', imageUrl: '/images/santos/ext_5f5b40cde340.png', month: 'Outubro', startDate: '16/10', endDate: '24/10', feastDay: '25/Out' },
-  { id: 'judas_tadeu', name: 'São Judas Tadeu', imageUrl: '/images/santos/ext_cb9637a44567.png', month: 'Outubro', startDate: '19/10', endDate: '27/10', feastDay: '28/Out', isMartyr: true },
-  { id: 'chiara_luce', name: 'Beata Chiara Luce', imageUrl: '/images/santos/ext_4293f96a15e9.png', month: 'Outubro', startDate: '20/10', endDate: '28/10', feastDay: '29/Out' },
-  { id: 'todos_santos', name: 'Todos os Santos', imageUrl: '/images/santos/ext_aee048ee4c9d.jpg', month: 'Outubro/Novembro', startDate: '23/10', endDate: '31/10', feastDay: '01/Nov' },
+  { id: 'joao_xxiii', name: 'São João XXIII', imageUrl: 'https://i.postimg.cc/d1zCLzsw/Ioannes-XXIII-by-De-Agostini-1958-1963.jpg', month: 'Outubro', startDate: '02/10', endDate: '10/10', feastDay: '11/Out' },
+  { id: 'aparecida', name: 'N.S. Aparecida', imageUrl: 'https://i.postimg.cc/Lsyj4XMh/4011bde1376c5422265a41f3a652c540.jpg', month: 'Outubro', startDate: '03/10', endDate: '11/10', feastDay: '12/Out' },
+  { id: 'carlo_acutis', name: 'São Carlo Acutis', imageUrl: 'https://i.postimg.cc/CKrbWHjb/8a6ca2d967cbe5b8b65b068da82f495e.jpg', month: 'Outubro', startDate: '03/10', endDate: '11/10', feastDay: '12/Out' },
+  { id: 'teresa_avila', name: 'Santa Teresa de Ávila', imageUrl: 'https://i.postimg.cc/ht19wsyQ/32654687eb30f846f1f2e9e3edb6f4af.jpg', month: 'Outubro', startDate: '06/10', endDate: '14/10', feastDay: '15/Out' },
+  { id: 'edwiges', name: 'Santa Edwiges', imageUrl: 'https://i.postimg.cc/pTPYrzkQ/formacao-1600x1200-novena-sta-edwigens.jpg', month: 'Outubro', startDate: '07/10', endDate: '15/10', feastDay: '16/Out' },
+  { id: 'margarida_alacoque', name: 'Santa Margarida Maria Alacoque', imageUrl: 'https://i.postimg.cc/J7QHR03S/66339fa28370276f90d041991767bebd.jpg', month: 'Outubro', startDate: '07/10', endDate: '15/10', feastDay: '16/Out' },
+  { id: 'inacio_antioquia', name: 'São Inácio de Antioquia', imageUrl: 'https://i.postimg.cc/cvWXNVVK/image.png', month: 'Outubro', startDate: '08/10', endDate: '16/10', feastDay: '17/Out', isMartyr: true },
+  { id: 'lucas', name: 'São Lucas Evangelista', imageUrl: 'https://i.postimg.cc/LXry2CGX/image.png', month: 'Outubro', startDate: '09/10', endDate: '17/10', feastDay: '18/Out', isMartyr: true },
+  { id: 'pedro_alcantara', name: 'São Pedro de Alcântara', imageUrl: 'https://i.postimg.cc/LnDZnwJ2/image.png', month: 'Outubro', startDate: '10/10', endDate: '18/10', feastDay: '19/Out' },
+  { id: 'jp2', name: 'São João Paulo II', imageUrl: 'https://i.postimg.cc/bsw1Hqcq/image.png', month: 'Outubro', startDate: '13/10', endDate: '21/10', feastDay: '22/Out' },
+  { id: 'frei_galvao', name: 'São Frei Galvão', imageUrl: 'https://i.postimg.cc/sBYBCLdn/image.png', month: 'Outubro', startDate: '16/10', endDate: '24/10', feastDay: '25/Out' },
+  { id: 'judas_tadeu', name: 'São Judas Tadeu', imageUrl: 'https://i.postimg.cc/9wrF08KF/image.png', month: 'Outubro', startDate: '19/10', endDate: '27/10', feastDay: '28/Out', isMartyr: true },
+  { id: 'chiara_luce', name: 'Beata Chiara Luce', imageUrl: 'https://i.postimg.cc/YSW99892/image.png', month: 'Outubro', startDate: '20/10', endDate: '28/10', feastDay: '29/Out' },
+  { id: 'todos_santos', name: 'Todos os Santos', imageUrl: 'https://i.postimg.cc/j29jkK7b/download.jpg', month: 'Outubro/Novembro', startDate: '23/10', endDate: '31/10', feastDay: '01/Nov' },
 
   // Novembro
   { id: 'almas', name: 'Fiéis Defuntos', imageUrl: '/images/santos/fiei-defuntos.jpg', month: 'Outubro/Novembro', startDate: '24/10', endDate: '01/11', feastDay: '02/Nov' },
   { id: 'isabel_hungria', name: 'Sta. Isabel da Hungria', imageUrl: '/images/santos/santa-isabel-hungria.jpg', month: 'Novembro', startDate: '08/11', endDate: '16/11', feastDay: '17/Nov' },
-  { id: 'apresentacao_ns', name: 'Apres. de N.S.', imageUrl: '/images/santos/ext_13532db0f086.png', month: 'Novembro', startDate: '12/11', endDate: '20/11', feastDay: '21/Nov' },
-  { id: 'ns_saude', name: 'N.S. da Saúde', imageUrl: '/images/santos/ext_c2ff3d3767e5.png', month: 'Novembro', startDate: '12/11', endDate: '20/11', feastDay: '21/Nov' },
+  { id: 'apresentacao_ns', name: 'Apres. de N.S.', imageUrl: 'https://i.postimg.cc/3Js86PzK/image.png', month: 'Novembro', startDate: '12/11', endDate: '20/11', feastDay: '21/Nov' },
+  { id: 'ns_saude', name: 'N.S. da Saúde', imageUrl: 'https://i.postimg.cc/RCdhqSqh/image.png', month: 'Novembro', startDate: '12/11', endDate: '20/11', feastDay: '21/Nov' },
   { id: 'santa_cecilia', name: 'Sta. Cecília', imageUrl: '/images/santos/santa-cecilia.jpg', month: 'Novembro', startDate: '13/11', endDate: '21/11', feastDay: '22/Nov', isMartyr: true },
-  { id: 'gracas', name: 'N.S. das Graças', imageUrl: '/images/santos/ext_b4aa789d0d61.png', month: 'Novembro', startDate: '18/11', endDate: '26/11', feastDay: '27/Nov' },
+  { id: 'gracas', name: 'N.S. das Graças', imageUrl: 'https://i.postimg.cc/SsBDK7HJ/Design-sem-nome-2.png', month: 'Novembro', startDate: '18/11', endDate: '26/11', feastDay: '27/Nov' },
   { id: 'cristo_rei', name: 'Solenidade de Cristo Rei', imageUrl: '/images/santos/solenidade-cristo-rei.jpg', month: 'Novembro', startDate: '14/11', endDate: '22/11', feastDay: '23/Nov' },
-  { id: 'santo_andre', name: 'Santo André', imageUrl: '/images/santos/ext_92011af3928f.jpg', month: 'Novembro', startDate: '21/11', endDate: '29/11', feastDay: '30/Nov', isMartyr: true },
-  { id: 'imaculada_conceicao', name: 'Imaculada Conceição', imageUrl: '/images/santos/ext_87fee87d8282.png', month: 'Novembro/Dezembro', startDate: '29/11', endDate: '07/12', feastDay: '08/Dez' },
+  { id: 'imaculada_conceicao', name: 'Imaculada Conceição', imageUrl: 'https://iili.io/KpAtISf.png', month: 'Novembro/Dezembro', startDate: '29/11', endDate: '07/12', feastDay: '08/Dez' },
   // Dezembro
-  { id: 'guadalupe', name: 'N.S. de Guadalupe', imageUrl: '/images/santos/ext_1cbb1875c348.jpg', month: 'Dezembro', startDate: '03/12', endDate: '11/12', feastDay: '12/Dez' },
-  { id: 'santa_luzia', name: 'Santa Luzia', imageUrl: '/images/santos/ext_9bc32805b453.png', month: 'Dezembro', startDate: '04/12', endDate: '12/12', feastDay: '13/Dez', isMartyr: true },
-  { id: 'joao_cruz', name: 'São João da Cruz', imageUrl: '/images/santos/ext_1e31b74701c7.jpg', month: 'Dezembro', startDate: '05/12', endDate: '13/12', feastDay: '14/Dez' },
-  { id: 'natal', name: 'Novena de Natal', imageUrl: '/images/santos/ext_b3599b38eead.jpg', month: 'Dezembro', startDate: '16/12', endDate: '24/12', feastDay: '25/Dez' },
-  { id: 'maria_mae_deus', name: 'Santa Maria Mãe de Deus', imageUrl: '/images/santos/ext_5433d1deeb1b.jpg', month: 'Dezembro/Janeiro', startDate: '23/12', endDate: '31/12', feastDay: '01/Jan' },
-  { id: 'epifania', name: 'Epifania', imageUrl: '/images/santos/ext_faa999b310cc.jpg', month: 'Dezembro/Janeiro', startDate: '28/12', endDate: '05/01', feastDay: '06/Jan' },
+  { id: 'guadalupe', name: 'N.S. de Guadalupe', imageUrl: 'https://images.cdn-files-a.com/uploads/5860772/2000_63cdf81a70b88.jpg', month: 'Dezembro', startDate: '04/12', endDate: '12/12', feastDay: '12/Dez' },
+  { id: 'santa_luzia', name: 'Santa Luzia', imageUrl: 'https://iili.io/ffgqFiN.png', month: 'Dezembro', startDate: '04/12', endDate: '12/12', feastDay: '13/Dez', isMartyr: true },
+  { id: 'joao_cruz', name: 'São João da Cruz', imageUrl: 'https://iili.io/ffgFMWN.jpg', month: 'Dezembro', startDate: '05/12', endDate: '13/12', feastDay: '14/Dez' },
+  { id: 'natal', name: 'Novena de Natal', imageUrl: 'https://iili.io/ffgFVsI.jpg', month: 'Dezembro', startDate: '16/12', endDate: '24/12', feastDay: '25/Dez' },
+  { id: 'maria_mae_deus', name: 'Santa Maria Mãe de Deus', imageUrl: 'https://i.postimg.cc/5jcQ5mG4/santa-maria-mae-de-deus.jpg', month: 'Dezembro/Janeiro', startDate: '23/12', endDate: '31/12', feastDay: '01/Jan' },
+  { id: 'epifania', name: 'Epifania', imageUrl: 'https://iili.io/ffgF6ge.jpg', month: 'Dezembro/Janeiro', startDate: '28/12', endDate: '05/01', feastDay: '06/Jan' },
 ];
 
 export const months: string[] = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
@@ -3303,7 +3349,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Maria, Mãe de Deus',
-      imageUrl: '/images/santos/ext_5433d1deeb1b.jpg',
+      imageUrl: 'https://i.postimg.cc/5jcQ5mG4/santa-maria-mae-de-deus.jpg',
       story: `<h4>A Maternidade Divina</h4><p>Nesta solenidade, a Igreja celebra o dogma da Maternidade Divina de Maria, proclamado no Concílio de Éfeso em 431. Maria não é apenas a mãe do homem Jesus, mas a "Theotokos" (portadora de Deus), a Mãe de Deus feito homem. Através do seu "Sim" generoso, ela tornou-se a porta por onde a Salvação entrou no mundo. Esta festa recorda-nos que Jesus é verdadeiro Deus e verdadeiro Homem, e que Maria tem um papel único e central na história da redenção.</p><h4>Modelo de Escuta e Meditação</h4><p>O Evangelho deste dia destaca que "Maria guardava todas estas coisas, meditando-as no seu coração". Ela é o modelo da alma contemplativa, que sabe acolher os mistérios de Deus mesmo sem os compreender totalmente de imediato. A sua vida foi uma peregrinação de fé, desde a Anunciação até o pé da Cruz, ensinando-nos a confiar na Providência divina em todos os momentos.</p><h4>Mãe de toda a Igreja</h4><p>Ao celebrarmos Maria como Mãe de Deus, celebramos também a nossa Mãe espiritual. Na Cruz, Jesus confiou-nos a ela, e ela continua a interceder por nós com carinho materno. No início de um novo ano, colocamo-nos sob a sua proteção, pedindo que ela nos guie pelos caminhos da paz e nos conduza sempre mais perto do seu Filho.</p><p class="mt-4"><b>Oração:</b> Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém.</p>`
     }]
   },
@@ -3312,7 +3358,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santos Basilio Magno e Gregório de Nazianzo',
-      imageUrl: '/images/santos/ext_87df28ae4420.png',
+      imageUrl: 'https://iili.io/fWNqqcF.png',
       story: `<h4>Amigos na Fé e na Sabedoria</h4><p>Basílio e Gregório, dois dos "Padres Capadócios", viveram uma das amizades mais belas e produtivas da história da Igreja no século IV. Conheceram-se em Atenas, onde estudavam, e a sua união baseava-se no amor a Deus e na busca da verdade. "Tínhamos tudo em comum", escreveu Gregório, "especialmente a vontade de sermos cristãos". Juntos, lutaram contra as heresias de seu tempo, especialmente o arianismo, defendendo a divindade de Cristo e do Espírito Santo.</p><h4>Pilares da Igreja Oriental</h4><p>Basílio, conhecido como "Magno", foi um grande organizador, bispo de Cesareia e pai do monaquismo oriental. Suas regras monásticas ainda hoje guiam muitos monges. Gregório, chamado "o Teólogo", destacou-se pela sua profunda oração e eloqüência, sendo um dos maiores poetas e oradores da Igreja primitiva. A sua contribuição para a clarificação do dogma da Santíssima Trindade é inestimável.</p><h4>Legado de Santidade e Doutrina</h4><p>Apesar de personalidades diferentes - Basílio mais ativo e prático, Gregório mais contemplativo e sensível - ambos se dedicaram inteiramente ao serviço de Cristo e da sua Igreja. São Doutores da Igreja e modelos de como o estudo e a amizade podem ser caminhos de santidade. A sua festa conjunta recorda-nos que a fé se fortalece na comunhão e na defesa corajosa da Verdade.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que ilustrastes a vossa Igreja com os exemplos e a doutrina dos vossos santos bispos Basílio e Gregório, fazei que procuremos humildemente a vossa verdade e a pratiquemos fielmente pela caridade.</p>`
     }]
   },
@@ -3321,7 +3367,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santíssimo Nome de Jesus',
-      imageUrl: '/images/santos/ext_a03814b48261.png',
+      imageUrl: 'https://iili.io/fWNfHBI.png',
       story: `<h4>O Nome Acima de Todo Nome</h4><p>A celebração do Santíssimo Nome de Jesus nos convida a meditar sobre o poder e a beleza do nome dado ao Filho de Deus quando foi circuncidado no oitavo dia após seu nascimento. Como diz São Paulo: <em>"Para que ao nome de Jesus se dobre todo o joelho dos que estão nos céus, na terra e debaixo da terra"</em> (Fl 2,10). O nome <strong>Jesus</strong> (em hebraico: Yeshua) significa <strong>"Javé salva"</strong> ou <strong>"Deus salva"</strong>, revelando perfeitamente a missão do Filho de Deus: salvar a humanidade do pecado e da morte.</p>
 
 <h4>O Monograma IHS</h4><p>O monograma <strong>IHS</strong> é uma das representações mais antigas e veneradas do Nome de Jesus. Este símbolo sagrado possui diferentes interpretações, todas profundamente significativas:</p><ul><li><strong>IHS</strong> são as três primeiras letras do nome de Jesus em grego (ΙΗΣΟΥΣ - Iesous)</li><li>Também interpretado como <em>Iesus Hominum Salvator</em> (Jesus Salvador dos Homens)</li><li>Ou <em>In Hoc Signo</em> (vinces) - "Neste sinal vencerás"</li></ul><p>Este monograma, frequentemente representado em um sol radiante, simboliza Cristo como a Luz do mundo, que dissipa as trevas do pecado e da morte.</p>
@@ -3344,7 +3390,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santa Ângela de Foligno',
-      imageUrl: '/images/santos/ext_d35beb3b756c.png',
+      imageUrl: 'https://iili.io/fWNIiEx.png',
       story: `<h4>A Mestra dos Teólogos</h4><p>Ângela de Foligno viveu no século XIII e é uma das maiores místicas da tradição franciscana. Após uma vida mundana, ela experimentou uma conversão radical após a perda de sua família, despojando-se de seus bens e ingressando na Ordem Terceira de São Francisco. Suas experiências espirituais foram registradas em seu "Livro de Visões e Instruções", que revela uma profundidade mística extraordinária.</p><h4>União com Cristo Sofredor</h4><p>O centro da espiritualidade de Ângela era a Paixão de Cristo. Ela contemplava incessantemente a humanidade sofredora de Jesus, vendo nela o caminho para a união divina. Sua vida foi marcada por intensas provações e consolações, sendo chamada por muitos de "Mestra dos Teólogos" devido à clareza com que descrevia os mistérios de Deus. Sua mensagem é um convite à humildade e ao amor total ao Amado.</p><p class="mt-4"><b>Oração:</b> Santa Ângela de Foligno, que encontraste no mistério da Cruz a luz e o amor infinitos de Deus, ajuda-nos a caminhar com coragem na via da conversão e a amar a Jesus acima de todas as coisas. Amém.</p>`
     }]
   },
@@ -3353,7 +3399,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São João Neumann',
-      imageUrl: '/images/santos/ext_920a1e7b0bb9.png',
+      imageUrl: 'https://iili.io/fWNI4Lb.png',
       story: `<h4>O Bispo Missionário</h4><p>João Neumann nasceu na Boêmia e sentiu um forte chamado missionário para os Estados Unidos. Ordenado sacerdote em Nova York, ele percorria vastas áreas rurais a pé ou a cavalo, levando os sacramentos aos imigrantes. Mais tarde, ingressou na Congregação dos Redentoristas e tornou-se o quarto Bispo de Filadélfia, onde se destacou por seu zelo incansável e sua simplicidade.</p><h4>Pai da Educação Católica</h4><p>Como bispo, ele fundou o primeiro sistema diocesano de escolas católicas nos EUA, entendendo a importância da formação integral da juventude. João era um homem de profunda oração e humildade, vivendo de forma austera para poder ajudar os pobres. Foi o primeiro bispo dos EUA a ser canonizado, sendo um exemplo de como a organização e o zelo pastoral podem transformar a vida de uma diocese.</p><p class="mt-4"><b>Oração:</b> São João Neumann, que dedicaste a tua vida ao serviço de Deus e dos irmãos com coragem e humildade, intercede por nós para que sejamos testemunhas autênticas do Evangelho em todas as circunstâncias. Amém.</p>`
     }]
   },
@@ -3362,7 +3408,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Epifania do Senhor',
-      imageUrl: '/images/santos/ext_a4e9bb505e0f.png',
+      imageUrl: 'https://iili.io/fWNIPBj.png',
       story: `<h4>A Manifestação aos Povos</h4><p>A Epifania celebra a manifestação de Jesus como Salvador de todos os povos, representada pela visita dos Magos do Oriente. O ouro reconhece a sua realeza, o incenso a sua divindade e a mirra a sua humanidade destinada ao sofrimento redentor. É a festa da universalidade da salvação: Cristo não veio apenas para um povo, mas para toda a humanidade.</p><h4>A Estrela que nos Guia</h4><p>Os Magos seguiram uma estrela com coragem e determinação, buscando a Verdade. Sua jornada nos ensina que Deus se deixa encontrar por todos os que O buscam com um coração sincero. Ao adorarem o Menino Jesus, eles transformaram sua vida. A Epifania convida-nos a sermos também nós "estrelas" que apontam o caminho para Cristo através do nosso testemunho de alegria e de fé no mundo de hoje.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que hoje revelastes o vosso Filho único às nações, guia-nos na vossa luz para que, conhecendo-vos já pela fé, cheguemos a contemplar a beleza da vossa glória. Amém.</p>`
     }]
   },
@@ -3371,7 +3417,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Raimundo de Peñafort',
-      imageUrl: '/images/santos/ext_16524199bc3e.png',
+      imageUrl: 'https://iili.io/fWNGeea.png',
       story: `<h4>O Mestre do Direito e da Misericórdia</h4><p>São Raimundo foi um dos primeiros membros da Ordem dos Pregadores (Dominicanos) e um jurista brilhante. A pedido do Papa Gregório IX, compilou o "Decretales", que foi a base do Direito Canônico por séculos. No entanto, sua grandeza não estava apenas na lei, mas na compaixão. Ajudou São Pedro Nolasco a fundar a Ordem das Mercês para o resgate de cativos cristãos.</p><h4>Um Farol de Sabedoria</h4><p>Eleito Mestre Geral dos Dominicanos, ele promoveu o estudo das línguas e das ciências para melhor evangelizar. Viveu até quase os 100 anos, sendo um exemplo de humildade e dedicação à Igreja. É o padroeiro dos canonistas e dos advogados, lembrando-nos que a justiça humana deve sempre estar a serviço do amor divino e da verdade que liberta.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que concedestes a São Raimundo de Peñafort o espírito de sabedoria e de misericórdia para guiar os fiéis, ajuda-nos a caminhar no caminho da justiça e do amor. Amém.</p>`
     }]
   },
@@ -3380,7 +3426,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Severino de Nórica',
-      imageUrl: '/images/santos/ext_2bb8b9bc4e33.png',
+      imageUrl: 'https://iili.io/fWNGO5g.png',
       story: `<h4>O Apóstolo das Fronteiras</h4><p>São Severino viveu num período de grande instabilidade, during a queda do Império Romano e as invasões bárbaras na região da atual Áustria. Ele surgiu como um farol de esperança e liderança, vivendo como um eremita, mas atuando como um protetor para as populações aterrorizadas. Sua autoridade moral era respeitada tanto pelos romanos quanto pelos líderes bárbaros.</p><h4>Defensor dos Pobres</h4><p>Severino organizou o resgate de prisioneiros, estabeleceu sistemas de caridade para alimentar os famintos e aconselhou governantes com coragem profética. Ele não tinha armas nem exércitos, mas seu poder vinha de sua profunda união com Deus. Sua vida demonstra que, mesmo nos momentos mais sombrios da história, a figura de um santo pode oferecer a estabilidade e a luz que a sociedade necessita.</p><p class="mt-4"><b>Oração:</b> São Severino, que foste força e refúgio para o povo em tempos de grande provação, intercede por nós para que nunca percamos a esperança e saibamos ser sinais da presença de Deus em nosso mundo. Amém.</p>`
     }]
   },
@@ -3389,7 +3435,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santo André Corsini',
-      imageUrl: '/images/santos/ext_a47316ae814a.png',
+      imageUrl: 'https://iili.io/fWNGjg1.png',
       story: `<h4>De Jovem Rebelde a Bispo Santo</h4><p>André nasceu em Florença, numa família nobre. Na juventude, foi rebelde e mundano, mas a conversão veio through um profundo encontro com a graça de Deus e o amor de sua mãe, que o consagrou a N.S.. Ingressou na Ordem do Carmo e tornou-se um místico zeloso, sendo mais tarde nomeado Bispo de Fiesole, cargo que aceitou apenas por obediência.</p><h4>Anjo da Paz</h4><p>Como bispo, André destacou-se por sua caridade e, especialmente, por seu dom de reconciliador. Ele resolveu inúmeros conflitos civis e eclesiásticos, sendo chamado de "Anjo da Paz". Vivia com extrema simplicidade, lavando os pés dos pobres e cuidando pessoalmente dos doentes. Sua vida ensina que nunca é tarde para mudar o rumo do coração e que a humildade é a base de toda verdadeira liderança.</p><p class="mt-4"><b>Oração:</b> Santo André Corsini, que pelo Teu exemplo de conversão e paz inspiraste tantos corações, ajuda-nos a ser instrumentos de reconciliação em nossas famílias e em nossa sociedade. Amém.</p>`
     }]
   },
@@ -3398,7 +3444,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Gonçalo de Amarante',
-      imageUrl: '/images/santos/ext_61c3a7049898.png',
+      imageUrl: 'https://i.postimg.cc/9fx6DgRy/sao-goncalo-amarante.png',
       story: `<h4>O Pregador das Pontes</h4><p>São Gonçalo é um dos santos mais populares de Portugal. Após peregrinar a Roma e Jerusalém, retornou a Portugal e sentiu o chamado para viver como eremita e, depois, como frade dominicano. Dedicou-se à pregação e ao cuidado espiritual do povo de Amarante, onde se tornou famoso não apenas por suas palavras, mas por suas obras em benefício da comunidade.</p><h4>Construtor e Protetor</h4><p>Diz a tradição que ele ajudou pessoalmente na construção da ponte sobre o rio Tâmega para ajudar o povo. Gonçalo unia a vida mística com uma ação social incansável. É venerado como protetor dos noivos e das famílias, e sua festa é marcada por uma profunda alegria popular. Ele nos lembra que a fé deve ser "edificante", construindo pontes entre as pessoas e entre o mundo e Deus.</p><p class="mt-4"><b>Oração:</b> São Gonçalo de Amarante, que uniste a oração fervorosa ao serviço generoso ao próximo, intercede por nós para que saibamos construir caminhos de fraternidade e paz em nossa vida. Amém.</p>`
     }]
   },
@@ -3407,7 +3453,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Vital de Gaza',
-      imageUrl: '/images/santos/ext_2436aac6e205.jpg',
+      imageUrl: 'https://i.postimg.cc/FKstsXRf/sao-vital-gaza.jpg',
       story: `<h4>A Caridade Oculta</h4><p>São Vital foi um monge do século VII que viveu uma missão de misericórdia extraordinária e mal compreendida. Ele dedicava suas noites a resgatar mulheres que viviam na prostituição, oferecendo-lhes os recursos para mudarem de vida, while ele mesmo era caluniado e julgado pela sociedade de Alexandria. Ele aceitava as críticas em silêncio, buscando apenas a glória de Deus e a salvação das almas.</p><h4>O Julgamento e a Verdade</h4><p>Apenas após sua morte, when as mulheres por ele resgatadas testemunharam a verdade, é que a sua santidade foi reconhecida por todos. Seu exemplo é um convite radical a não julgar pelas aparências e a viver uma caridade que não busca o aplauso humano. Vital reminds us that God sees the heart and that the highest form of love often acts in the shadows, longe dos holofotes do mundo.</p><p class="mt-4"><b>Oração:</b> São Vital de Gaza, que com coragem e silêncio viveste a caridade mais difícil, ajuda-nos a ter um coração puro e a ver o rosto de Cristo em todos os nossos irmãos, especialmente nos mais sofredores e julgados. Amém.</p>`
     }]
   },
@@ -3416,7 +3462,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santo Elredo de Rievaulx',
-      imageUrl: '/images/santos/ext_377caad1b3a2.png',
+      imageUrl: 'https://i.postimg.cc/C1X9NZ45/santo-elredo-rievaulx.png',
       story: `<h4>O Mestre da Amizade Espiritual</h4><p>Elredo foi abade da grande abadia cisterciense de Rievaulx, na Inglaterra, no século XII. Conhecido como o "São Bernardo do Norte", ele era um líder amado por sua bondade e sabedoria. Sua obra mais famosa, "De Spirituali Amicitia" (Sobre a Amizade Espiritual), apresenta a amizade como um caminho sagrado para encontrar e amar a Deus: "Deus é Amizade".</p><h4>Um Coração Acolhedor</h4><p>Sob sua liderança, a abadia tornou-se um refúgio de paz para centenas de monges. Elredo ensinava que a vida comunitária deve ser baseada na caridade mútua e no respeito profundo. Apesar de sofrer de doenças crônicas, ele nunca perdeu a doçura e a paciência. Ele nos convida a cultivar relações autênticas e a ver na amizade cristã um reflexo do amor infinito da Santíssima Trindade.</p><p class="mt-4"><b>Oração:</b> Santo Elredo, que nos ensinaste a encontrar a Deus através do amor aos nossos amigos e irmãos, ajuda-nos a cultivar amizades que nos levem sempre mais perto do Senhor. Amém.</p>`
     }]
   },
@@ -3425,7 +3471,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santo Hilário de Poitiers',
-      imageUrl: '/images/santos/ext_b67bf2df9f2f.jpg',
+      imageUrl: 'https://i.postimg.cc/G2V6QBjR/santo-hilario-poitiers.jpg',
       story: `<h4>O Atanásio do Ocidente</h4><p>Hilário, Bispo de Poitiers no século IV, foi um dos maiores defensores da divindade de Cristo contra a heresia ariana. Por sua firmeza na fé, foi enviado para o exílio pelo imperador, onde aproveitou para estudar a teologia oriental e escrever sua grande obra "Sobre a Trindade". É chamado de "Doutor da Igreja" pela clareza de seu pensamento e sua coragem inabalável.</p><h4>Firmeza e Mansidão</h4><p>Apesar de sua luta rigorosa pela verdade doutrinária, Hilário era conhecido por sua mansidão e caráter conciliador. Ele entendia que a defesa da fé exige tanto a força da razão quanto a doçura da caridade. Sua vida mostra que o estudo profundo e a fidelidade à Igreja são fundamentais para navegar em tempos de confusão. Ele é um guia seguro para todos os que buscam aprofundar o mistério do Deus Trino.</p><p class="mt-4"><b>Oração:</b> Santo Hilário, fiel defensor da verdade, intercede por nós para que guardemos a fé com coragem e saibamos dar as razões de nossa esperança com mansidão e amor. Amém.</p>`
     }]
   },
@@ -3435,12 +3481,12 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'São Félix de Nola',
-        imageUrl: '/images/santos/ext_2a11059f4e99.png',
+        imageUrl: 'https://i.postimg.cc/k5j02Y6S/sao-felix-nola.png',
         story: `<h4>Confessor de Fé</h4><p>São Félix viveu no século III e foi um presbítero que sofreu intensamente during as perseguições. Diz a tradição que ele foi libertado da prisão milagrosamente por um anjo para cuidar de seu bispo doente. Félix passou o resto de sua vida vivendo em extrema pobreza, cultivando um pequeno jardim, mas sendo um farol de consolo espiritual para todo o povo de Nola.</p><h4>Venerado como Mártir</h4><p>Embora não tenha morrido no suplício, Félix é venerado como mártir devido aos imensos sofrimentos que suportou por Cristo. São Paulino de Nola, que escreveu sobre ele, descreve os inúmeros milagres que ocorriam em seu túmulo. Sua vida ensina que a verdadeira santidade consiste na fidelidade cotidiana e na aceitação alegre da vontade de Deus, mesmo sob as maiores provações. Ele é o padroeiro contra o perjúrio.</p><p class="mt-4"><b>Oração:</b> São Félix de Nola, cuja fé brilhou no meio das perseguições e da pobreza, ajuda-nos a ser fiéis a Cristo em todas as cirunstâncias de nossa vida e a encontrar Nele a nossa única riqueza. Amém.</p>`
       },
       {
         name: 'Divina Pastora',
-        imageUrl: '/images/santos/ext_f71979aa7387.jpg',
+        imageUrl: 'https://i.pinimg.com/1200x/79/67/df/7967df5f7c26fa60d865267decb6b569.jpg',
         story: `<h4>A Pastora das Almas</h4><p>A Divina Pastora é uma das devoções marianas mais queridas da Venezuela. A imagem representa N.S. como uma pastora vestida de verde, segurando um bordão e um cordeiro, esculpida no século XVIII pelo frei capuchinho Isidoro de Sevilha e presenteada à cidade de Barquisimeto, no Estado de Lara.</p><h4>A Maior Procissão da América do Sul</h4><p>Cada segundo sábado de Janeiro, Barquisimeto presencia a maior procissão mariana da América do Sul. Cerca de dois a três milhões de devotos acompanham a imagem sagrada da Divina Pastora percorrendo 22 quilômetros desde Santa Rosa até a Catedral de Barquisimeto, num cortejo de fé que dura horas e é reconhecido como um dos maiores eventos religiosos do continente.</p><p class="mt-4">Em 1856, uma epidemia de cólera assolava a Venezuela. Os moradores de Santa Rosa fizeram uma promessa: se a Divina Pastora os protegesse, realizariam uma procissão anual. A epidemia cessou e, desde então, a procissão nunca parou, tornando-se Patrimônio Cultural da Venezuela.</p><p class="mt-4"><b>Oração:</b> Ó Divina Pastora, que com bondade maternal cuidas de cada ovelha de teu rebanho, guia nossos passos pelos caminhos da virtude. Afasta de nós os lobos do pecado e da desesperança. Conduz-nos, ó Mãe, seguros ao aprisco eterno do Pai Celestial. Amém.</p>`
       }
     ]
@@ -3450,7 +3496,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santo Amaro',
-      imageUrl: '/images/santos/ext_d563fbf07307.png',
+      imageUrl: 'https://i.postimg.cc/G2V6QBjP/santo-amaro.png',
       story: `<h4>O Discípulo Fiel</h4><p>Santo Amaro foi um dos primeiros e mais amados discípulos de São Bento, o pai do monaquismo ocidental. Desde criança, foi confiado pelos pais aos cuidados do mosteiro de Subiaco. Tornou-se um modelo de obediência e humildade, sendo o braço direito de São Bento em muitas missões. Diz a história que, por obediência, ele chegou a caminhar sobre as águas para salvar um colega de afogamento.</p><h4>Missionário na Gália</h4><p>Segundo a tradição, Amaro foi enviado por São Bento para a França (Gália), onde fundou o importante mosteiro de Glanfeuil. Ele introduziu a Regra de São Bento naquelas terras, sendo um dos pilares da evangelização da Europa medieval. Sua vida é um hino à simplicidade do "Ora et Labora" e à força que nasce da entrega total à vontade de Deus através da vida monástica.</p><p class="mt-4"><b>Oração:</b> Santo Amaro, modelo de obediência e entrega a Deus, ensina-nos a ouvir a voz do Senhor em nosso cotidiano e a servi-Lo com alegria e humildade. Amém.</p>`
     }]
   },
@@ -3459,7 +3505,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Marcelo I',
-      imageUrl: '/images/santos/ext_a670c059ca5a.png',
+      imageUrl: 'https://i.postimg.cc/k5XrXP48/sao-marcelo-i.png',
       story: `<h4>O Papa do Reerguimento</h4><p>Eleito Papa após um longo período de perseguição e vacância da Sé Romana, São Marcelo I enfrentou a difícil tarefa de reorganizar a Igreja. Ele estabeleceu 25 títulos (paróquias) em Roma para facilitar a administração dos sacramentos e o cuidado pastoral. Teve que lidar com a complexa questão dos "lapsi" (aqueles que haviam caído na fé during a perseguição), insistindo na necessidade de penitência.</p><h4>Mártir na Adversidade</h4><p>Por sua firmeza em defender a disciplina eclesiástica e a independência da Igreja, foi exilado pelo imperador Maxêncio. Diz a tradição que ele foi condenado a trabalhar nos estábulos públicos. Marcelo morreu como mártir, vítima dos maus tratos e do cansaço. Seu pontificado curto, mas decisivo, lembra-nos que a Igreja se fortalece na ordem e na coragem de seus pastores diante das tiranias do mundo.</p><p class="mt-4"><b>Oração:</b> Senhor, concede-nos que, pela intercessão do Papa São Marcelo, sejamos sempre fiéis à tua Igreja e saibamos defender a nossa fé com firmeza e coragem. Amém.</p>`,
       isMartyr: true
     }]
@@ -3469,7 +3515,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santo Antão',
-      imageUrl: '/images/santos/ext_75fd191322d8.png',
+      imageUrl: 'https://i.postimg.cc/pT43Z9B2/santo-antao.png',
       story: `<h4>O Pai dos Monges</h4><p>Santo Antão (ou Santo Antônio do Deserto) é considerado o fundador do monaquismo cristão. Nascido no Egito, ouviu no Evangelho o chamado de Jesus: "Vai, vende o que tens e dá-o aos pobres". Retirou-se para o deserto, onde viveu décadas em oração, jejum e combate espiritual. Sua fama de santidade atraiu milhares de discípulos, transformando o "deserto em uma cidade".</p><h4>O Combate da Fé</h4><p>Sua biografia, escrita por Santo Atanásio, relata suas famosas "tentações", vividas com uma coragem inabalável. Antão mostrou que o verdadeiro campo de batalha é o coração humano. Ele foi o guia espiritual de seu tempo, aconselhando tanto imperadores quanto camponeses. Sua vida é um convite radical à primazia de Deus e à busca do silêncio como espaço de encontro com o Absoluto. É o padroeiro dos animais.</p><p class="mt-4"><b>Oração:</b> Santo Antão, que encontraste no deserto a plenitude da união com Deus, ajuda-nos a vencer as tentações do mundo e a buscar sempre o que é eterno e verdadeiro. Amém.</p>`
     }]
   },
@@ -3478,7 +3524,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santa Margarida da Hungria',
-      imageUrl: '/images/santos/ext_2d2f7040a0a1.png',
+      imageUrl: 'https://i.postimg.cc/prj4120q/santa-margarida-hungria.png',
       story: `<h4>A Princesa Consagrada</h4><p>Filha do Rei Bela IV da Hungria, Margarida foi oferecida a Deus por seus pais para a libertação do país das invasões mongóis. Desde os quatro anos viveu no mosteiro dominicano na Ilha das Lebres, no Danúbio. Recusou todas as propostas de casamento real, declarando pertencer apenas ao Rei dos Reis. Viveu com uma humildade extraordinária, realizando os serviços mais baixos.</p><h4>Vítima de Amor</h4><p>Margarida oferecia seus jejuns e orações pela paz em sua pátria e pela união das famílias. Sua vida foi marcada por uma penitência austera e um amor ardente pela Eucaristia. Faleceu com apenas 28 anos, mas sua fama de santidade espalhou-se rapidamente. Ela é um exemplo de como a verdadeira nobreza consiste no serviço amoroso a Deus e aos irmãos, independentemente das origens e títulos.</p><p class="mt-4"><b>Oração:</b> Santa Margarida da Hungria, que renunciaste às glórias do mundo pelo amor de Cristo, ajuda-nos a valorizar as coisas celestes e a servir a Deus com um coração despojado e humilde. Amém.</p>`
     }]
   },
@@ -3487,7 +3533,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Vulstano',
-      imageUrl: '/images/santos/ext_4881b693a9cb.png',
+      imageUrl: 'https://i.postimg.cc/J79W3FTP/sao-vulstano.png',
       story: `<h4>O Bispo do Povo</h4><p>São Vulstano foi o último bispo anglo-saxão da Inglaterra após a conquista normanda. Bispo de Worcester, ele era amado por sua simplicidade e por sua dedicação incansável ao povo. Embora fosse um homem de pouco brilho acadêmico, sua pregação era poderosa because vinha de um coração profundamente unido a Deus.</p><h4>Defensor da Liberdade</h4><p>Vulstano destacou-se por sua luta vigorosa contra o tráfico de escravos em Bristol, conseguindo a sua proibição. Ele foi um líder que soube unir a fidelidade às suas raízes com a obediência aos novos tempos, sempre buscando o bem comum. Sua vida demonstra que a verdadeira santidade brilha na integridade de caráter e na caridade ativa em favor dos mais oprimidos.</p><p class="mt-4"><b>Oração:</b> São Vulstano, fiel pastor do povo, intercede por nós para que tenhamos a coragem de defender a justiça e a dignidade de todas as pessoas com amor e humildade. Amém.</p>`
     }]
   },
@@ -3496,7 +3542,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Sebastião',
-      imageUrl: '/images/santos/ext_f027a13a351b.png',
+      imageUrl: 'https://iili.io/fWNLcba.png',
       story: `<h4>O Soldado de Cristo</h4><p>São Sebastião nasceu em Narbona e foi educado em Milão. Tornou-se capitão da guarda pretoriana em Roma, usando a sua posição influente para secretamente apoiar os cristãos perseguidos e converter muitos ao cristianismo. A sua vida era um equilíbrio corajoso entre o dever ao imperador e a fidelidade suprema a Deus, num dos períodos mais difíceis da Igreja primitiva.</p><h4>O Primeiro Martírio</h4><p>Descoberto como cristão, o Imperador Diocleciano condenou-o a ser morto por flechas. Amarrado a um poste e crivado de flechas, foi deixado como morto. No entanto, uma piedosa viúva chamada Irene encontrou-o vivo e cuidou das suas feridas. Em vez de fugir, Sebastião apresentou-se novamente diante do imperador para anunciar a injustiça das perseguições, demonstrando uma coragem inabalável que continua a inspirar os fiéis hoje.</p><h4>Defensor contra as Pestes</h4><p>Finalmente martirizado com pancadas, o seu corpo foi lançado na Cloaca Máxima, mas recuperado e sepultado nas catacumbas. Ao longo dos séculos, São Sebastião tem sido invocado como protetor contra a peste e as epidemias, e o seu culto espalhou-se por todo o mundo, sendo um dos santos mais populares, especialmente no Brasil, onde é padroeiro da cidade do Rio de Janeiro.</p><p class="mt-4"><b>Oração:</b> São Sebastião, valoroso soldado de Cristo, que com a vossa vida e morte destes testemunho de fé inabalável, intercedei por nós em nossas necessidades e livrai-nos de todos os males físicos e espirituais.</p>`,
       isMartyr: true
     }]
@@ -3506,7 +3552,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santa Inês',
-      imageUrl: '/images/santos/ext_d067efe5c238.png',
+      imageUrl: 'https://i.postimg.cc/qqKSZkmm/santa-ines.png',
       story: `<h4>A Pureza Corajosa</h4><p>Inês, cujo nome significa "pura" em grego e "cordeiro" em latim, é uma das mártires mais célebres de Roma. Com apenas 12 ou 13 anos, preferiu a morte a renunciar à sua virgindade consagrada a Cristo. Recusando-se a casar com o filho do prefeito romano, declarou: "O meu coração está entregue a outro Amante". O seu testemunho mostra que a força de Deus se manifesta mesmo na fragilidade de uma criança.</p><h4>Firmeza na Provação</h4><p>Submetida a humilhações e ameaçada com o fogo, Inês permaneceu imperturbável. A tradição conta que, ao ser levada para um lugar de pecado, o seu cabelo cresceu milagrosamente para cobrir a sua nudez e um anjo a protegeu. Diante do carrasco, ela não hesitou, vendo na morte a porta para o encontro definitivo com o seu Esposo celeste. O seu martírio causou profunda impressão em toda a cristandade de Roma.</p><h4>Símbolo de Virgindade e Martírio</h4><p>Desde os primeiros séculos, Santa Inês é celebrada como um modelo de pureza e fidelidade. Na sua festa, abençoam-se dois cordeiros, cuja lã é usada para tecer os pálios que o Papa entrega aos arcebispos metropolitanos, simbolizando a união com o Sucessor de Pedro. O seu exemplo recorda-nos que o amor a Deus vale mais do que a própria vida e que a pureza de coração é uma força invencível.</p><p class="mt-4"><b>Oração:</b> Santa Inês, que com a vossa juventude e pureza vencestes as ciladas do mundo e as torturas do martírio, alcançai-nos a graça de amarmos a Cristo sobre todas as coisas e de guardarmos um coração puro e fiel.</p>`,
       isMartyr: true
     }]
@@ -3517,13 +3563,13 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'São Vicente de Saragoça',
-        imageUrl: '/images/santos/ext_a06582ba632b.jpg',
+        imageUrl: 'https://i.postimg.cc/8Cy27XJB/sao-vicente-saragoca.jpg',
         story: `<h4>O Diácono Mártir</h4><p>São Vicente de Saragoça foi um dos mártires mais célebres da Igreja primitiva. Diácono do bispo Valério de Saragoça, viveu durante a perseguição do imperador Diocleciano no início do século IV. Quando o bispo foi preso e impedido de falar devido à sua idade, Vicente tornou-se a voz eloquente da fé cristã, defendendo corajosamente o Evangelho diante das autoridades romanas.</p><h4>Torturas e Firmeza</h4><p>Submetido às mais cruéis torturas - açoites, grelha de ferro em brasa, potro de tortura - Vicente permaneceu inabalável. Segundo os relatos, ele cantava hinos de louvor a Deus enquanto era torturado, transformando seu sofrimento em testemunho luminoso da força da fé. Sua coragem impressionou até mesmo seus algozes. Quando foi lançado em uma masmorra escura sobre cacos de vidro, anjos apareceram para consolá-lo, enchendo a prisão de luz.</p><h4>Padroeiro e Legado</h4><p>São Vicente é padroeiro de Portugal, Valencia e dos vinicultores. Seu martírio ocorreu por volta do ano 304. Seu nome, que significa "vencedor", reflete perfeitamente sua vitória sobre a dor e a morte através do amor a Cristo. Santo Agostinho pregou vários sermões em sua honra, destacando que "Vicente venceu na palavra, venceu nos tormentos, venceu na confissão".</p><p class="mt-4"><b>Oração:</b> São Vicente de Saragoça, que com vossa coragem e fidelidade vencestes as torturas do martírio, dai-nos força para testemunhar nossa fé com alegria mesmo nas provações. Amém.</p>`,
         isMartyr: true
       },
       {
         name: 'Santa Blesila',
-        imageUrl: '/images/santos/ext_1baa5b068cd3.jpg',
+        imageUrl: 'https://i.postimg.cc/nV9yLkHc/santa-blesila.jpg',
         story: `<h4>Da Vaidade à Santidade</h4><p>Santa Blesila foi filha de Santa Paula de Roma e uma das discípulas mais fervorosas de São Jerônimo. Nascida em uma das famílias mais nobres de Roma no século IV, casou-se muito jovem, mas ficou viúva após apenas sete meses de matrimônio. Inicialmente, retornou à vida mundana e às vaidades da sociedade romana, mas uma grave doença a levou a uma profunda conversão.</p><h4>Conversão Radical</h4><p>Após sua recuperação, Blesila renunciou completamente ao mundo. Sob a direção espiritual de São Jerônimo, dedicou-se com ardor extraordinário ao estudo das Sagradas Escrituras, chegando a aprender hebraico para ler a Bíblia no original. Abraçou uma vida de jejum, oração e penitência tão rigorosa que preocupou até mesmo sua mãe, Santa Paula. São Jerônimo escreveu que ela "em poucos meses progrediu mais na virtude do que outros em muitos anos".</p><h4>Morte Prematura e Legado</h4><p>Blesila faleceu aos 20 anos, apenas quatro meses após sua conversão radical. Sua morte causou grande comoção em Roma. São Jerônimo escreveu uma carta consoladora a Santa Paula, defendendo a vida ascética de Blesila e afirmando que ela trocou "um breve prazer por uma alegria eterna". Seu exemplo mostra que a santidade não depende da duração da vida, mas da intensidade do amor a Deus.</p><p class="mt-4"><b>Oração:</b> Santa Blesila, que em tão pouco tempo alcançastes tão grande santidade, ensinai-nos a não desperdiçar o tempo que Deus nos concede e a buscar com fervor as coisas do céu. Amém.</p>`
       }
     ]
@@ -3533,7 +3579,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santa Emerenciana',
-      imageUrl: '/images/santos/ext_2cb481161a69.png',
+      imageUrl: 'https://i.postimg.cc/j2fmks8B/santa-emerenciana.png',
       story: `<h4>Mártir de Fé</h4><p>Santa Emerenciana era, segundo a tradição, irmã de leite de Santa Inês. Poucos dias após o martírio de Inês, Emerenciana foi encontrada rezando em seu túmulo e repreendendo os pagãos por sua crueldade. Por seu testemunho corajoso, foi apedrejada ali mesmo, recebendo o "batismo de sangue" antes mesmo de ser formalmente batizada com água.</p><h4>Coragem na Oração</h4><p>Seu exemplo mostra a força do vínculo sagrado que une os fiéis em Cristo. Ela preferiu morrer no lugar onde sua amiga deu a vida a viver em um mundo de injustiça. Emerenciana é invocada contra as dores de estômago e de cólicas, sendo um símbolo de fidelidade absoluta e de amizade que transcende a morte.</p><p class="mt-4"><b>Oração:</b> Santa Emerenciana, que com coragem testemunhaste a tua fé diante do túmulo de Santa Inês, ajuda-nos a ser fiéis aos nossos ideais e a testemunhar o amor de Cristo com desassombro. Amém.</p>`,
       isMartyr: true
     }]
@@ -3543,7 +3589,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São Francisco de Sales',
-      imageUrl: '/images/santos/ext_fdd9b976b6de.png',
+      imageUrl: 'https://iili.io/fWNLRUP.png',
       story: `<h4>O Doutor da Mansidão</h4><p>São Francisco de Sales foi Bispo de Genebra during a Reforma Protestante. Conhecido por sua paciência e doçura extrema, ele converteu milhares de almas não por debates agressivos, mas pelo amor: "Uma gota de mel atrai mais moscas que um barril de vinagre". É o autor do clássico "Introdução à Vida Devota", que ensina que a santidade é possível em todos os estados de vida.</p><h4>Padroeiro dos Jornalistas</h4><p>Francisco usou panfletos e a escrita para difundir a fé, sendo um pioneiro nos meios de comunicação. Ele entendia que a comunicação deve ser serva da verdade e da caridade. Sua mensagem de que o coração de Deus é misericórdia continua a ser um farol para a Igreja moderna. É um modelo de pastor que soube unir a firmeza doutrinária com a ternura de um pai.</p><p class="mt-4"><b>Oração:</b> São Francisco de Sales, mestre da mansidão e da caridade, ensina-nos a falar com amor e a buscar a santidade nas pequenas coisas do nosso dia a dia. Amém.</p>`
     }]
   },
@@ -3552,7 +3598,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Conversão de São Paulo',
-      imageUrl: '/images/santos/ext_e58fd74fba77.jpg',
+      imageUrl: 'https://i.postimg.cc/J4w9HknF/conversao-sao-paulo.jpg',
       story: `<h4>De Perseguidor a Apóstolo</h4><p>A conversão de Saulo de Tarso no caminho de Damasco é um dos eventos mais importantes da história do cristianismo. Saulo, um fariseu zeloso que perseguia violentamente a Igreja, foi derrubado pelo brilho de uma luz celeste e ouviu a voz de Jesus: "Saulo, Saulo, porque me persegues?". Este encontro pessoal com o Ressuscitado transformou radicalmente o seu coração, transformando o perseguidor no maior missionário da fé.</p><h4>O Apóstolo das Nações</h4><p>Após o seu batismo por Ananias, Paulo dedicou o resto da sua vida a anunciar o Evangelho aos gentios. Percorreu milhares de quilômetros, fundou inúmeras comunidades e escreveu cartas que se tornaram a base da teologia cristã. Paulo entendeu que, em Cristo, não há distinção entre judeu e grego, escravo e livre, homem e mulher. A sua vida é um testemunho do poder irresistível da graça de Deus que pode transformar qualquer pecador.</p><h4>Consumação no Amor</h4><p>A vida de Paulo foi marcada por perseguições, prisões e sofrimentos, mas nada o separou do amor de Cristo. O seu lema, "Para mim o viver é Cristo", resume a sua total entrega. A festa de sua conversão encerra a Semana de Oração pela Unidade dos Cristãos, lembrando-nos que a verdadeira unidade nasce da conversão comum ao Senhor. São Paulo ensina-nos que nunca é tarde para recomeçar e que Deus tem uma missão para cada um de nós.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que ensinastes ao mundo inteiro pela pregação do Apóstolo São Paulo, dai-nos, ao celebrar hoje a sua conversão, a graça de caminhar para Vós seguindo os seus exemplos, e de ser testemunhas da vossa verdade.</p>`
     }]
   },
@@ -3562,12 +3608,12 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'Santa Paula de Roma',
-        imageUrl: '/images/santos/ext_b8e4eeba142c.jpg',
+        imageUrl: 'https://i.postimg.cc/C58X6Fvf/santa-paula-roma.jpg',
         story: `<h4>Da Nobreza Romana à Pobreza de Belém</h4><p>Santa Paula nasceu em 347 em uma das famílias mais ilustres de Roma, descendente dos Cipiões e dos Gracos. Casou-se jovem e teve cinco filhos, entre eles Santa Eustóquio e Santa Blesila. Após a morte do marido, aos 32 anos, Paula dedicou-se inteiramente a Deus, transformando seu palácio em um centro de caridade e estudo das Escrituras.</p><h4>Discípula de São Jerônimo</h4><p>Paula tornou-se discípula de São Jerônimo, o grande tradutor da Bíblia. Aprendeu hebraico e grego para poder estudar as Escrituras nos idiomas originais. Em 385, deixou Roma e seus bens, peregrinando à Terra Santa. Estabeleceu-se em Belém, onde fundou três mosteiros femininos e um masculino, além de um hospital para peregrinos. Com sua fortuna, sustentou o trabalho de São Jerônimo na tradução da Vulgata Latina.</p><h4>Mãe Espiritual e Mestra</h4><p>Paula viveu em extrema pobreza voluntária, distribuindo todos os seus bens aos pobres. Era conhecida por sua humildade, caridade e profundo conhecimento das Escrituras. São Jerônimo, em sua carta fúnebre, escreveu que "se todas as partes do meu corpo se transformassem em línguas, não seria suficiente para louvar as virtudes de Paula". Faleceu em 404, aos 56 anos, deixando um legado de santidade e sabedoria.</p><p class="mt-4"><b>Oração:</b> Santa Paula de Roma, que deixastes as riquezas do mundo para seguir a Cristo na pobreza, ensinai-nos a usar nossos bens para a glória de Deus e o serviço aos irmãos. Amém.</p>`
       },
       {
         name: 'Santos Roberto, Alberico e Estevão',
-        imageUrl: '/images/santos/ext_01a001718b4f.jpg',
+        imageUrl: 'https://i.postimg.cc/bJW4TGRZ/santos-cister.jpg',
         story: `<h4>A Busca da Pureza Beneditina</h4><p>São Roberto de Molesme, São Alberico e São Estevão Harding foram os três pilares da fundação da Ordem Cisterciense no século XI. Insatisfeitos com o relaxamento da observância da Regra de São Bento em muitos mosteiros, eles buscavam uma vida monástica mais austera e fiel ao espírito original do monaquismo.</p><h4>A Fundação de Cister</h4><p>Em 21 de março de 1098, São Roberto, então abade de Molesme, junto com Alberico e Estevão, e mais 18 monges, fundaram um "Novo Mosteiro" em Cister (Cîteaux), na Borgonha, França. Queriam viver a Regra de São Bento em sua literalidade: pobreza radical, trabalho manual, silêncio, oração litúrgica solene e vida comunitária austera. Rejeitaram as riquezas e privilégios, escolhendo terras incultas para cultivar com suas próprias mãos.</p><h4>Legado e Expansão</h4><p>São Roberto foi o primeiro abade, mas logo retornou a Molesme por ordem do Papa. São Alberico sucedeu-o, introduzindo o hábito branco (em vez do preto beneditino) como símbolo de pureza. São Estevão Harding, inglês e terceiro abade, consolidou a Ordem escrevendo a "Carta de Caridade", que organizou a estrutura e o espírito cisterciense. Sob sua liderança, São Bernardo de Claraval ingressou em Cister com 30 companheiros, impulsionando a expansão da Ordem por toda a Europa. Os Cistercienses tornaram-se um dos maiores movimentos de renovação espiritual da Idade Média.</p><p class="mt-4"><b>Oração:</b> Santos Roberto, Alberico e Estevão, que buscastes a pureza da vida monástica e a fidelidade à Regra de São Bento, ensinai-nos a viver com simplicidade e a buscar a Deus acima de todas as coisas. Amém.</p>`
       }
     ]
@@ -3577,7 +3623,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santa Angela Merici',
-      imageUrl: '/images/santos/ext_b9b3b15ff755.jpg',
+      imageUrl: 'https://i.postimg.cc/tRnKg5Xz/santa-angela-merici.jpg',
       story: `<h4>Pioneira na Educação</h4><p>Angela Merici fundou a Companhia de Santa Úrsula (Ursulinas), a primeira congregação religiosa feminina dedicada especificamente à educação de meninas fora dos mosteiros. Ela entendeu que transformar a família exige a formação completa das mulheres. Sua abordagem era baseada no amor, no respeito e na presença ativa no mundo.</p><h4>Visionária e Reformadora</h4><p>Em uma época em que o papel da mulher era muito restrito, Angela abriu novos horizontes, permitindo que as religiosas vivessem em suas próprias casas while serviam à comunidade. Sua espiritualidade era prática e profunda. Ela é a padroeira dos doentes e das pessoas que perderam a visão, lembrando-nos que o verdadeiro ensino é aquele que ilumina a alma com a luz da verdade divina.</p><p class="mt-4"><b>Oração:</b> Santa Angela Merici, que com sabedoria e coragem abriste caminhos para a educação e o serviço, ajuda-nos a ser promotores da verdade e do amor na educação das gerações futuras. Amém.</p>`
     }]
   },
@@ -3586,7 +3632,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santo Tomás de Aquino',
-      imageUrl: '/images/santos/ext_6b438ddc7d26.png',
+      imageUrl: 'https://iili.io/fWNLA0B.png',
       story: `<h4>O Boi Mudo que Mugiu para o Mundo</h4><p>Tomás de Aquino, nascido em 1225, é considerado o maior filósofo e teólogo da Igreja Católica. Ingressou na Ordem Dominicana contra a vontade da família, buscando uma vida de estudo e oração. Os seus colegas chamavam-no de "boi mudo" devido ao seu silêncio e constituição robusta, mas o seu mestre, Santo Alberto Magno, profetizou que os seus mugidos seriam ouvidos em todo o mundo. A sua inteligência estava sempre ao serviço da fé.</p><h4>A Harmonia entre Fé e Razão</h4><p>A grande obra de Santo Tomás foi a "Suma Teológica", onde ele articulou com clareza e profundidade a harmonia entre a razão humana e a revelação divina. Ele ensinou que a fé não contradiz a razão, mas a eleva e a completa. Usando o pensamento de Aristóteles, construiu um sistema intelectual que continua a ser o fundamento dos estudos eclesiásticos. Para Tomás, o estudo era uma forma de adoração e uma busca incessante pela Verdade que é Deus.</p><h4>Mística e Humildade</h4><p>Apesar de sua imensa erudição, Santo Tomás era um homem profundamente místico e humilde. Foi ele quem compôs os belíssimos hinos para a festa de Corpus Christi, como o "Pange Lingua". Nos últimos meses de vida, após uma visão mística, parou de escrever, dizendo que tudo o que tinha escrito parecia "palha" diante do que tinha visto. Canonizado e declarado Doutor da Igreja, o "Doutor Angélico" é o padroeiro dos estudantes e das universidades católicas.</p><p class="mt-4"><b>Oração:</b> Deus eterno e todo-poderoso, que fizestes de Santo Tomás de Aquino um modelo de sabedoria e de procura da verdade, concedei-nos a graça de compreender o que ele ensinou e de imitar o que ele viveu.</p>`
     }]
   },
@@ -3595,7 +3641,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santo Andrei Rublev',
-      imageUrl: '/images/santos/ext_d1db368f9bd1.jpg',
+      imageUrl: 'https://i.postimg.cc/nzgNks14/santo-andrei-rublev.jpg',
       story: `<h4>O Iconomógrafo de Deus</h4><p>Andrei Rublev foi o maior pintor de ícones da Rússia medieval. Como monge, ele entendia a arte como uma forma de liturgia e de oração. Seu ícone mais famoso, "A Trindade", é uma obra prima que expressa a unidade e o amor infinitos do Deus Trino através da beleza de cores e formas transcendentais.</p><h4>Beleza que Salva</h4><p>Para Rublev, pintar um ícone era janelas abertas para o Céu. Sua vida foi marcada pelo silêncio e pela contemplação da glória de Deus. Ele não buscava a fama artística, mas a glória do Senhor. Seu legado ensina-nos que a beleza é um caminho fundamental para a evangelização e que o artista cristão deve ser, antes de tudo, um homem de oração profunda.</p><p class="mt-4"><b>Oração:</b> Santo Andrei Rublev, que através da tua arte nos permitiste contemplar os mistérios divinos, ajuda-nos a buscar a beleza que conduz à Verdade e a fazer da nossa vida um ícone da glória de Deus. Amém.</p>`
     }]
   },
@@ -3604,7 +3650,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'Santa Martina',
-      imageUrl: '/images/santos/ext_4a562990ef3b.jpg',
+      imageUrl: 'https://i.postimg.cc/NFXSPgNx/santa-martina.jpg',
       story: `<h4>Mártir de Roma</h4><p>Martina foi uma virgem romana do século III, filha de um cônsul cristão. Conhecida por sua imensa caridade para com os pobres, ela foi presa during a perseguição de Alexandre Severo. Condenada a adorar ídolos, Martina orava com tanta fé que as estátuas pagãs se despedaçavam. Foi submetida a várias torturas antes de ser decapitada.</p><h4>Testemunho de Fortaleza</h4><p>Sua vida é um hino à fortaleza cristã. Diz a tradição que, when foi lançada aos leões, as feras se deitaram a seus pés como gatinhos. Sua santidade impressionou até mesmo seus algozes. É uma das padroeiras de Roma e sua vida nos recorda que o verdadeiro poder reside na entrega total a Cristo, que fortalece os pequenos para confundir os grandes deste mundo.</p><p class="mt-4"><b>Oração:</b> Santa Martina, cuja fé moveu as montanhas da idolatria e do medo, intercede por nós para que tenhamos a coragem de testemunhar o Evangelho com alegria e firmeza. Amém.</p>`,
       isMartyr: true
     }]
@@ -3614,7 +3660,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Janeiro',
     saints: [{
       name: 'São João Bosco',
-      imageUrl: '/images/santos/ext_54c93f6d5ab8.png',
+      imageUrl: 'https://iili.io/fWNLufV.png',
       story: `<h4>O Pai e Mestre da Juventude</h4><p>João Bosco nasceu numa pobre família de camponeses no Piemonte, Itália. Desde cedo, sentiu a missão de dedicar a sua vida aos jovens, especialmente aos mais pobres e abandonados. Com o seu "Sistema Preventivo", baseado na razão, na religião e no amor (amorevolezza), transformou a vida de milhares de rapazes em Turim, oferecendo-lhes não apenas instrução e trabalho, mas um lar e uma família espiritual.</p><h4>Fundador e Visionário</h4><p>Para perpetuar a sua obra, fundou a Sociedade de São Francisco de Sales (Salesianos) e, com Santa Maria Domingas Mazzarello, as Filhas de Maria Auxiliadora. Dom Bosco era um homem de sonhos proféticos, mas também de uma ação prática e incansável. Ele entendeu que, para salvar a alma dos jovens, era preciso primeiro conquistar o seu coração através da bondade e da presença alegre entre eles. "Basta que sejais jovens para que eu vos ame", dizia ele.</p><h4>Devoção a Maria Auxiliadora</h4><p>Dom Bosco foi um grande propagador da devoção a N.S. Auxiliadora e da frequência aos sacramentos da Confissão e da Eucaristia. A sua vida foi marcada por inúmeros milagres e providências divinas que o ajudaram a construir escolas e igrejas sem recursos. Canonizado em 1934, é venerado como o padroeiro dos jovens, dos educadores e dos editores. O seu lema, "Da mihi animas, caetera tolle" (Dai-me almas e ficai com o resto), resume a sua paixão evangelizadora.</p><p class="mt-4"><b>Oração:</b> Senhor nosso Deus, que suscitastes São João Bosco para ser pai e mestre da juventude, fazei que, inflamados pelo mesmo amor, nos dediquemos à salvação dos irmãos e ao vosso serviço. Amém.</p>`
     }]
   },
@@ -3624,7 +3670,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Teresinha',
-      imageUrl: '/images/santos/ext_4991795d56c5.png',
+      imageUrl: 'https://i.postimg.cc/G2y7k85b/image.png',
       story: `<h4>A Pequena Via para a Santidade</h4><p>Teresa Martin, nascida em Alençon, França, em 1873, viveu uma vida curta mas de imenso impacto espiritual. Entrou para o Carmelo de Lisieux aos 15 anos, onde, longe de grandes feitos externos, desenvolveu a sua famosa "Pequena Via". Este caminho consiste em encontrar Deus não em grandes penitências, mas no amor e na confiança abandonada, expressos nos atos mais simples e rotineiros. A sua espiritualidade da infância espiritual ensina que a santidade é acessível a todos, bastando reconhecer a própria pequenez e entregar-se totalmente à misericórdia de um Deus que é Pai.</p><h4>Amor no Coração da Igreja</h4><p>O maior desejo de Teresinha era "ser o amor no coração da Igreja". Ela compreendeu que, sem o amor, todas as vocações são vazias. Viveu cada momento, desde os trabalhos comunitários até os sofrimentos da sua doença, como um ato de amor por Deus e pela salvação das almas. Em sua autobiografia, "História de uma Alma", revela uma alma ardente, missionária, que prometeu "passar o seu céu a fazer o bem na terra", deixando cair uma "chuva de rosas" de graças sobre o mundo.</p><h4>Doutora da Igreja</h4><p>Apesar de sua vida escondida e de sua morte prematura aos 24 anos, a profundidade de sua doutrina espiritual foi reconhecida por toda a Igreja. Em 1997, o Papa São João Paulo II declarou-a Doutora da Igreja, um título raro, especialmente para uma jovem que não frequentou universidades. A sua ciência, a "ciência do amor", continua a iluminar e a guiar fiéis em todo o mundo, mostrando que a perfeição consiste em fazer a vontade de Deus com um coração inteiramente entregue.</p><p class="mt-4"><b>Oração:</b> Ó Santa Teresinha do Menino Jesus, que prometestes deixar cair uma chuva de rosas, eu vos peço: fazei-me experimentar a vossa intercessão junto de Deus, alcançando-me as graças que necessito e ensinando-me o caminho da confiança e do amor.</p><p class="mt-2 italic">S. Teresinha do Menino Jesus, rogai por nós.</p>`
     }]
   },
@@ -3633,7 +3679,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'Santos Anjos da Guarda',
-      imageUrl: '/images/santos/ext_92d21d88ab58.png',
+      imageUrl: 'https://i.postimg.cc/251LGdkn/image.png',
       story: `<h4>Companheiros Celestes</h4><p>A fé católica, baseada na Sagrada Escritura, ensina que cada pessoa é confiada por Deus à proteção de um Anjo da Guarda. O Catecismo da Igreja Católica afirma que "desde a infância até à morte, a vida humana é acompanhada pela sua assistência e intercessão" (CIC 336). Eles não são uma fantasia poética, mas uma presença real e pessoal, um sinal concreto do cuidado paternal de Deus que nunca nos deixa sozinhos na jornada da vida.</p><h4>Guia e Protetor</h4><p>A missão do nosso Anjo da Guarda é múltipla: ele nos protege dos perigos físicos e espirituais, ilumina a nossa consciência para nos ajudar a discernir o bem do mal e apresenta as nossas orações a Deus. Ele é um amigo fiel, um guia seguro no caminho da salvação e um poderoso defensor contra as ciladas do demônio. A devoção aos Santos Anjos fortalece a nossa confiança na Providência Divina e nos incentiva a viver com mais atenção à voz de Deus.</p><h4>Uma Amizade a ser Cultivada</h4><p>A celebração deste dia convida-nos a renovar a nossa amizade e diálogo com o nosso Anjo da Guarda. Podemos invocá-lo nas nossas dificuldades, agradecer-lhe pela sua proteção constante e escutar as suas inspirações. Santos como São Padre Pio e Santa Teresinha tinham uma profunda intimidade com os seus anjos. Que o seu exemplo nos inspire a cultivar esta amizade celeste, que nos conduzirá com segurança ao encontro definitivo com Deus no Céu.</p><p class="mt-4"><b>Oração:</b> Santo Anjo do Senhor, meu zeloso guardador, se a ti me confiou a piedade divina, sempre me rege, me guarda, me governa e ilumina. Amém.</p><p class="mt-2 italic">Santos Anjos da Guarda, rogai por nós.</p>`
     }]
   },
@@ -3642,7 +3688,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'Santa Cândida',
-      imageUrl: '/images/santos/ext_60b45b43d07b.jpg',
+      imageUrl: 'https://www.santiebeati.it/immagini/Original/72660/72660.JPG',
       isMartyr: true,
       story: `<h4>Virgem e Mártir da Via Portuense</h4><p>Santa Cândida foi uma santa virgem e mártir dos primeiros séculos da era cristã em Roma. Segundo os testemunhos mais antigos da tradição da Igreja romana e os itinerários de peregrinos do século VII (como a <em>Notitia ecclesiarum</em>), ela foi sepultada no histórico cemitério de Ponciano, situado ao longo da antiga Via Portuense (na região do atual Monteverde, em Roma), onde existia uma basílica e igreja erigida em sua honra, renovada posteriormente pelo Papa Adriano I.</p><h4>Fidelidade e Caridade Heroica</h4><p>De acordo com piedosas memórias agiográficas transmitidas pela tradição cristã, Santa Cândida teria dado santa e honrosa sepultura ao mártir São Pimênio em suas próprias terras no cemitério de Ponciano. Por essa demonstração corajosa de fé inabalável e amor fraterno aos mártires de Cristo, teria sido também presa, julgada e coroada com a palma do martírio, entregando a sua vida por amor a Jesus Cristo.</p><h4>Memória no Martirológio Romano</h4><p>Celebrada solenemente em 3 de outubro pelo Martirológio Romano ("Em Roma, no cemitério de Ponciano, junto à Via Portuense, Santa Cândida, mártir"), seu nome deriva do latim <em>candidus</em>, que significa 'branca', 'pura' e 'luminosa', refletindo a pureza radiante de sua alma consagrada e o brilho eterno de seu testemunho de sangue derramado pelo Evangelho.</p><p class="mt-4"><b>Oração:</b> Ó Deus Todo-Poderoso, que concedestes a Santa Cândida a graça da pureza virginal e a fortaleza para derramar o seu sangue por Cristo, concedei-nos, por sua intercessão, a fidelidade inabalável no Vosso amor e a coragem de testemunhar o Evangelho em todas as circunstâncias de nossa vida. Por Nosso Senhor Jesus Cristo, Vosso Filho, na unidade do Espírito Santo. Amém.</p><p class="mt-2 italic">Santa Cândida, rogai por nós.</p>`
     }]
@@ -3652,7 +3698,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Francisco de Assis',
-      imageUrl: '/images/santos/ext_1030cdb6f90e.jpg',
+      imageUrl: 'https://i.postimg.cc/fVs0LZz6/sao-francisco-assis.jpg',
       story: `<h4>O Jovem de Assis</h4><p>Nascido em 1182, filho de um rico comerciante de tecidos, Francisco Bernardone viveu uma juventude de luxo e sonhos de glória militar. No entanto, uma profunda crise espiritual, marcada pela prisão durante uma guerra e um encontro transformador com um leproso, mudou o rumo de sua vida. O ponto de viragem definitivo foi when, em oração na capela de São Damião, ouviu a voz do crucifixo que lhe dizia: "Francisco, vai e repara a minha casa que, como vês, está em ruínas".</p><h4>O Abraço à Pobreza</h4><p>Tomando o mandato de Cristo literalmente, Francisco renunciou a toda a sua herança, despojando-se de suas roupas na praça de Assis diante de seu pai e do bispo. Abraçou uma vida de pobreza radical, pregando o Evangelho com simplicidade e alegria, e servindo os mais marginalizados. Fundou a Ordem dos Frades Menores (Franciscanos), a Ordem das Clarissas e a Ordem Terceira, convidando homens e mulheres de todos os estados de vida a seguir os passos de Cristo pobre e humilde.</p><h4>Cântico das Criaturas</h4><p>Francisco é um ícone universal de paz e amor por toda a Criação. No seu "Cântico das Criaturas", ele louva a Deus através do "irmão sol", da "irmã lua" e de todos os elementos da natureza, vendo em cada criatura um reflexo da bondade do Criador. Nos últimos anos de sua vida, no Monte Alverne, recebeu os estigmas, tornando-se um sinal vivo da Paixão de Cristo. Sua vida é um testemunho radical do poder transformador do Evangelho vivido em sua pureza original.</p><p class="mt-4"><b>Oração:</b> Senhor, fazei de mim um instrumento da Vossa paz. Onde houver ódio, que eu leve o amor; onde houver ofensa, que eu leve o perdão; onde houver discórdia, que eu leve a união.</p><p class="mt-2 italic">São Francisco de Assis, rogai por nós.</p>`
     }]
   },
@@ -3661,7 +3707,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Faustina Kowalska',
-      imageUrl: '/images/santos/ext_54ecf73aceed.jpg',
+      imageUrl: 'https://i.postimg.cc/qBKkbHTj/39a80df1d720976f7e55e00f40eadc90-1.jpg',
       story: `<h4>A Apóstola da Misericórdia</h4><p>Helena Kowalska, nascida em 1905 numa pobre família de camponeses na Polónia, foi a terceira de dez filhos. Desde cedo sentiu o chamado à vida religiosa, mas enfrentou a oposição dos pais. Aos 20 anos, após uma visão de Cristo sofredor, entrou para a Congregação das Irmãs de N.S. da Misericórdia em Varsóvia, recebendo o nome de Irmã Maria Faustina. Sua vida no convento foi simples e humilde, dedicada aos trabalhos mais básicos, mas seu mundo interior era extraordinariamente rico em graças místicas.</p><h4>As Revelações de Jesus Misericordioso</h4><p>A partir de 1931, Jesus começou a aparecer a Santa Faustina, confiando-lhe a missão de ser a "Secretária e Apóstola da Sua Misericórdia". Cristo pediu-lhe que pintasse uma imagem Sua com a inscrição "Jesus, eu confio em Vós", que se celebrasse a Festa da Misericórdia no domingo a seguir à Páscoa, e que se rezasse o Terço da Misericórdia, especialmente pelos pecadores e agonizantes. Jesus revelou-lhe que a Sua Misericórdia é o último refúgio para a humanidade, uma fonte inesgotável de graças para todos os que a ela recorrem com confiança.</p><h4>O Diário: Um Tesouro Espiritual</h4><p>Por ordem de seu diretor espiritual, o Beato Miguel Sopoćko, Santa Faustina escreveu um Diário, registando as suas profundas experiências místicas e os diálogos com Jesus. Este "Diário: A Divina Misericórdia na Minha Alma" tornou-se um dos clássicos da literatura espiritual do século XX. Nele, encontramos um convite urgente à confiança no amor infinito de Deus, que é sempre maior que a nossa miséria. Santa Faustina faleceu de tuberculose aos 33 anos, e a sua message espalhou-se rapidamente, sendo um farol de esperança para o nosso tempo.</p><p class="mt-4"><b>Oração:</b> Ó Sangue e Água que jorrastes do Coração de Jesus como fonte de misericórdia para nós, eu confio em Vós.</p><p class="mt-2 italic">Santa Faustina Kowalska, rogai por nós.</p>`
     }]
   },
@@ -3670,7 +3716,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Bruno',
-      imageUrl: '/images/santos/ext_74e94cf5b68e.png',
+      imageUrl: 'https://i.postimg.cc/SnbcMCrM/image.png',
       story: `<h4>O Erudito que Buscava a Deus</h4><p>São Bruno, nascido em Colônia, Alemanha, por volta de 1030, foi um dos homens mais cultos de seu tempo. Tornou-se reitor da prestigiosa escola da catedral de Reims, na França, onde formou muitos alunos notáveis, incluindo o futuro Papa Urbano II. No entanto, o seu coração ansiava por algo mais do que o sucesso acadêmico e eclesiástico. Profundamente desiludido com a simonia e a corrupção que via em seu meio, sentiu um chamado irresistível a uma vida de silêncio e solidão para se dedicar inteiramente a Deus.</p><h4>A Fundação da Cartuxa</h4><p>Em 1084, junto com seis companheiros, Bruno retirou-se para um local deserto e inóspito nos Alpes franceses, conhecido como Chartreuse. Ali, eles construíram um eremitério, dando início à Ordem dos Cartuxos. A regra cartusiana, que Bruno ajudou a estabelecer, combina de forma única a vida eremítica (cada monge vive em sua própria cela em silêncio e oração) com a vida cenobítica (reúnem-se para a liturgia e algumas refeições). Esta forma de vida radical busca a união com Deus através da contemplação ininterrupta.</p><h4>Um Legado de Silêncio</h4><p>Mesmo when o Papa Urbano II, seu antigo aluno, o chamou a Roma para ser seu conselheiro, o coração de Bruno permaneceu no deserto. Após algum tempo, obteve permissão para fundar um novo eremitério na Calábria, no sul da Itália, onde viveu até sua morte em 1101. O lema dos cartuxos, "Stat crux dum volvitur orbis" (A Cruz permanece firme while o mundo gira), resume perfeitamente o legado de São Bruno: um testemunho silencioso de que, no meio da agitação do mundo, a única realidade que permanece é a busca do Absoluto.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que chamastes São Bruno para vos servir no silêncio e na solidão, concedei-nos, por sua intercessão, que, no meio da agitação do mundo, saibamos guardar um coração silencioso para Vos encontrar. Amém.</p><p class="mt-2 italic">São Bruno, rogai por nós.</p>`
     }]
   },
@@ -3679,7 +3725,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'N.S. do Rosário',
-      imageUrl: '/images/santos/ext_a11ae112250d.jpg',
+      imageUrl: 'https://i.postimg.cc/2669v1gr/nsr.jpg',
       story: `<h4>A Oração que Veio do Céu</h4><p>As origens do Santo Rosário remontam ao século XIII, when, segundo a tradição, São Domingos de Gusmão, em sua luta contra a heresia albigense, recebeu da própria Virgem Maria esta oração como uma arma poderosa para a conversão e a paz. A simplicidade de meditar os mistérios da vida de Cristo while se reza as Ave-Marias tornou o Rosário uma "Bíblia dos pobres" e uma escola de oração acessível a todos, difundindo-se rapidamente por toda a cristandade como uma prática de piedade popular e eficaz.</p><h4>A Vitória de Lepanto</h4><p>A festa de hoje foi instituída pelo Papa São Pio V em 1571 para celebrar a milagrosa vitória da frota cristã contra o Império Otomano na Batalha de Lepanto. Enquanto a batalha se desenrolava no mar, o Papa e toda a cristandade rezavam o Rosário, suplicando a intercessão da Virgem. A vitória foi atribuída diretamente à proteção de Maria, "Auxílio dos Cristãos". Em reconhecimento, o Papa estabeleceu a festa de "N.S. da Vitória", que seu sucessor, Gregório XIII, renomeou para "N.S. do Rosário".</p><h4>Um Compêndio do Evangelho</h4><p>O Rosário é muito mais do que uma simples repetição de orações. É uma "escola de Maria", um caminho contemplativo onde, na companhia da Mãe, meditamos sobre os principais mistérios da vida, paixão, morte e ressurreição de Jesus Cristo. Nas suas aparições em Lourdes e Fátima, a própria Virgem Maria insistiu na recitação diária do terço como um remédio para os males do mundo, um caminho para a paz e a conversão dos pecadores, reafirmando o seu poder e a sua importância para a vida da Igreja.</p><p class="mt-4"><b>Oração:</b> À Vossa Proteção recorremos, Santa Mãe de Deus. Não desprezeis as nossas súplicas em nossas necessidades, mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita.</p><p class="mt-2 italic">N.S. do Rosário, rogai por nós.</p>`
     }]
   },
@@ -3688,7 +3734,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Reparata',
-      imageUrl: '/images/santos/ext_33be20212742.webp',
+      imageUrl: 'https://i.postimg.cc/QN4QQTH8/statue-of-saint-reparata.webp',
       story: `<h4>A Jovem Mártir de Cesareia</h4><p>Santa Reparata é uma jovem virgem e mártir dos primeiros séculos do cristianismo, venerada especialmente em Florença e na Córsega. Embora os detalhes históricos de sua vida sejam escassos e envoltos em lenda, a tradição a apresenta como uma jovem de Cesareia, na Palestina, que enfrentou o martírio durante a perseguição do imperador Décio, por volta do ano 250. Teria apenas doze anos when testemunhou a sua fé com coragem inabalável.</p><h4>A Coragem na Tortura</h4><p>A lenda conta que Reparata foi submetida a terríveis torturas por se recusar a sacrificar aos ídolos pagãos. Foi colocada em fornalhas ardentes, das quais saiu ilesa, e teve os seus seios cortados, mas a sua fé permaneceu firme. A sua constância diante do sofrimento converteu muitos dos que assistiam ao seu suplício. Finalmente, foi decapitada, e a tradição diz que a sua alma foi vista a subir ao céu em forma de uma pomba branca, símbolo da sua pureza e do seu espírito vitorioso.</p><h4>Padroeira de Florença</h4><p>O culto a Santa Reparata espalhou-se pelo Mediterrâneo, e ela tornou-se a padroeira principal de Florença antes da construção da catedral dedicada a Santa Maria del Fiore. A antiga catedral da cidade era dedicada a ela, e as suas relíquias repousam hoje sob o novo Duomo. A sua história, embora lendária, continua a inspirar os fiéis a uma fidelidade corajosa a Cristo, mesmo diante das maiores adversidades, mostrando que a força de Deus se manifesta na fraqueza humana.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que destes a Santa Reparata a coragem de testemunhar a fé até ao martírio, concedei-nos, por sua intercessão, a força para sermos fiéis a Vós em todas as circunstâncias da nossa vida.</p><p class="mt-2 italic">S. Reparata, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -3698,7 +3744,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. John Henry Newman',
-      imageUrl: '/images/santos/ext_25e4944e38fd.jpg',
+      imageUrl: 'https://i.postimg.cc/9fCw5mrL/Photo-of-John-Henry-Newman.jpg',
       story: `<h4>Uma Mente Brilhante</h4><p>John Henry Newman, nascido em Londres em 1801, foi uma das mentes mais brilhantes e influentes do século XIX. Como sacerdote anglicano e líder do Movimento de Oxford, procurou renovar a Igreja da Inglaterra, aprofundando as suas raízes católicas. A sua busca intelectual honesta e incansável pela verdade levou-o a uma profunda crise de fé, que o confrontou com as reivindicações da Igreja Católica Romana.</p><h4>A Jornada para Roma</h4><p>Após anos de estudo, oração e angústia interior, Newman concluiu que a Igreja Católica era a única Igreja fundada por Cristo. Em 1845, aos 44 anos, tomou a corajosa decisão de se converter ao catolicismo, perdendo a sua posição em Oxford, os seus amigos e o seu prestígio. A sua jornada é um testemunho poderoso de que a fé não teme a razão. O seu famoso lema, "Cor ad cor loquitur" (O coração fala ao coração), resume a sua convicção de que a fé é um encontro pessoal com Deus.</p><h4>Cardeal e Santo</h4><p>Como católico, Newman continuou a sua vasta obra intelectual, fundando o Oratório de São Filipe Néri na Inglaterra e escrevendo obras fundamentais sobre teologia, filosofia e educação. Em 1879, foi criado cardeal pelo Papa Leão XIII, um reconhecimento da sua imensa contribuição para a Igreja. Canonizado em 2019, São John Henry Newman é um modelo para todos os que buscam a verdade com um coração sincero, mostrando que o caminho da fé é uma peregrinação contínua guiada pela luz da consciência.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que destes ao Cardeal São John Henry Newman a graça de seguir a luz da Vossa verdade, concedei-nos, por sua intercessão, a coragem de procurar-Vos sempre e a alegria de Vos encontrar.</p><p class="mt-2 italic">São John Henry Newman, rogai por nós.</p>`
     }]
   },
@@ -3707,7 +3753,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Daniel Comboni',
-      imageUrl: '/images/santos/ext_06124df48ef9.jpg',
+      imageUrl: 'https://i.postimg.cc/wMmh29fg/250px-Daniele-Comboni.jpg',
       story: `<h4>Um Coração para a África</h4><p>Daniel Comboni nasceu em 1831, numa família pobre do norte da Itália. Desde jovem, sentiu um chamado ardente para a missão na África, um continente então conhecido como um lugar de sofrimento e exploração. O seu coração inflamou-se com o desejo de levar o Evangelho e a dignidade humana aos povos africanos, que ele amava profundamente. Tornou-se sacerdote e dedicou toda a sua energia, a sua inteligência e a sua vida a esta causa.</p><h4>"Salvar a África com a África"</h4><p>Comboni foi um visionário. Ele entendeu, muito antes de seu tempo, que a evangelização da África não poderia ser apenas obra de missionários estrangeiros. O seu plano pastoral, resumido no lema "Salvar a África com a África", consistia em formar catequistas, sacerdotes, religiosas e líderes locais que se tornariam os protagonistas da evangelização do seu próprio povo. Fundou os Missionários Combonianos e as Irmãs Missionárias Combonianas para realizar este sonho.</p><h4>Bispo e Pai dos Africanos</h4><p>Nomeado Vigário Apostólico da África Central, enfrentou inúmeras dificuldades: doenças, a hostilidade dos traficantes de escravos e a falta de recursos. No entanto, a sua confiança na Providência e o seu amor pelos africanos nunca vacilaram. Viajou incansavelmente, fundou escolas, hospitais e missões, e lutou vigorosamente contra a escravatura. Morreu em Cartum, no Sudão, em 1881, vítima da malária, entregando a sua vida como semente de uma nova Igreja africana.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que fizestes de São Daniel Comboni um apóstolo incansável da África, acendei em nós o mesmo ardor missionário para que possamos levar o Vosso amor a todos os povos, especialmente aos mais pobres e abandonados.</p><p class="mt-2 italic">São Daniel Comboni, rogai por nós.</p>`
     }]
   },
@@ -3716,7 +3762,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. João XXIII',
-      imageUrl: '/images/santos/ext_1373d81ce672.jpg',
+      imageUrl: 'https://i.postimg.cc/d1zCLzsw/Ioannes-XXIII-by-De-Agostini-1958-1963.jpg',
       story: `<h4>O "Papa de Transição"</h4><p>Angelo Roncalli nasceu numa humilde família de camponeses italianos em 1881. A sua carreira eclesiástica levou-o a servir como diplomata da Santa Sé na Bulgária, Turquia e França, experiências que lhe deram uma visão ampla do mundo e um grande apreço pelo diálogo. Eleito Papa em 1958, aos 76 anos, muitos pensaram que ele seria um "Papa de transição", um pontífice idoso que manteria o status quo. No entanto, o Espírito Santo tinha outros planos.</p><h4>O Concílio Vaticano II</h4><p>Para surpresa de todos, apenas três meses após a sua eleição, São João XXIII anunciou a convocação de um Concílio Ecumênico. Ele sentia que a Igreja precisava de um "aggiornamento", uma atualização, para poder dialogar eficazmente com o mundo moderno. Com a sua famosa imagem, ele queria "abrir as janelas da Igreja" para deixar entrar o ar fresco do Espírito Santo. O Concílio Vaticano II, inaugurado em 1962, transformaria profundamente a face da Igreja Católica no século XX.</p><h4>O "Papa Bom"</h4><p>O seu pontificado foi curto, mas o seu impacto foi imenso. Com a sua bondade, simplicidade e bom humor, conquistou o coração do mundo inteiro, sendo carinhosamente chamado de "Papa Bom". A sua encíclica "Pacem in Terris" (Paz na Terra), dirigida a todos os homens de boa vontade, tornou-se um documento de referência para a paz e os direitos humanos. Faleceu em 1963, antes do fim do Concílio, mas a sua visão profética continua a guiar a Igreja no terceiro milénio.</p><p class="mt-4"><b>Oração:</b> Ó São João XXIII, que com a vossa simplicidade e bondade abristes os corações dos homens à esperança, ajudai-nos a ser, como vós, dóceis ao Espírito Santo e construtores de paz no mundo.</p><p class="mt-2 italic">São João XXIII, rogai por nós.</p>`
     }]
   },
@@ -3724,8 +3770,8 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     day: 12,
     month: 'Outubro',
     saints: [
-      { name: 'N.S. Aparecida', imageUrl: '/images/santos/ext_07f16b99cf50.jpg', story: `<h4>Rainha e Padroeira do Brasil</h4><p>Em 1717, três pescadores, lançando suas redes no Rio Paraíba do Sul, encontraram primeiro o corpo e depois a cabeça de uma pequena imagem de N.S. da Conceição. A partir daquele momento, a pesca que antes era infrutífera, tornou-se prodigiosamente abundante. Este foi o humilde começo da devoção a N.S. "Aparecida", que se tornaria o maior santuário mariano do mundo e o coração da fé católica no Brasil.</p><h4>Mãe do Povo Brasileiro</h4><p>A pequena imagem de terracota, com sua cor escura, tornou-se um símbolo poderoso da mãe que acolhe todos os seus filhos, sem distinção de cor, raça ou classe social. Ela é a representação da inculturação do Evangelho na alma do povo brasileiro. Em sua pequenez e simplicidade, ela nos recorda que Deus escolhe o que é fraco e humilde para confundir os fortes.</p><h4>Fonte de Graças e Milagres</h4><p>Ao longo de três séculos, milhões de peregrinos têm acorrido ao seu santuário, buscando consolo, cura e esperança. A história de Aparecida é uma história de milagres e de fé, desde o milagre das velas que se acenderam sozinhas até às inúmeras graças testemunhadas pelos seus devotos. Ela é a prova viva de que Maria é uma mãe sempre presente e atenta às necessidades de seus filhos.</p><p class="mt-4"><b>Oração:</b> Ó incomparável Senhora da Conceição Aparecida, Mãe de Deus, Rainha dos Anjos, Advogada dos pecadores, refúgio e consolação dos aflitos e atribulados, livrai-nos de tudo o que possa ofender-vos e ao vosso Santíssimo Filho, meu Redentor e nosso Senhor Jesus Cristo.</p><p class="mt-2 italic">N.S. Aparecida, rogai por nós.</p>` },
-      { name: 'S. Carlo Acutis', imageUrl: '/images/santos/ext_df8687a400b5.jpg', story: `<h4>Um Jovem do Nosso Tempo</h4><p>Carlo Acutis, nascido em 1991, foi um jovem como tantos outros: gostava de videojogos 🎮, de computadores 💻 e de futebol. No entanto, o que o distinguia era um amor extraordinário e contagiante por Jesus, especialmente na Eucaristia ✝️, que ele chamava de sua "autoestrada para o Céu". Sua vida é um testemunho luminoso de que a santidade não é algo distante ou reservado a poucos, mas um chamado para todos, que pode ser vivido na alegria e na normalidade da vida quotidiana.</p><h4>O Ciberapóstolo da Eucaristia</h4><p>Dotado de um talento notável para a informática, Carlo não usou a internet para se isolar, mas para evangelizar. Criou um website para catalogar todos os milagres eucarísticos reconhecidos pela Igreja em todo o mundo, um trabalho que continua a inspirar e a fortalecer a fé de muitos. Ele entendeu que a tecnologia pode ser uma ferramenta poderosa para o bem e para levar a mensagem de Cristo a todos os cantos do mundo.</p><h4>Ofertório de Vida</h4><p>Diagnosticado com uma forma agressiva de leucemia, Carlo enfrentou a doença com uma serenidade e uma fé desconcertantes. Ofereceu todos os seus sofrimentos pelo Papa e pela Igreja 🙏. Faleceu em 12 de outubro de 2006, aos 15 anos, no dia de N.S. Aparecida, deixando um legado de alegria e uma certeza: "A nossa meta deve ser o infinito, não o finito. O Infinito é a nossa Pátria. Desde sempre somos esperados no Céu."</p><p class="mt-4"><b>Oração:</b> Ó Deus, nosso Pai, que nos destes no São Carlo Acutis um modelo de amor à Eucaristia e de zelo apostólico, concedei-nos, por sua intercessão, a graça de vivermos sempre unidos a Jesus e de O testemunharmos com alegria aos nossos irmãos.</p><p class="mt-2 italic">S. Carlo Acutis, rogai por nós.</p>` }
+      { name: 'N.S. Aparecida', imageUrl: 'https://i.postimg.cc/Lsyj4XMh/4011bde1376c5422265a41f3a652c540.jpg', story: `<h4>Rainha e Padroeira do Brasil</h4><p>Em 1717, três pescadores, lançando suas redes no Rio Paraíba do Sul, encontraram primeiro o corpo e depois a cabeça de uma pequena imagem de N.S. da Conceição. A partir daquele momento, a pesca que antes era infrutífera, tornou-se prodigiosamente abundante. Este foi o humilde começo da devoção a N.S. "Aparecida", que se tornaria o maior santuário mariano do mundo e o coração da fé católica no Brasil.</p><h4>Mãe do Povo Brasileiro</h4><p>A pequena imagem de terracota, com sua cor escura, tornou-se um símbolo poderoso da mãe que acolhe todos os seus filhos, sem distinção de cor, raça ou classe social. Ela é a representação da inculturação do Evangelho na alma do povo brasileiro. Em sua pequenez e simplicidade, ela nos recorda que Deus escolhe o que é fraco e humilde para confundir os fortes.</p><h4>Fonte de Graças e Milagres</h4><p>Ao longo de três séculos, milhões de peregrinos têm acorrido ao seu santuário, buscando consolo, cura e esperança. A história de Aparecida é uma história de milagres e de fé, desde o milagre das velas que se acenderam sozinhas até às inúmeras graças testemunhadas pelos seus devotos. Ela é a prova viva de que Maria é uma mãe sempre presente e atenta às necessidades de seus filhos.</p><p class="mt-4"><b>Oração:</b> Ó incomparável Senhora da Conceição Aparecida, Mãe de Deus, Rainha dos Anjos, Advogada dos pecadores, refúgio e consolação dos aflitos e atribulados, livrai-nos de tudo o que possa ofender-vos e ao vosso Santíssimo Filho, meu Redentor e nosso Senhor Jesus Cristo.</p><p class="mt-2 italic">N.S. Aparecida, rogai por nós.</p>` },
+      { name: 'S. Carlo Acutis', imageUrl: 'https://i.postimg.cc/CKrbWHjb/8a6ca2d967cbe5b8b65b068da82f495e.jpg', story: `<h4>Um Jovem do Nosso Tempo</h4><p>Carlo Acutis, nascido em 1991, foi um jovem como tantos outros: gostava de videojogos 🎮, de computadores 💻 e de futebol. No entanto, o que o distinguia era um amor extraordinário e contagiante por Jesus, especialmente na Eucaristia ✝️, que ele chamava de sua "autoestrada para o Céu". Sua vida é um testemunho luminoso de que a santidade não é algo distante ou reservado a poucos, mas um chamado para todos, que pode ser vivido na alegria e na normalidade da vida quotidiana.</p><h4>O Ciberapóstolo da Eucaristia</h4><p>Dotado de um talento notável para a informática, Carlo não usou a internet para se isolar, mas para evangelizar. Criou um website para catalogar todos os milagres eucarísticos reconhecidos pela Igreja em todo o mundo, um trabalho que continua a inspirar e a fortalecer a fé de muitos. Ele entendeu que a tecnologia pode ser uma ferramenta poderosa para o bem e para levar a mensagem de Cristo a todos os cantos do mundo.</p><h4>Ofertório de Vida</h4><p>Diagnosticado com uma forma agressiva de leucemia, Carlo enfrentou a doença com uma serenidade e uma fé desconcertantes. Ofereceu todos os seus sofrimentos pelo Papa e pela Igreja 🙏. Faleceu em 12 de outubro de 2006, aos 15 anos, no dia de N.S. Aparecida, deixando um legado de alegria e uma certeza: "A nossa meta deve ser o infinito, não o finito. O Infinito é a nossa Pátria. Desde sempre somos esperados no Céu."</p><p class="mt-4"><b>Oração:</b> Ó Deus, nosso Pai, que nos destes no São Carlo Acutis um modelo de amor à Eucaristia e de zelo apostólico, concedei-nos, por sua intercessão, a graça de vivermos sempre unidos a Jesus e de O testemunharmos com alegria aos nossos irmãos.</p><p class="mt-2 italic">S. Carlo Acutis, rogai por nós.</p>` }
     ]
   },
   {
@@ -3733,7 +3779,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'Beata Alexandrina de Balazar',
-      imageUrl: '/images/santos/ext_4c7927339504.png',
+      imageUrl: 'https://i.postimg.cc/nrFJYLcQ/image.png',
       story: `<h4>A "Santinha de Balazar"</h4><p>Alexandrina Maria da Costa, nascida em 1904 em Balazar, Portugal, foi uma alma mística extraordinária do século XX. Aos 14 anos, para defender a sua pureza de um ataque, saltou de uma janela, ficando com sequelas que a deixaram paralisada aos 21. A partir de então, o seu leito de dor tornou-se um altar, onde ofereceu a sua vida como vítima de amor pela conversão dos pecadores e pela paz no mundo.</p><h4>Alimentada pela Eucaristia</h4><p>A vida de Alexandrina foi marcada por fenómenos místicos impressionantes. Durante quatro anos, todas as sextas-feiras, reviveu fisicamente e espiritualmente a Paixão de Cristo. O mais notável, no entanto, foi o facto de, nos últimos treze anos da sua vida, não ter tomado qualquer alimento ou bebida, alimentando-se exclusivamente da Sagrada Eucaristia. Este milagre, rigorosamente estudado por médicos, é um testemunho eloquente do poder da Eucaristia como verdadeiro "Pão da Vida".</p><h4>"Amar, Sofrer, Reparar"</h4><p>O seu lema era "amar, sofrer, reparar". Viveu cada momento de seu intenso sofrimento em união com Jesus, oferecendo-se como uma hóstia viva. O seu diretor espiritual, um padre jesuíta, documentou as suas palavras e experiências, que revelam uma profunda união com Deus. Beatificada em 2004 pelo Papa São João Paulo II, a Beata Alexandrina de Balazar ensina-nos o valor redentor do sofrimento e a centralidade da Eucaristia na vida cristã.</p><p class="mt-4"><b>Oração:</b> Ó Jesus, que na Beata Alexandrina de Balazar nos destes um testemunho do poder da Eucaristia e do valor do sofrimento unido a Vós, concedei-nos a graça de amar-Vos sobre todas as coisas e de nos oferecermos por amor à salvação do mundo.</p><p class="mt-2 italic">Beata Alexandrina de Balazar, rogai por nós.</p>`
     }]
   },
@@ -3742,7 +3788,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Calisto I',
-      imageUrl: '/images/santos/ext_46c975ce6c95.png',
+      imageUrl: 'https://i.postimg.cc/NF9xn60S/image.png',
       story: `<h4>Da Escravidão ao Papado</h4><p>A vida de Calisto, antes de se tornar Papa, é um testemunho notável da misericórdia de Deus. Nascido escravo no final do século II, esteve envolvido em problemas financeiros que o levaram à prisão e ao trabalho forçado nas minas da Sardenha. Libertado graças à intercessão da amante do imperador Cómodo, foi acolhido pelo Papa Vítor I e, mais tarde, pelo Papa Zeferino, que, reconhecendo as suas qualidades, o nomeou seu principal conselheiro e administrador dos bens da Igreja, incluindo o cemitério na Via Ápia que hoje leva o seu nome.</p><h4>O Papa da Misericórdia</h4><p>Eleito Papa em 217, São Calisto I enfrentou forte oposição de um grupo rigorista liderado pelo teólogo Hipólito (que se tornou o primeiro antipapa da história). A principal controvérsia girava em torno da reconciliação dos pecadores. Calisto, defendendo a prática da Igreja, ensinava que mesmo os pecados mais graves, como o adultério e o homicídio, poderiam ser perdoados após uma penitência adequada. Ele mostrou a face de uma Igreja que é mãe e não carrasca, que acolhe os pecadores arrependidos com a mesma misericórdia do Pai do filho pródigo.</p><h4>Mártir da Fé</h4><p>O seu pontificado foi marcado por esta luta em defesa da misericórdia de Deus e da autoridade da Igreja. Governou com sabedoria e compaixão num período de relativa paz para os cristãos, but acabou por ser martirizado por volta do ano 222, durante uma revolta popular anticristã em Roma. O seu legado é um lembrete poderoso de que a Igreja é, por essência, um lugar de perdão e reconciliação, e que o poder das chaves, entregue a Pedro, inclui o poder de desligar as correntes do pecado.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que no Papa São Calisto I nos mostrastes um pastor cheio de misericórdia, dai à vossa Igreja a graça de acolher sempre os pecadores e de ser um sinal do vosso perdão incondicional.</p><p class="mt-2 italic">São Calisto I, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -3752,7 +3798,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Teresa de Jesus',
-      imageUrl: '/images/santos/ext_03b70ebe932d.jpg',
+      imageUrl: 'https://i.postimg.cc/ht19wsyQ/32654687eb30f846f1f2e9e3edb6f4af.jpg',
       story: `<h4>A Reforma do Carmelo</h4><p>Teresa de Cepeda y Ahumada, nascida em Ávila, Espanha, em 1515, é uma das figuras mais extraordinárias da história da Igreja. Após uma vida religiosa inicialmente morna e superficial, uma profunda experiência de conversão aos 39 anos transformou-a numa gigante espiritual. Inquieta com o relaxamento da vida nos conventos de sua época, sentiu o chamado de Deus para reformar a Ordem do Carmo, fundando, junto com São João da Cruz, os Carmelitas Descalços, que buscavam um retorno à oração contemplativa e à pobreza radical do Evangelho.</p><h4>Mestra da Oração</h4><p>Dotada de um carisma único e de uma personalidade vibrante, Teresa é, acima de tudo, uma mestra da vida de oração. Suas obras, como "O Livro da Vida", "Caminho de Perfeição" e, especialmente, "O Castelo Interior", são guias práticos e profundos para a jornada da alma em direção à união com Deus. Sua famosa definição de oração como "um trato de amizade, estando muitas vezes a sós com Quem sabemos que nos ama" democratizou a mística, mostrando que a intimidade com Deus é acessível a todos que a buscam com um coração sincero.</p><h4>Doutora da Igreja</h4><p>Apesar de ser mulher numa época dominada por homens e de não ter estudos formais em teologia, a profundidade e a solidez de sua doutrina espiritual levaram a Igreja a proclamá-la Doutora em 1970, a primeira mulher a receber tal título. A sua vida, marcada por êxtases místicos, fundações incansáveis e uma humanidade contagiante, continua a inspirar-nos a buscar a santidade com "determinada determinação", sem nunca perder a alegria e o bom humor. Sua famosa máxima, "Só Deus basta", resume a essência de sua espiritualidade.</p><p class="mt-4"><b>Oração:</b> Nada te perturbe, nada te espante. Tudo passa, Deus não muda. A paciência tudo alcança. Quem a Deus tem, nada lhe falta. Só Deus basta.</p><p class="mt-2 italic">Santa Teresa de Ávila, rogai por nós.</p>`
     }]
   },
@@ -3762,12 +3808,12 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Margarida M. Alacoque',
-        imageUrl: '/images/santos/ext_88e9c59fd1e4.jpg',
+        imageUrl: 'https://i.postimg.cc/J7QHR03S/66339fa28370276f90d041991767bebd.jpg',
         story: `<h4>Uma Vida de Devoção</h4><p>Nascida em 1647, na França, Margarida Maria Alacoque demonstrou desde cedo um profundo amor pela Eucaristia e uma inclinação para a vida religiosa. Superando a oposição da família, entrou para o mosteiro da Visitação de Paray-le-Monial. Sua vida no convento foi marcada por uma intensa busca de união com Cristo, mas também por incompreensões e sofrimentos, que a prepararam para a extraordinária missão que Deus lhe confiaria.</p><h4>As Aparições do Sagrado Coração</h4><p>Entre 1673 e 1675, Jesus apareceu a Santa Margarida, mostrando-lhe o Seu Sagrado Coração, "ardendo em chamas de amor" e "cercado por uma coroa de espinhos". Cristo lamentou-se da ingratidão e da frieza com que o Seu amor era retribuído pelos homens e pediu a Margarida que se tornasse a mensageira desta devoção. Confiou-lhe as "Doze Promessas" para aqueles que honrassem o Seu Coração, pediu a instituição da Festa do Sagrado Coração e a prática da Comunhão reparadora nas primeiras sextas-feiras do mês.</p><h4>Legado de Amor e Reparação</h4><p>A missão de Santa Margarida foi árdua. Enfrentou a desconfiança de sua comunidade e a dúvida de teólogos. No entanto, com a ajuda de seu diretor espiritual, o jesuíta São Cláudio de la Colombière, a devoção ao Sagrado Coração de Jesus começou a difundir-se. Seu legado é um convite perene a contemplar o Coração de Cristo, fonte de todo o bem e símbolo do amor infinito e misericordioso de Deus, e a responder a esse amor com a nossa própria vida, em espírito de adoração e reparação.</p><p class="mt-4"><b>Oração:</b> Ó Sagrado Coração de Jesus, que manifestastes a Santa Margarida Maria o desejo de reinar sobre as famílias cristãs, nós vos escolhemos hoje como Rei e Senhor de nossa família.</p><p class="mt-2 italic">S. Margarida Maria Alacoque, rogai por nós.</p>`
       },
       {
         name: 'S. Edwiges',
-        imageUrl: '/images/santos/ext_265c3e81fbc7.jpg',
+        imageUrl: 'https://i.postimg.cc/pTPYrzkQ/formacao-1600x1200-novena-sta-edwigens.jpg',
         story: `<h4>A Princesa dos Pobres</h4><p>Edwiges, nascida em 1174 na nobreza bávara, tornou-se duquesa da Silésia (atual Polónia) pelo seu casamento com Henrique I. Em vez de se deixar levar pelo luxo da corte, usou a sua posição e riqueza para servir a Cristo nos mais necessitados. A sua compaixão era imensa: visitava os doentes, consolava os aflitos e construiu hospitais e mosteiros. O seu coração era especialmente sensível ao drama dos endividados, que eram presos, deixando as suas famílias desamparadas.</p><h4>Libertadora dos Cativos</h4><p>Com grande generosidade, Santa Edwiges usava o seu próprio dinheiro para pagar as dívidas dos prisioneiros, devolvendo-lhes a liberdade e a dignidade. Por este motivo, tornou-se a padroeira dos pobres e endividados. A sua caridade não era apenas material; ela procurava também o bem espiritual de todos, ensinando o catecismo e promovendo a paz. Mesmo na dor da perda do marido e de quase todos os filhos, a sua fé permaneceu inabalável.</p><h4>Refúgio na Vida Monástica</h4><p>Após a morte do marido, Edwiges retirou-se para o mosteiro de Trébnitz, que ela própria havia fundado, vivendo como uma simples monja em oração e penitência até à sua morte em 1243. A sua vida é um testemunho luminoso de que a verdadeira nobreza não está nos títulos ou nas riquezas, mas no serviço humilde e na caridade para com os irmãos, vendo em cada um deles o rosto de Cristo.</p><p class="mt-4"><b>Oração:</b> Ó Santa Edwiges, vós que na terra fostes o amparo dos pobres, o socorro dos desvalidos e o refúgio dos endividados, no céu, onde gozais o eterno prêmio da caridade que praticastes, confiante vo-lo peço: sede a minha advogada.</p><p class="mt-2 italic">S. Edwiges, rogai por nós.</p>`
       }
     ]
@@ -3777,7 +3823,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Inácio de Antioquia',
-      imageUrl: '/images/santos/ext_13620a8dd82d.png',
+      imageUrl: 'https://i.postimg.cc/cvWXNVVK/image.png',
       story: `<h4>Discípulo dos Apóstolos</h4><p>Santo Inácio, também chamado de Teóforo ("portador de Deus"), foi uma figura proeminente da Igreja primitiva. Viveu no final do primeiro e início do segundo século, tendo sido o terceiro bispo de Antioquia, sucedendo a Evódio, que por sua vez sucedeu ao próprio Apóstolo Pedro. A tradição diz que ele conheceu pessoalmente os Apóstolos Pedro e João, o que confere aos seus escritos uma autoridade e uma proximidade únicas com a era apostólica.</p><h4>As Sete Cartas</h4><p>Preso durante a perseguição do imperador Trajano, Inácio foi condenado a ser devorado por feras em Roma. Durante a sua longa e penosa viagem para o martírio, escreveu sete cartas a várias Igrejas da Ásia Menor e ao seu amigo São Policarpo. Estas cartas são um tesouro inestimável, oferecendo um vislumbre da teologia, da liturgia e da estrutura da Igreja primitiva. Nelas, Inácio enfatiza a importância da unidade em torno do bispo, a centralidade da Eucaristia como "remédio da imortalidade" e a divindade de Cristo.</p><h4>"Trigo de Deus"</h4><p>O mais impressionante em suas cartas é o seu ardente desejo pelo martírio. Ele não via a morte como uma tragédia, mas como o momento supremo de sua união com Cristo. Suplicou aos cristãos de Roma que não tentassem impedir o seu martírio, para que ele pudesse "imitar a paixão do meu Deus". Sua famosa frase "Sou trigo de Deus, e serei moído pelos dentes das feras, para me apresentar como pão puro de Cristo" revela uma alma completamente apaixonada e configurada com o seu Senhor crucificado.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que iluminastes a Vossa Igreja com as cartas e o martírio de Santo Inácio de Antioquia, dai-nos a graça de amar a unidade da Igreja e de desejar ardentemente a união convosco.</p><p class="mt-2 italic">S. Inácio de Antioquia, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -3787,7 +3833,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Lucas, Evangelista',
-      imageUrl: '/images/santos/ext_1c0231c2da8b.png',
+      imageUrl: 'https://i.postimg.cc/LXry2CGX/image.png',
       story: `<h4>O Médico Amado</h4><p>São Lucas, o autor do terceiro Evangelho e dos Atos dos Apóstolos, é uma figura única entre os escritores sagrados. De origem grega e pagã, era médico de profissão, o que se reflete na precisão de suas descrições e no seu interesse pelos doentes. Não conheceu Jesus pessoalmente, mas tornou-se um discípulo fiel e companheiro de viagem de São Paulo, que o chama de "o médico amado" (Col 4,14). Lucas representa a universalidade do Evangelho, aberto a todos os povos.</p><h4>O Evangelho da Misericórdia</h4><p>O Evangelho de Lucas é frequentemente chamado de "Evangelho da Misericórdia". É nele que encontramos algumas das parábolas mais amadas sobre o perdão e a compaixão de Deus, como as do Bom Samaritano, do Filho Pródigo e do Fariseu e do Publicano. Lucas mostra um carinho especial pelos pobres, pelos pecadores, pelas mulheres e por todos os que eram marginalizados na sociedade. O seu Evangelho é uma ode à ternura de um Deus que veio buscar e salvar o que estava perdido.</p><h4>O Historiador do Espírito Santo</h4><p>Nos Atos dos Apóstolos, Lucas continua a sua narrativa, descrevendo o nascimento e a expansão da Igreja primitiva. É por isso que os Atos são por vezes chamados "o Evangelho do Espírito Santo", pois mostram como o Paráclito guiou e fortaleceu os Apóstolos em sua missão. A tradição também atribui a São Lucas a pintura do primeiro ícone de N.S., fazendo dele o padroeiro dos artistas e dos médicos. O seu legado é um convite a sermos, como ele, testemunhas da misericórdia de Deus até os confins da terra.</p><p class="mt-4"><b>Oração:</b> Ó São Lucas, que com o teu Evangelho nos revelastes o rosto misericordioso de Jesus e o carinho de Sua Mãe, alcançai-nos a graça de sermos, como vós, médicos dos corpos e das almas.</p><p class="mt-2 italic">S. Lucas, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -3797,7 +3843,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Pedro de Alcântara',
-      imageUrl: '/images/santos/ext_2a5fc2a2fdc5.png',
+      imageUrl: 'https://i.postimg.cc/LnDZnwJ2/image.png',
       story: `<h4>O Reformador Franciscano</h4><p>Nascido em 1499 em Alcântara, Espanha, São Pedro foi uma das figuras centrais da reforma católica no século XVI. Entrou para a Ordem Franciscana muito jovem e rapidamente se destacou pela sua inteligência e, acima de tudo, pela sua busca radical da santidade através de uma vida de oração e penitência extraordinárias. Inquieto com o relaxamento da regra em muitos conventos, dedicou a sua vida à reforma da Ordem, fundando os Franciscanos Descalços (ou Alcantarinos), que viviam a pobreza e a austeridade com o máximo rigor.</p><h4>Místico e Penitente</h4><p>A vida de São Pedro de Alcântara foi marcada por fenómenos místicos impressionantes, como levitações, êxtases e o dom da profecia. No entanto, estes dons eram o fruto de uma vida de mortificação extrema. Dormia apenas uma hora e meia por noite, sentado, e passava grande parte do seu tempo em oração. O seu corpo, desgastado pelos jejuns e penitências, era um testemunho vivo de que "só se chega ao paraíso pela senda da tribulação".</p><h4>Diretor de Santos</h4><p>Apesar de sua vida austera, Pedro de Alcântara era um diretor espiritual sábio e procurado. A sua amizade e o seu conselho foram fundamentais para Santa Teresa de Ávila. Foi ele quem, reconhecendo a origem divina das experiências místicas de Teresa, a encorajou e a apoiou na difícil tarefa de reformar o Carmelo. A sua vida ensina-nos que a verdadeira reforma da Igreja começa sempre pela conversão pessoal e por uma profunda vida de oração.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que fizestes de São Pedro de Alcântara um mestre de oração e um modelo de penitência, concedei-nos, por sua intercessão, a graça de dominar o nosso corpo e de nos dedicarmos inteiramente a Vós.</p><p class="mt-2 italic">S. Pedro de Alcântara, rogai por nós.</p>`
     }]
   },
@@ -3806,7 +3852,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Madalena de Nagasaki',
-      imageUrl: '/images/santos/ext_691c37288c6e.png',
+      imageUrl: 'https://i.postimg.cc/XvBd4jWG/image.png',
       story: `<h4>A Flor do Japão</h4><p>Santa Madalena nasceu por volta de 1611 em Nagasaki, Japão, numa família nobre e profundamente cristã. Desde cedo, viveu num ambiente de perseguição feroz contra os católicos. Os seus próprios pais foram martirizados por causa da fé. Em vez de a intimidar, o exemplo deles fortaleceu a sua determinação. Consagrou a sua virgindade a Deus e tornou-se terciária agostiniana e catequista, dedicando a sua vida a ajudar os missionários e a fortalecer a fé dos seus compatriotas.</p><h4>Coragem na Perseguição</h4><p>Num tempo em que ser cristão era um crime punido com a morte, Madalena movia-se clandestinamente, levando consolo espiritual e ajuda material às famílias cristãs. Quando os missionários agostinianos com quem trabalhava foram presos e martirizados, ela não fugiu. Pelo contrário, vestindo o seu hábito de terciária, apresentou-se voluntariamente ao tribunal, declarando-se cristã e pronta para morrer por Cristo.</p><h4>O Martírio da "Fossa"</h4><p>O seu martírio foi particularmente cruel. Foi submetida à tortura da "fossa", sendo pendurada de cabeça para baixo sobre um poço cheio de imundícies, com o corpo firmemente amarrado para retardar a morte. Durante treze dias, ela resistiu, cantando hinos e rezando. A sua extraordinária resistência e serenidade no meio de tal agonia impressionaram os seus carrascos. Finalmente, para acabar com o seu sofrimento, afogaram-na. O seu testemunho é um farol de coragem e fidelidade para a Igreja no Japão e em todo o mundo.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que destes a Santa Madalena de Nagasaki a força para testemunhar o Evangelho até ao derramamento do seu sangue, concedei-nos, por sua intercessão, uma fé corajosa que não tema as perseguições do mundo.</p><p class="mt-2 italic">S. Madalena de Nagasaki, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -3816,7 +3862,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Úrsula',
-      imageUrl: '/images/santos/ext_ada6e615d18f.png',
+      imageUrl: 'https://i.postimg.cc/52C2t6H2/image.png',
       story: `<h4>A Lenda da Princesa Bretã</h4><p>A história de Santa Úrsula e das suas companheiras é uma das lendas mais famosas da Idade Média. Embora os detalhes históricos sejam difíceis de comprovar, a tradição fala de Úrsula, uma piedosa princesa da Bretanha (atual Grã-Bretanha), que foi prometida em casamento a um príncipe pagão. Para adiar o casamento e preservar a sua virgindade consagrada a Deus, ela pediu um período de três anos e onze navios para fazer uma peregrinação a Roma com onze mil virgens companheiras.</p><h4>A Peregrinação e o Martírio</h4><p>Após visitarem Roma, onde foram recebidas pelo Papa, Úrsula e as suas companheiras regressaram pelo rio Reno. Ao chegarem a Colónia, na Alemanha, encontraram a cidade cercada pelos Hunos, um povo bárbaro liderado por Átila. Os Hunos, enfurecidos pela recusa das jovens em ceder aos seus desejos e em renunciar à sua fé cristã, massacraram todo o grupo. Santa Úrsula, pela sua beleza, foi poupada para ser esposa de Átila, mas ao recusar firmemente, foi morta com uma flecha.</p><h4>Símbolo de Pureza e Coragem</h4><p>Apesar da incerteza sobre os números e os detalhes exatos, a base histórica do martírio de um grupo de virgens em Colónia é amplamente aceite. Uma antiga inscription numa igreja da cidade atesta este facto. Independentemente dos pormenores lendários, a história de Santa Úrsula tornou-se um poderoso símbolo da pureza, da coragem e da firmeza na fé. A sua história inspirou a fundação da Ordem das Ursulinas, uma congregação religiosa dedicada à educação das jovens.</p><p class="mt-4"><b>Oração:</b> Senhor, que destes a Santa Úrsula e às suas companheiras a coragem de preferir a morte a trair a sua fé e a sua pureza, concedei-nos, por sua intercessão, a graça de vivermos sempre fiéis a Vós.</p><p class="mt-2 italic">S. Úrsula, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -3826,7 +3872,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. João Paulo II',
-      imageUrl: '/images/santos/ext_bc476bee33ba.png',
+      imageUrl: 'https://i.postimg.cc/bsw1Hqcq/image.png',
       story: `<h4>O Papa que Veio de Longe</h4><p>Karol Wojtyła nasceu em Wadowice, Polónia, em 1920. A sua juventude foi marcada pela perda precoce da mãe e do irmão, e pela brutalidade da ocupação nazi, seguida pelo regime comunista. Estas experiências forjaram nele uma profunda sensibilidade para com o sofrimento humano e uma inabalável convicção na dignidade da pessoa. Foi operário, ator e poeta antes de entrar no seminário clandestino. Ordenado sacerdote e depois bispo, destacou-se pela sua inteligência, coragem e proximidade com o povo.</p><h4>Um Pontificado Extraordinário</h4><p>Eleito Papa em 1978, foi o primeiro Papa não italiano em mais de 450 anos. O seu pontificado de quase 27 anos foi um dos mais longos e influentes da história. Com uma energia incansável, realizou 104 viagens apostólicas, visitando 129 países e levando a mensagem do Evangelho a todos os cantos do mundo. A sua famosa exortação inicial, "Não tenhais medo! Abri, ou melhor, escancarai as portas a Cristo!", tornou-se o lema de seu pontificado, inspirando uma nova geração de católicos.</p><h4>Defensor da Vida e da Família</h4><p>São João Paulo II deixou um imenso legado doutrinal, incluindo 14 encíclicas, a promulgação do Catecismo da Igreja Católica e a criação da Jornada Mundial da Juventude. Foi um defensor incansável da "cultura da vida" contra a "cultura da morte", e a sua "Teologia do Corpo" oferece uma visão profunda e bela do amor humano, do casamento e da família. Nos seus últimos anos, o seu testemunho de sofrimento, vivido com fé e dignidade, tornou-se a sua última e mais poderosa encíclica.</p><p class="mt-4"><b>Oração:</b> Ó São João Paulo II, que desde a janela do Céu continuas a interceder por nós, abençoa a Igreja, os jovens e as famílias. Ajuda-nos a não ter medo de sermos santos e a abrir os nossos corações a Cristo.</p><p class="mt-2 italic">S. João Paulo II, rogai por nós.</p>`
     }]
   },
@@ -3835,7 +3881,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. João de Capistrano',
-      imageUrl: '/images/santos/ext_688d3b483c60.png',
+      imageUrl: 'https://i.postimg.cc/wxrzs9YF/image.png',
       story: `<h4>De Governador a Frade</h4><p>João, nascido em Capistrano, Itália, em 1386, teve uma carreira promissora como jurista e governador. No entanto, uma experiência de injustiça e prisão durante uma guerra levou-o a uma profunda conversão. Abandonou a sua carreira, a sua jovem esposa e os seus bens, e ingressou na Ordem Franciscana, onde se tornou discípulo do grande pregador São Bernardino de Siena. A sua vida mudou radicalmente, passando da busca de honras mundanas para a pregação incansável do Evangelho.</p><h4>O Pregador da Europa</h4><p>São João de Capistrano tornou-se um dos pregadores mais famosos do seu tempo. Percorreu a pé grande parte da Europa, pregando a multidões e promovendo a paz e a reforma dos costumes. A sua pregação era fervorosa, centrada no Santo Nome de Jesus, e era acompanhada por numerosos milagres. Foi também um reformador dentro da Ordem Franciscana, defendendo um regresso a uma observância mais estrita da regra de São Francisco.</p><h4>O "Santo Soldado"</h4><p>A sua missão mais famosa ocorreu em 1456. A cristandade estava ameaçada pelo avanço do Império Otomano, que cercava a cidade de Belgrado. O Papa Calisto III encarregou João de Capistrano de pregar uma cruzada. Embora já tivesse 70 anos, ele percorreu a Europa e reuniu um exército de camponeses e artesãos. Na batalha decisiva, empunhando um estandarte com a cruz, ele liderou as tropas, infundindo-lhes uma coragem extraordinária que levou a uma vitória milagrosa. Morreu pouco depois, vítima da peste, mas o seu legado como defensor da fé perdura.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que suscitastes São João de Capistrano para confortar o vosso povo na tribulação, concedei à vossa Igreja a paz que tanto deseja e a nós a graça de vencer sempre os inimigos da nossa alma.</p><p class="mt-2 italic">S. João de Capistrano, rogai por nós.</p>`
     }]
   },
@@ -3844,7 +3890,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Antônio Maria Claret',
-      imageUrl: '/images/santos/ext_8c85fb50aad8.png',
+      imageUrl: 'https://i.postimg.cc/KzNyvp6y/image.png',
       story: `<h4>De Tecelão a Missionário</h4><p>Antônio Maria Claret nasceu em 1807, em Sallent, Espanha, numa família de tecelões. Embora tenha trabalhado na fábrica da família, o seu coração ardia pelo desejo de ser sacerdote. Após a sua ordenação, sentiu um forte chamado para a vida missionária. O seu zelo era tão grande que percorreu a pé grande parte da Catalunha, pregando missões populares que atraíam multidões e produziam inúmeras conversões. A sua pregação era simples, direta e centrada no amor a Jesus e a Maria.</p><h4>Fundador e Arcebispo</h4><p>Para dar continuidade à sua obra missionária, em 1849 fundou a Congregação dos Missionários Filhos do Imaculado Coração de Maria, hoje conhecidos como Claretianos. Pouco depois, para sua surpresa, foi nomeado Arcebispo de Santiago de Cuba. Nesta ilha, encontrou uma situação de grande decadência moral e religiosa. Com uma energia incansável, reformou o clero, promoveu a educação, lutou pelos direitos dos pobres e defendeu os escravos, o que lhe valeu vários atentados contra a sua vida.</p><h4>Apóstolo da Imprensa</h4><p>Santo Antônio Maria Claret foi um apóstolo moderno, que compreendeu o poder dos meios de comunicação. Fundou editoras, bibliotecas populares e escreveu ou editou centenas de livros e folhetos religiosos para difundir a boa doutrina. De regresso a Espanha, tornou-se confessor da Rainha Isabel II. Viveu os seus últimos anos no exílio, em França, continuando a sua obra de oração e escrita até à sua morte em 1870. O seu legado é um exemplo de zelo apostólico e de criatividade na evangelização.</p><p class="mt-4"><b>Oração:</b> Ó Santo Antônio Maria Claret, que durante a vossa vida na terra tanto vos consolastes com o nome de Maria, fazei que eu, vosso devoto, experimente a doçura deste nome e o poder da sua intercessão.</p><p class="mt-2 italic">S. Antônio Maria Claret, rogai por nós.</p>`
     }]
   },
@@ -3853,7 +3899,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Antônio de Sant\'Ana Galvão',
-      imageUrl: '/images/santos/ext_5f5b40cde340.png',
+      imageUrl: 'https://i.postimg.cc/sBYBCLdn/image.png',
       story: `<h4>O Primeiro Santo Brasileiro</h4><p>Antônio de Sant'Ana Galvão nasceu em Guaratinguetá, São Paulo, em 1739. De família profundamente cristã, renunciou a uma promissora carreira para se tornar frade franciscano. Conhecido pela sua profunda humildade, caridade incansável e uma intensa vida de oração, Frei Galvão tornou-se uma figura amada e respeitada. Dedicou-se ao serviço dos doentes e dos pobres, e foi um conselheiro espiritual procurado por muitos.</p><h4>O Mosteiro da Luz</h4><p>Um dos seus maiores legados é a fundação do Mosteiro da Luz, em São Paulo, uma obra que iniciou em obediência a uma visão de uma religiosa, Irmã Helena. Superando inúmeras dificuldades e objeções, Frei Galvão dedicou-se de corpo e alma à construção do mosteiro, que se tornou um importante centro de vida espiritual. Ele próprio desenhou a planta do edifício e trabalhou como mestre-de-obras e pedreiro, mostrando que a fé se manifesta em obras concretas.</p><h4>As Pílulas de Frei Galvão</h4><p>Frei Galvão é especialmente conhecido pelas suas famosas "pílulas". Trata-se de pequenos pedaços de papel de arroz onde está escrita uma oração à Virgem Maria: "Depois do parto, ó Virgem, permanecestes intacta: Mãe de Deus, intercedei por nós". Distribuídas com fé, estas pílulas estão associadas a inúmeras curas e graças, especialmente em partos difíceis. Canonizado em 2007 pelo Papa Bento XVI em solo brasileiro, São Frei Galvão é um sinal da santidade que floresce na nossa terra.</p><p class="mt-4"><b>Oração:</b> Ó Santo Frei Galvão, que, movido por ardente caridade, não hesitastes em acolher e cuidar dos doentes e aflitos, intercedei por nós junto de Deus e alcançai-nos a graça de que tanto necessitamos.</p><p class="mt-2 italic">S. Antônio de Sant'Ana Galvão, rogai por nós.</p>`
     }]
   },
@@ -3863,7 +3909,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Evaristo',
-        imageUrl: '/images/santos/ext_aef76b9d7b85.png',
+        imageUrl: 'https://i.postimg.cc/DZmc88Dv/image.png',
         story: `<h4>O Quinto Papa</h4><p>Santo Evaristo foi o quinto Papa da Igreja Católica, sucedendo a São Clemente I por volta do ano 99. O seu pontificado decorreu durante o reinado do imperador Trajano, um período de perseguições esporádicas mas violentas contra os cristãos. As informações sobre a sua vida são escassas, como acontece com muitos dos primeiros Papas, but a tradição descreve-o como um pastor zeloso que governou a Igreja com sabedoria e coragem.</p><h4>Organizador da Igreja de Roma</h4><p>Embora não existam provas documentais definitivas, atribui-se a Santo Evaristo a organização da Igreja de Roma. Diz-se que ele dividiu a cidade em "títulos" (as futuras paróquias) e atribuiu a cada um deles um presbítero. Esta medida foi fundamental para a pastoral e a administração dos sacramentos numa comunidade cristã em rápido crescimento. Ele também terá instituído um grupo de sete diáconos para ajudar o Papa no seu ministério.</p><h4>Testemunho e Martírio</h4><p>A tradição afirma que Santo Evaristo coroou o seu pontificado com o martírio por volta do ano 107. Embora os pormenores do seu martírio sejam desconhecidos, a sua disposição para dar a vida por Cristo é um testemunho poderoso da fé que animava a Igreja primitiva. O seu nome está inscrito no Cânon Romano da Missa, um sinal da veneração que a Igreja sempre lhe dedicou. A sua vida recorda-nos a importância da estrutura e da organização para o bem da missão da Igreja.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que edificastes a Vossa Igreja sobre a rocha de Pedro e a guiastes pelos seus sucessores, concedei-nos, pela intercessão do Papa Santo Evaristo, a graça de permanecermos sempre fiéis à Sé de Roma.</p><p class="mt-2 italic">S. Evaristo, rogai por nós.</p>`,
         isMartyr: true
       }
@@ -3874,7 +3920,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Gonçalo de Lagos',
-      imageUrl: '/images/santos/ext_95a039a283fa.png',
+      imageUrl: 'https://i.postimg.cc/RZ3sWnzC/image.png',
       story: `<h4>O Bom Frade Agostiniano</h4><p>Gonçalo, nascido em Lagos, Portugal, por volta de 1360, foi uma figura luminosa da vida religiosa portuguesa. Desde jovem, demonstrou uma grande piedade e um desejo de se dedicar a Deus. Entrou para a Ordem dos Eremitas de Santo Agostinho, onde se destacou pela sua inteligência, pela sua humildade e, sobretudo, pelo seu amor à oração e à comunidade. Foi um exemplo vivo do ideal agostiniano de "uma só alma e um só coração orientados para Deus".</p><h4>Pregador e Taumaturgo</h4><p>São Gonçalo tornou-se um pregador famoso, cuja palabra simples e ungida tocava os corações. Foi também prior de vários conventos, incluindo o de Lisboa. A sua vida foi marcada por numerosos milagres, que atraíam a ele multidões em busca de cura e consolo. A sua fama de santidade espalhou-se por todo o país, e o povo recorria a ele com grande confiança. Ele, no entanto, mantinha-se sempre humilde, atribuindo tudo à graça de Deus.</p><h4>Devoção ao Santíssimo Sacramento</h4><p>Um dos traços mais marcantes da sua espiritualidade era a sua profunda devoção à Eucaristia. Passava longas horas em adoração diante do Santíssimo Sacramento, de onde tirava a força para o seu apostolado. Faleceu em Torres Vedras em 1422. O seu culto foi imediatamente aprovado pela aclamação popular e, mais tarde, confirmado pela Igreja. São Gonçalo de Lagos é um modelo de vida religiosa, que une a contemplação e a ação, a oração e o serviço aos irmãos.</p><p class="mt-4"><b>Oração:</b> Ó São Gonçalo de Lagos, que encontrastes na Eucaristia a fonte da vossa força e do vosso amor, ensinai-nos a adorar Jesus Sacramentado com a mesma fé e devoção, para que Ele seja o centro da nossa vida.</p><p class="mt-2 italic">S. Gonçalo de Lagos, rogai por nós.</p>`
     }]
   },
@@ -3883,7 +3929,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Simão & S. Judas',
-      imageUrl: '/images/santos/ext_6b5ca08a7991.png',
+      imageUrl: 'https://i.postimg.cc/9F3ZdxSS/image.png',
       story: `<h4>Os Apóstolos "Esquecidos"</h4><p>A Igreja celebra hoje, na mesma festa, dois dos doze Apóstolos de Jesus: São Simão e São Judas Tadeu. São talvez dos apóstolos menos conhecidos. Simão é chamado de "o Zelote" ou "o Cananeu" nos Evangelhos, para o distinguir de Simão Pedro. Este apelido sugere que ele poderia ter pertencido ao partido nacionalista dos Zelotes antes de seguir Jesus. Judas, por sua vez, é chamado de "Tadeu" para o diferenciar de Judas Iscariotes, o traidor. É o autor de uma das cartas católicas do Novo Testamento.</p><h4>Missionários na Pérsia</h4><p>As informações sobre a vida missionária de Simão e Judas após o Pentecostes são incertas, mas uma forte e antiga tradição afirma que eles viajaram juntos para pregar o Evangelho na Mesopotâmia e na Pérsia (atual Irão). Ali, enfrentaram a resistência dos sacerdotes pagãos e converteram muitas pessoas à fé cristã. A sua pregação corajosa e os seus milagres atestavam o poder do nome de Jesus.</p><h4>Unidos no Martírio</h4><p>A mesma tradição relata que ambos foram martirizados juntos na cidade de Suanir, na Pérsia. A sua união na missão e no martírio é um belo testemunho da fraternidade apostólica. São Judas Tadeu é hoje universalmente venerado como o "santo das causas desesperadas e impossíveis", um poderoso intercessor para aqueles que enfrentam grandes dificuldades. A sua festa conjunta recorda-nos que a Igreja se funda sobre o testemunho dos Apóstolos, que deram a vida por Cristo.</p><p class="mt-4"><b>Oração:</b> Ó gloriosos Apóstolos São Simão e São Judas, que fostes chamados por Jesus para serdes colunas da Sua Igreja e testemunhas do Seu Evangelho, alcançai-nos a graça de uma fé viva e de um zelo ardente pela salvação das almas.</p><p class="mt-2 italic">Santos Simão e Judas, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -3893,7 +3939,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'Beata Chiara Luce',
-      imageUrl: '/images/santos/ext_4293f96a15e9.png',
+      imageUrl: 'https://i.postimg.cc/YSW99892/image.png',
       story: `<h4>Uma Vida Luminosa</h4><p>Chiara Badano, nascida em 1971 perto de Génova, Itália, foi uma jovem vibrante, cheia de vida, que gostava de desporto, de música e de estar com os amigos. Aos nove anos, encontrou no Movimento dos Focolares um ideal que deu um novo rumo à sua vida: colocar Jesus no centro de tudo. A sua alegria contagiante e o seu amor pelos outros, especialmente pelos mais "pequenos" e marginalizados, eram o reflexo de uma profunda união com Deus.</p><h4>O Encontro com a Dor</h4><p>Aos 17 anos, uma dor aguda no ombro durante um jogo de ténis revelou um osteossarcoma, um dos tipos mais graves de cancro ósseo. A notícia foi um choque, mas após um período de luta interior, Chiara aceitou a doença com uma maturidade espiritual surpreendente. A sua frase "Se tu o queres, Jesus, eu também o quero" tornou-se o seu lema. Recusou a morfina para poder oferecer os seus sofrimentos, consciente e unida a Jesus Abandonado na cruz.</p><h4>"Chiara Luce"</h4><p>A fundadora dos Focolares, Chiara Lubich, ao acompanhar a sua jornada, deu-lhe o nome de "Chiara Luce" (Clara Luz), because a sua vida irradiava a luz de Deus. O seu quarto de hospital tornou-se um lugar de encontro, um santuário onde ela evangelizava médicos, enfermeiros e amigos. Preparou a sua própria "festa de casamento" - o seu funeral - com alegria, escolhendo as músicas e o seu vestido de noiva. Faleceu em 1990, aos 18 anos, deixando um testemunho luminoso de como o sofrimento, vivido por amor, pode ser transformado numa fonte de vida e de alegria.</p><p class="mt-4"><b>Oração:</b> Ó Pai, fonte de todo o bem, que na Beata Chiara Luce nos destes um modelo de fé e de caridade, concedei-nos a graça de viver, como ela, cada momento da nossa vida como um dom do Vosso amor.</p><p class="mt-2 italic">Beata Chiara Luce, rogai por nós.</p>`
     }]
   },
@@ -3902,7 +3948,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Frumêncio',
-      imageUrl: '/images/santos/ext_a5460dcbe801.png',
+      imageUrl: 'https://i.postimg.cc/wvWT4r4c/image.png',
       story: `<h4>O Apóstolo da Etiópia</h4><p>A história de São Frumêncio é uma aventura de fé e Providência. Nascido em Tiro, na Fenícia (atual Líbano), no início do século IV, acompanhou o seu tio, um filósofo, numa viagem de exploração. O navio naufragou na costa da Etiópia, e quase toda a tripulação foi massacrada. Frumêncio e seu irmão Edésio foram os únicos sobreviventes, sendo levados como escravos para a corte do rei em Axum.</p><h4>De Escravo a Conselheiro</h4><p>Graças à sua inteligência e integridade, Frumêncio ganhou a confiança do rei, que o nomeou seu secretário e tesoureiro. Após a morte do rei, a rainha pediu-lhe que ficasse como tutor do jovem príncipe herdeiro. Durante este tempo, Frumêncio usou a sua influência para apoiar os comerciantes cristãos que viviam no país, ajudando-os a encontrar lugares para rezar e a praticar a sua fé livremente.</p><h4>O "Abuna" (Nosso Pai)</h4><p>Quando o príncipe atingiu a maioridade, Frumêncio e Edésio foram libertados. Edésio regressou a Tiro, mas Frumêncio viajou para Alexandria, no Egito, onde se encontrou com o grande Santo Atanásio. Contou-lhe a situação da Etiópia e pediu-lhe que enviasse um bispo e missionários. Santo Atanásio, reconhecendo a obra do Espírito Santo, respondeu: "Quem melhor do que tu para esta missão?". Ordenou Frumêncio como primeiro bispo da Etiópia. Frumêncio regressou, batizou o rei e evangelizou grande parte do país, sendo carinhosamente chamado de "Abuna" (Nosso Pai), título que os primazes da Igreja Etíope usam até hoje.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que por caminhos admiráveis levastes São Frumêncio a semear a semente do Evangelho na Etiópia, fazei de nós instrumentos dóceis da Vossa Providência para levar a luz de Cristo aonde quer que vamos.</p><p class="mt-2 italic">S. Frumêncio, rogai por nós.</p>`
     }]
   },
@@ -3911,7 +3957,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Outubro',
     saints: [{
       name: 'S. Afonso Rodrigues',
-      imageUrl: '/images/santos/ext_362c2c051785.png',
+      imageUrl: 'https://i.postimg.cc/KjMS7pdw/image.png',
       story: `<h4>Uma Vida de Recomeços</h4><p>Afonso Rodrigues, nascido em Segóvia, Espanha, em 1532, teve uma vida marcada por perdas e recomeços. Casou-se, teve filhos e geria um negócio de tecidos. No entanto, a morte prematura de sua esposa e de seus dois filhos, juntamente com o fracasso do seu negócio, mergulharam-no numa profunda crise. Em vez de se desesperar, Afonso viu nestes acontecimentos um chamado de Deus para uma vida de maior entrega.</p><h4>O Irmão Porteiro</h4><p>Aos 40 anos, decidiu entrar na Companhia de Jesus. Devido à sua idade e falta de estudos, foi admitido como irmão leigo. Após o noviciado, foi enviado para o colégio de Montesión, em Palma de Maiorca, onde passou os restantes 45 anos da sua vida como porteiro. A sua função era humilde e repetitiva: abrir e fechar a porta, receber recados, acolher visitantes. Mas Afonso transformou esta tarefa simples num caminho de santidade.</p><h4>Mestre de Vida Espiritual</h4><p>A portaria de Montesión tornou-se um centro de orientação espiritual. A sua humildade, obediência e, sobretudo, a sua profunda vida de oração e união com Deus, atraíam a ele estudantes, sacerdotes e leigos. Foi diretor espiritual de São Pedro Claver, a quem inspirou a ir em missão para a América. Santo Afonso Rodrigues ensina-nos que a santidade não depende da grandeza das tarefas que realizamos, mas do amor com que as fazemos.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que no humilde serviço de Santo Afonso Rodrigues nos mostrastes um caminho de santidade, concedei-nos a graça de Vos encontrar e de Vos servir nas tarefas mais simples do nosso dia-a-dia.</p><p class="mt-2 italic">S. Afonso Rodrigues, rogai por nós.</p>`
     }]
   },
@@ -3921,7 +3967,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'Solenidade de Todos os Santos',
-      imageUrl: '/images/santos/ext_aee048ee4c9d.jpg',
+      imageUrl: 'https://i.postimg.cc/j29jkK7b/download.jpg',
       story: `<h4>A Igreja Triunfante</h4><p>Nesta grande solenidade, a Igreja na terra (Igreja Militante) celebra com alegria a glória da Igreja no Céu (Igreja Triunfante). Comemoramos não apenas os santos e santas oficialmente canonizados, mas a "multidão imensa, que ninguém podia contar, de todas as nações, tribos, povos e línguas" (Ap 7,9) que já participam da visão beatífica de Deus. É uma festa de esperança, que nos recorda o nosso destino final e a nossa própria vocação universal à santidade.</p><h4>Comunhão dos Santos</h4><p>A festa de Todos os Santos é uma expressão poderosa do dogma da Comunhão dos Santos. Acreditamos que os santos no Céu não estão distantes de nós; pelo contrário, eles intercedem incessantemente por nós, seus irmãos e irmãs que ainda peregrinam na terra. Eles são nossos modelos, amigos e poderosos intercessores. Esta solenidade fortalece os laços que nos unem a toda a família de Deus, no Céu, no Purgatório e na terra, todos membros do mesmo Corpo Místico de Cristo.</p><h4>Um Chamado à Santidade</h4><p>As leituras desta festa, especialmente as Bem-Aventuranças (Mt 5,1-12), apresentam-nos o caminho para a santidade. Os santos não foram super-homens ou mulheres, mas pessoas de carne e osso, com suas lutas e fraquezas, que se deixaram transformar pela graça de Deus e viveram o Evangelho de forma radical. Celebrar Todos os Santos é, portanto, um convite a renovar o nosso desejo de sermos santos, a aspirar à pátria celeste e a viver já aqui na terra como cidadãos do Céu.</p><p class="mt-4"><b>Oração:</b> Deus eterno e todo-poderoso, que nos dais a alegria de celebrar numa só festa os méritos de Todos os Santos, concedei-nos, por sua intercessão, a abundância da vossa misericórdia que tanto esperamos.</p><p class="mt-2 italic">Todos os Santos e Santas de Deus, rogai por nós.</p>`
     }]
   },
@@ -3939,7 +3985,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. Martinho de Porres',
-      imageUrl: '/images/santos/ext_582b9455344d.png',
+      imageUrl: 'https://i.postimg.cc/Y0tMTg84/image.png',
       story: '<p>São Martinho de Porres, conhecido como o "santo da vassoura", é um poderoso exemplo de humildade e caridade. Nascido em Lima, Peru, em 1579, filho de um nobre espanhol e de uma ex-escrava panamenha, enfrentou desde cedo o preconceito por ser mulato. Ingressou na Ordem Dominicana como irmão leigo e dedicou sua vida aos serviços mais humildes do convento, como varrer, cozinhar e cuidar da enfermaria. Sua caridade não conhecia limites, estendendo-se a todos os pobres, doentes e até aos animais. Sua vida é um testemunho de que a santidade floresce no serviço humilde e no amor sem distinção.</p>'
     }]
   },
@@ -3966,7 +4012,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. Nuno de Santa Maria',
-      imageUrl: '/images/santos/ext_a96a5d887a29.png',
+      imageUrl: 'https://i.postimg.cc/cH1WsM9V/image.png',
       story: '<p>São Nuno Álvares Pereira, conhecido como o Santo Condestável, foi um herói nacional português do século XIV. Como comandante militar, liderou o exército português em vitórias decisivas que garantiram a independência de Portugal. Após a morte de sua esposa e o cumprimento de seus deveres para com a pátria, renunciou a todas as suas honras e riquezas e ingressou como irmão leigo na Ordem do Carmo, que ele mesmo havia fundado. Viveu o resto de seus dias em pobreza e oração, mostrando que a santidade pode ser alcançada tanto no campo de batalha quanto no silêncio do claustro.</p>'
     }]
   },
@@ -3975,7 +4021,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. Vilibrordo',
-      imageUrl: '/images/santos/ext_336e981089e0.png',
+      imageUrl: 'https://i.postimg.cc/qvBW6MX7/image.png',
       story: '<p>São Vilibrordo, conhecido como o "Apóstolo dos Frísios", foi um monge beneditino inglês que, no século VII, liderou uma missão evangelizadora na Frísia (atuais Holanda e Luxemburgo). Com o apoio do Papa e dos reis francos, ele trabalhou incansavelmente para levar a fé cristã a povos pagãos, enfrentando perigos e incompreensões. Foi consagrado bispo de Utrecht e fundou mosteiros que se tornaram centros de cultura e evangelização. Sua vida é um exemplo de zelo missionário e de inculturação da fé.</p>'
     }]
   },
@@ -3985,7 +4031,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'Sta. Isabel da Trindade',
-        imageUrl: '/images/santos/ext_2091d2c6253b.png',
+        imageUrl: 'https://i.postimg.cc/nzfk73bT/image.png',
         story: '<p>Isabel Catez, carmelita descalça de Dijon, França, viveu uma vida curta (1880-1906) mas de uma intensidade espiritual extraordinária. Sua missão foi descobrir o "segredo da felicidade": a presença da Santíssima Trindade habitando no mais íntimo de sua alma. Ela se via como "louvor de glória" da Trindade, oferecendo sua vida e seus sofrimentos em união com Cristo. Sua espiritualidade, profundamente teológica e acessível, convida-nos a tomar consciência desta presença divina em nós e a viver cada momento como um ato de amor e adoração.</p>'
       },
       {
@@ -4000,7 +4046,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'Dedicação da Basílica de Latrão',
-      imageUrl: '/images/santos/ext_ae6a56f7370c.png',
+      imageUrl: 'https://i.postimg.cc/43JW2rwd/image.png',
       story: '<p>A Basílica de São João de Latrão, em Roma, é a catedral do Papa e, por isso, é considerada a "mãe e cabeça de todas as igrejas do mundo". A festa de sua dedicação celebra não apenas o edifício material, mas o mistério da Igreja como Templo de Deus. Cada igreja é um sinal da Igreja universal, o Povo de Deus reunido em nome de Cristo. Ao celebrar a dedicação de uma igreja, somos convidados a recordar que nós mesmos, pelo Batismo, fomos transformados em templos vivos do Espírito Santo, chamados a ser pedras vivas na construção do Reino de Deus.</p>'
     }]
   },
@@ -4009,7 +4055,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. Leão Magno',
-      imageUrl: '/images/santos/ext_d7dd293ea3c7.png',
+      imageUrl: 'https://i.postimg.cc/NjYhYCpF/image.png',
       story: '<p>São Leão Magno, Papa no século V, foi um dos maiores defensores da fé católica. Em um tempo de grandes heresias cristológicas, ele defendeu com clareza e autoridade a doutrina das duas naturezas de Cristo, divina e humana, unidas numa só Pessoa. Seu famoso "Tomo a Flaviano" foi a base para a definição dogmática do Concílio de Calcedônia. Além de grande teólogo, foi também um pastor corajoso. Em 452, enfrentou Átila, o Huno, e conseguiu evitar que Roma fosse saqueada. É um modelo de Papa, que une a solidez da doutrina à coragem pastoral.</p>'
     }]
   },
@@ -4018,7 +4064,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. Martinho de Tours',
-      imageUrl: '/images/santos/ext_ddf6db8e8a14.jpg',
+      imageUrl: 'https://iili.io/Kpnr9DB.jpg',
       story: '<p>São Martinho de Tours é um dos santos mais populares da Europa. Nascido na Panônia (atual Hungria), era soldado romano. O episódio mais famoso de sua vida ocorreu when, ainda catecúmeno, encontrou um pobre a tremer de frio às portas da cidade de Amiens. Sem hesitar, cortou seu manto ao meio com a espada e deu metade ao pobre. Na noite seguinte, Cristo apareceu-lhe em sonho, vestido com a metade do manto que ele havia dado. Este evento marcou sua conversão. Deixou o exército, foi batizado e tornou-se monge e, mais tarde, bispo de Tours. Sua vida foi um exemplo de caridade e zelo evangelizador.</p>'
     }]
   },
@@ -4027,7 +4073,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. Josafá Kuncewicz',
-      imageUrl: '/images/santos/ext_5b4945aa61cb.png',
+      imageUrl: 'https://iili.io/KpzoCFV.png',
       story: '<p>São Josafá, arcebispo de Polotsk no século XVII, foi um ardente apóstolo da unidade dos cristãos. Viveu em uma época de grande divisão entre católicos e ortodoxos na Europa Oriental. Dedicou sua vida a promover a união da Igreja Ortodoxa com Roma, através do diálogo, da pregação e da reforma do clero. Seu zelo pela unidade, no entanto, atraiu o ódio dos que se opunham à união. Foi brutalmente assassinado por uma multidão enfurecida, tornando-se um mártir da unidade da Igreja. Seu sangue derramado é uma semente de esperança para o ecumenismo.</p>',
       isMartyr: true
     }]
@@ -4038,12 +4084,12 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Diogo de Alcalá',
-        imageUrl: '/images/santos/ext_b95b1696aeb9.png',
+        imageUrl: 'https://iili.io/KpuuHiX.png',
         story: '<p>São Diogo, irmão leigo franciscano do século XV, é um exemplo de santidade vivida na humildade e no serviço. Embora analfabeto, possuía uma sabedoria divina que atraía a ele muitas pessoas em busca de conselho. Sua vida foi marcada por uma caridade extraordinária para com os pobres e doentes. O "milagre das flores", em que os pães que levava escondido para os pobres se transformaram em flores, é um belo símbolo de sua caridade, que transformava o simples em extraordinário.</p>'
       },
       {
         name: 'S. Nicolau I, Papa',
-        imageUrl: '/images/santos/ext_b10b764e82ac.png',
+        imageUrl: 'https://iili.io/KpuYJ8g.png',
         story: '<p>São Nicolau I, conhecido como "o Grande", foi um dos Papas mais enérgicos e influentes da Idade Média. Em um tempo de grande instabilidade política, ele defendeu com firmeza a autoridade da Sé Apostólica contra as interferências dos imperadores e príncipes. Lutou contra a corrupção do clero e defendeu a santidade do matrimônio. Seu pontificado foi um marco na afirmação da independência e da missão universal da Igreja.</p>'
       }
     ]
@@ -4054,13 +4100,13 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Estêvão T. Cuénot e Mártires',
-        imageUrl: '/images/santos/ext_eae3ad68a7bd.png',
+        imageUrl: 'https://iili.io/KpAYnr7.png',
         story: '<p>A Igreja celebra hoje a memória de um grupo de mártires do Vietnã, liderados pelo bispo Santo Estêvão Teodoro Cuénot. Missionário francês das Missões Estrangeiras de Paris, dedicou 30 anos de sua vida à evangelização do Vietnã, em meio a perseguições ferozes. Preso e condenado à morte, morreu na prisão antes da execução, consumindo seu martírio no sofrimento. Com ele, celebramos a multidão de cristãos vietnamitas que deram a vida por Cristo.</p>',
         isMartyr: true
       },
       {
         name: 'S. Estanislau Kostka',
-        imageUrl: '/images/santos/ext_a5e028c00a2b.jpg',
+        imageUrl: 'https://iili.io/KpAYC1S.jpg',
         story: '<p>Santo Estanislau Kostka, jovem nobre polonês do século XVI, é um modelo para a juventude. Sentindo um forte chamado para a vida religiosa jesuíta, enfrentou a oposição ferrenha de sua família. Para realizar sua vocação, fugiu de casa e caminhou mais de 500 quilômetros a pé até Roma, para ser admitido na Companhia de Jesus. Sua vida no noviciado foi curta, mas intensa em amor a Deus e a Maria. Morreu aos 18 anos, deixando um exemplo de determinação e pureza de coração.</p>'
       }
     ]
@@ -4070,7 +4116,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. Alberto Magno',
-      imageUrl: '/images/santos/ext_2994125f4b07.jpg',
+      imageUrl: 'https://iili.io/KpAYBB2.jpg',
       story: '<p>Santo Alberto Magno, dominicano alemão do século XIII, foi um dos maiores intelectuais da Idade Média. Conhecido como o "Doutor Universal", seu conhecimento abrangia teologia, filosofia, ciências naturais, astronomia, química e muito mais. Foi um pioneiro no diálogo entre a fé e a razão, mostrando que a ciência e a religião não se opõem, mas se complementam. Foi mestre de São Tomás de Aquino, a quem defendeu e cujo génio reconheceu. Sua vida nos ensina a buscar a verdade em todas as áreas do conhecimento, sempre com o olhar voltado para Deus, a fonte de toda a verdade.</p>'
     }]
   },
@@ -4097,7 +4143,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'Dedicação das Basílicas de S. Pedro e S. Paulo',
-      imageUrl: '/images/santos/ext_3d888e4be38c.jpg',
+      imageUrl: 'https://iili.io/f9SNKiB.jpg',
       story: '<p>A celebração da dedicação das basílicas de São Pedro, no Vaticano, e de São Paulo Fora de Muros, em Roma, recorda-nos a importância dos dois Apóstolos que são as colunas da Igreja. Construídas sobre os túmulos dos mártires, estas basílicas são símbolos da fé apostólica, transmitida ao longo dos séculos. A Basílica de São Pedro representa o primado de Pedro, a unidade da Igreja. A Basílica de São Paulo representa a missão universal da Igreja, chamada a levar o Evangelho a todos os povos. Celebrar a sua dedicação é renovar a nossa fé na Igreja una, santa, católica e apostólica.</p>'
     }]
   },
@@ -4107,13 +4153,13 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Roque González e Mártires',
-        imageUrl: '/images/santos/ext_48ecda9ee7e2.png',
+        imageUrl: 'https://iili.io/f9QNVmQ.png',
         story: '<p>São Roque González, jesuíta paraguaio, e seus companheiros Afonso Rodrigues e João de Castilho, foram missionários pioneiros nas "reduções" do Paraguai, aldeias criadas para evangelizar e proteger os índios guaranis da exploração dos colonizadores. Eles aprenderam a língua e os costumes do povo, e criaram comunidades justas e fraternas. O seu sucesso, no entanto, provocou a ira de um feiticeiro local, que os assassinou brutalmente. São os primeiros mártires da América do Sul.</p>',
         isMartyr: true
       },
       {
         name: 'S. Rafael Kalinowski',
-        imageUrl: '/images/santos/ext_1c66cd0d61d8.jpg',
+        imageUrl: 'https://iili.io/f9QXCSR.jpg',
         story: '<p>São Rafael Kalinowski, engenheiro militar e líder de uma insurreição polonesa contra o domínio russo, foi condenado à morte e depois exilado na Sibéria. Após dez anos de trabalhos forçados, onde foi um anjo de consolação para os outros prisioneiros, ingressou na Ordem dos Carmelitas Descalços. Como sacerdote, tornou-se um diretor espiritual muito procurado, conhecido pela sua sabedoria e discernimento. É um modelo de reconciliação e de fé que supera as maiores provações.</p>'
       }
     ]
@@ -4124,7 +4170,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Félix de Valois',
-        imageUrl: '/images/santos/ext_5fa6999e926f.png',
+        imageUrl: 'https://iili.io/fHTsnqv.png',
         story: '<p>São Félix de Valois, príncipe francês, renunciou a uma vida na corte para viver como eremita. Juntamente com São João de Matha, fundou a Ordem da Santíssima Trindade, dedicada à redenção dos cristãos cativos dos mouros. Os trinitários dedicavam-se a recolher esmolas para pagar o resgate dos escravos, arriscando a própria vida em missões perigosas. São Félix é um exemplo de renúncia ao mundo e de amor heróico aos irmãos mais sofredores.</p>'
       }
     ]
@@ -4134,7 +4180,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'Apresentação de N.S.',
-      imageUrl: '/images/santos/ext_13532db0f086.png',
+      imageUrl: 'https://i.postimg.cc/3Js86PzK/image.png',
       story: '<p>A festa da Apresentação de N.S. no Templo celebra uma antiga tradição segundo a qual os pais de Maria, São Joaquim e Santa Ana, a levaram ao Templo de Jerusalém when era criança para a consagrarem a Deus. Embora este evento não esteja nos Evangelhos canónicos, tem um profundo significado espiritual. Celebra a total consagração de Maria a Deus desde a sua infância. Ela, que seria o Templo vivo onde o Verbo de Deus habitaria, foi desde sempre preparada para a sua missão única. Esta festa convida-nos a renovar a nossa própria consagração batismal, entregando toda a nossa vida ao serviço de Deus.</p>'
     }]
   },
@@ -4154,12 +4200,12 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Columbano',
-        imageUrl: '/images/santos/ext_b65958fb2450.png',
+        imageUrl: 'https://iili.io/fHuYjt4.png',
         story: '<p>São Columbano foi um monge e missionário irlandês, uma das figuras mais influentes do cristianismo no início da Idade Média. Fundou numerosos mosteiros na Europa continental, que se tornaram centros de cultura, oração e evangelização. Era conhecido pela sua rigorosa disciplina monástica, mas também pelo seu zelo missionário e pela sua coragem em repreender os vícios dos reis e nobres. É um dos padroeiros da Europa.</p>'
       },
       {
         name: 'S. Clemente I, Papa',
-        imageUrl: '/images/santos/ext_8abde592c30b.jpg',
+        imageUrl: 'https://iili.io/fHuYhNf.jpg',
         story: '<p>São Clemente, terceiro sucessor de São Pedro, governou a Igreja no final do primeiro século. A sua "Carta aos Coríntios" é um dos documentos mais importantes da era pós-apostólica, um testemunho da autoridade do Bispo de Roma e da sua solicitude por todas as Igrejas. Foi martirizado no exílio, segundo a tradição, e é um elo precioso na cadeia da sucessão apostólica, que nos une diretamente a Cristo e aos Apóstolos.</p>',
         isMartyr: true
       }
@@ -4171,7 +4217,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. André Dung-Lac e Teófanes Vénard',
-        imageUrl: '/images/santos/ext_3266183a1bff.png',
+        imageUrl: 'https://iili.io/fHuhIKG.png',
         story: '<p>Santo André Dung-Lac (1795-1839) foi um sacerdote vietnamita e catequista que dedicou sua vida à evangelização e ao serviço pastoral no Vietnã. Como membro do clero nativo, enfrentou perseguições constantes durante o reinado do imperador Minh Mang, que perseguiu brutalmente os cristãos. André Dung-Lac não apenas celebrava os sacramentos secretamente, mas também guiava espiritualmente as comunidades cristãs perseguidas, demonstrando uma coragem extraordinária e uma fé inabalável. Foi capturado, torturado e finalmente martirizado em 1839.</p><p>João Teófanes Venard (1829-1861) foi um sacerdote e missionário francês pertencente à Sociedade das Missões Estrangeiras de Paris. Chegou ao Vietnã como missionário apostólico com o ardor de propagar o Evangelho. Seus escritos, especialmente sua correspondência, revelam uma alma profundamente apaixonada por Cristo e um amor genuíno pelo povo vietnamita. Teófanes trabalhou incansavelmente na evangelização, formando sacerdotes locais como André Dung-Lac. Durante a perseguição, oferecia-se voluntariamente para ser capturado a fim de poupar seus catequistas. Foi martirizado em 1861.</p><p>Estes dois santos, embora separados por gerações, estão unidos na memória da Igreja como símbolos da perseverança cristã no Vietnã. Seu martírio marca a fidelidade de inúmeros cristãos vietnamitas que preferiram a morte a renunciar à fé. Entre os séculos XVII e XIX, 117 mártires vietnamitas foram canonizados, representando bispos, sacerdotes, religiosos e leigos. Sua coragem inspira-nos a viver com autenticidade nossa fé, dispostos a testemunhar Cristo mesmo diante das maiores adversidades. O sangue dos mártires é semente de novos cristãos.</p>',
         isMartyr: true
       }
@@ -4182,7 +4228,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'Sta. Catarina de Alexandria',
-      imageUrl: '/images/santos/ext_197cf48bfb32.png',
+      imageUrl: 'https://i.postimg.cc/s2FFt7gs/image.png',
       story: '<p>Santa Catarina de Alexandria, virgem e mártir do século IV, é uma das santas mais veneradas da Igreja. De nobre linhagem e dotada de uma inteligência extraordinária, converteu-se ao cristianismo e dedicou-se ao estudo da filosofia e da teologia. A tradição conta que, durante a perseguição do imperador Maximino, ela confundiu os 50 filósofos mais sábios do império, que tentaram fazê-la renunciar à fé, e acabou por convertê-los. Foi condenada a morrer numa roda com lâminas, que se quebrou milagrosamente ao seu toque. Finalmente, foi decapitada. É a padroeira dos estudantes, filósofos e de todos os que buscam a sabedoria.</p>',
       isMartyr: true
     }]
@@ -4193,17 +4239,17 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Leonardo de Porto Maurício',
-        imageUrl: '/images/santos/ext_4545418f7735.png',
+        imageUrl: 'https://iili.io/fHuDZwN.png',
         story: '<p>São Leonardo, frade franciscano do século XVIII, foi um dos maiores pregadores de missões populares de seu tempo. Percorreu a Itália a pé, pregando com um fervor que convertia multidões. É conhecido sobretudo por sua devoção à Via-Sacra, tendo sido o grande promotor desta prática piedosa, erigindo mais de 500 Vias-Sacras por toda a Itália, incluindo a famosa do Coliseu de Roma. Sua vida nos ensina a importância de meditar na Paixão de Cristo.</p>'
       },
       {
         name: 'B. Tiago Alberione',
-        imageUrl: '/images/santos/ext_c28754b9d400.jpg',
+        imageUrl: 'https://iili.io/fHuD8ZP.jpg',
         story: '<p>O Beato Tiago Alberione, sacerdote italiano, foi um apóstolo moderno que compreendeu a importância de evangelizar através dos meios de comunicação. Fundou a Família Paulina, um conjunto de congregações religiosas e institutos seculares dedicados ao apostolado da imprensa, do cinema, da rádio e da televisão. Sua visão profética continua a inspirar a Igreja a usar todas as tecnologias modernas para anunciar o Evangelho a todos os povos.</p>'
       },
       {
         name: 'N.S. de Soufanieh',
-        imageUrl: '/images/santos/ext_4e2961255003.jpg',
+        imageUrl: 'https://i.postimg.cc/bNssr4Zb/ns-soufanieh.jpg',
         story: '<h4>O Milagre da Unidade</h4><p>Em 1982, em Damasco (Síria), um pequeno ícone e a vidente Myrna Nazzour começaram a exalar azeite puro. As mensagens de Maria pedem a unidade dos cristãos e a unificação da data da Páscoa.</p><p class="mt-4"><b>Oração:</b> Senhora de Soufanieh, fazei que as Igrejas que os homens dividiram sejam unidas. Amém.</p>'
       }
     ]
@@ -4213,7 +4259,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'N.S. das Graças',
-      imageUrl: '/images/santos/ext_b4aa789d0d61.png',
+      imageUrl: 'https://i.postimg.cc/SsBDK7HJ/Design-sem-nome-2.png',
       story: '<p>Em 1830, a Virgem Maria apareceu a uma humilde freira, Santa Catarina Labouré, em Paris. Nessas aparições, Maria mostrou o desenho de uma medalha. De um lado, a imagem da Virgem com os braços abertos, e raios de luz saindo de suas mãos, com a inscrição: "Ó Maria, concebida sem pecado, rogai por nós que recorremos a vós". Do outro lado, a letra M com uma cruz por cima e os Corações de Jesus e Maria. N.S. prometeu graças abundantes a todos que usassem a medalha com confiança. A "Medalha Milagrosa", como ficou conhecida, espalhou-se rapidamente pelo mundo, sendo um sinal do amor e da proteção maternal de Maria.</p>'
     }]
   },
@@ -4223,12 +4269,12 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'Sta. Catarina Labouré',
-        imageUrl: '/images/santos/ext_e663ffb7bcb7.jpg',
+        imageUrl: 'https://iili.io/fHuDOyQ.jpg',
         story: '<p>Santa Catarina Labouré, a humilde Filha da Caridade a quem N.S. apareceu em 1830, viveu o resto de sua vida no anonimato, trabalhando num asilo de idosos em Paris. Ninguém, exceto seu diretor espiritual, sabia que ela era a vidente da Medalha Milagrosa. Sua vida foi um exemplo de humildade, silêncio e serviço. Ela guardou o "segredo da Rainha" em seu coração, mostrando que a verdadeira grandeza está em se apagar para que Deus possa brilhar.</p>'
       },
       {
         name: 'S. Tiago da Marca',
-        imageUrl: '/images/santos/ext_fa5394573cfe.webp',
+        imageUrl: 'https://iili.io/fHuDkuV.webp',
         story: '<p>São Tiago da Marca, franciscano do século XV, foi um pregador incansável e reformador da Ordem. Dotado de uma grande inteligência e de um zelo ardente, combateu as heresias de seu tempo e promoveu a paz entre as cidades italianas. Foi também um dos iniciadores dos "Montes de Piedade", uma espécie de banco de empréstimos sem juros para ajudar os pobres a escapar da usura, um testemunho de sua preocupação social.</p>'
       }
     ]
@@ -4239,12 +4285,12 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     saints: [
       {
         name: 'S. Francisco Antônio Fasani',
-        imageUrl: '/images/santos/ext_fc231d965753.jpg',
+        imageUrl: 'https://iili.io/fHuDi8v.jpg',
         story: '<p>São Francisco Antônio Fasani, frade franciscano conventual do século XVIII, foi um "doutor" para os humildes e um "pai" para os pobres. Dotado de grande sabedoria teológica, preferiu dedicar-se à pregação popular e ao confessionário, onde passava horas a fio. Sua caridade para com os necessitados era lendária. É um modelo de pastor que une a profundidade da doutrina à simplicidade do amor.</p>'
       },
       {
         name: 'S. Saturnino de Tolosa',
-        imageUrl: '/images/santos/ext_c52d9638e86f.jpg',
+        imageUrl: 'https://iili.io/fHuDPcJ.jpg',
         story: '<p>São Saturnino foi o primeiro bispo de Tolosa, na Gália (atual França), no século III. Em um ambiente de paganismo dominante, ele pregou corajosamente o Evangelho. A tradição conta que, por se recusar a sacrificar aos ídolos, foi amarrado a um touro furioso e arrastado pelas escadas do Capitólio, consumando seu martírio. Sua coragem e fidelidade foram a semente da fé cristã naquela região.</p>',
         isMartyr: true
       }
@@ -4255,7 +4301,7 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
     month: 'Novembro',
     saints: [{
       name: 'S. André, Apóstolo',
-      imageUrl: '/images/santos/ext_92011af3928f.jpg',
+      imageUrl: 'https://iili.io/KpAtzcG.jpg',
       story: '<p>Santo André, irmão de Simão Pedro, foi o primeiro dos Apóstolos a ser chamado por Jesus. Era discípulo de João Batista e, when este apontou para Jesus dizendo "Eis o Cordeiro de Deus", André seguiu imediatamente o Mestre. A sua primeira ação como discípulo foi levar o seu próprio irmão a Jesus, dizendo: "Encontrámos o Messias". Por isso, é chamado de "Protocleto" (o primeiro chamado). Após o Pentecostes, a tradição diz que ele pregou o Evangelho em várias regiões, incluindo a Grécia, onde foi martirizado em Patras, crucificado numa cruz em forma de X, que hoje leva o seu nome. É um modelo de prontidão em seguir Jesus e de zelo em levar os outros a Ele.</p>',
       isMartyr: true
     }]
@@ -4263,8 +4309,8 @@ export const saintsOfTheDay: SaintOfTheDayData[] = [
 ];
 
 export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
-  { day: 1, month: 'Dezembro', saints: [{ name: 'Santo Elói (ou Elígio)', imageUrl: '/images/santos/ext_db57659f05ec.jpg', story: '<h4>Ourives, Bispo e Apóstolo da Caridade</h4><p>Santo Elói (c. 588–660), também chamado Santo Elígio, nasceu perto de Limoges, na França, e destacou-se desde jovem pela habilidade extraordinária e pela honestidade impecável na arte da ourivesaria. Chamado à corte dos reis francos Clotário II e Dagoberto I como tesoureiro e mestre ourives, utilizava suas riquezas para resgatar escravos e prisioneiros, socorrer os pobres e fundar mosteiros.</p><p class="mt-4">Após a morte do rei Dagoberto, ordenou-se sacerdote e foi sagrado Bispo de Noyon-Tournai em 641. Como pastor incansável, evangelizou as regiões da Flandres com doçura e firmeza até sua morte, em 1º de dezembro de 660. É venerado como padroeiro dos ourives, metalúrgicos e ferreiros.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que cumulastes Santo Elói de retidão no trabalho e de generosa caridade para com os pobres e cativos, concedei-nos, por sua intercessão, santificar nossas profissões com justiça e servir aos irmãos com amor sincero. Por Cristo, Nosso Senhor. Amém.</p><p class="mt-2 italic">Santo Elói, rogai por nós.</p>' }] },
-  { day: 2, month: 'Dezembro', saints: [{ name: 'Santa Bibiana', imageUrl: '/images/santos/ext_7199099bccfe.jpg', story: '<h4>Virgem e Mártir Romana</h4><p>Santa Bibiana (ou Viviana) foi uma jovem cristã romana do século IV que sofreu o martírio durante a perseguição do imperador Juliano, o Apóstata. Filha de pais cristãos piedosos — Flaviano e Dafrosa — que também deram a vida por Cristo, Bibiana viu sua família ser despojada e perseguida, permanecendo firme na fé e na consagração virginal ao Senhor.</p><p class="mt-4">Presa junto com sua irmã Demétria, resistiu a todas as ameaças e tentativas de corrupção moral. Foi condenada a ser açoitada até a morte atada a uma coluna, entregando sua alma a Deus com serenidade. Sobre seu túmulo, em Roma, foi erguida a antiga Basílica de Santa Bibiana, onde se venera sua memória.</p><p class="mt-4"><b>Oração:</b> Senhor nosso Deus, que fortalecestes a jovem Santa Bibiana para que permanecesse fiel à Vossa graça em meio às maiores provações, concedei-nos, por sua intercessão, coragem para defender a fé e pureza de coração em todas as circunstâncias. Amém.</p><p class="mt-2 italic">Santa Bibiana, rogai por nós.</p>', isMartyr: true }] },
+  { day: 1, month: 'Dezembro', saints: [{ name: 'Santo Elói (ou Elígio)', imageUrl: 'https://i.postimg.cc/pVkFpDq8/santo-eloi.jpg', story: '<p>Patrono dos ourives e ferreiros.</p>' }] },
+  { day: 2, month: 'Dezembro', saints: [{ name: 'Santa Bibiana', imageUrl: 'https://i.postimg.cc/5twH1vXt/santa-bibiana.jpg', story: '<p>Mártir e virgem.</p>', isMartyr: true }] },
   {
     day: 3,
     month: 'Dezembro',
@@ -4279,7 +4325,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santa Bárbara',
-      imageUrl: '/images/santos/ext_e88e4f5ed28a.jpg',
+      imageUrl: 'https://i.postimg.cc/LXp1ZDc5/santa-barbara.jpg',
       story: `<h4>A Mártir da Torre</h4><p>Santa Bárbara viveu no século III e é uma das santas mais populares da Igreja. Segundo a tradição, foi trancada numa torre pelo seu pai para a proteger dos pretendentes. Lá, converteu-se ao cristianismo e mandou abrir uma terceira janela em honra da Santíssima Trindade. Furioso, o pai denunciou-a e ela foi martirizada. É invocada contra raios, tempestades e morte repentina, sendo a padroeira dos artilheiros e mineiros.</p><p class="mt-4"><b>Oração:</b> Ó Santa Bárbara, que sois mais forte que a violência dos furacões e o poder das fortalezas, estai sempre ao nosso lado, para que possamos enfrentar com serenidade todas as tempestades da vida.</p><p class="mt-2 italic">Santa Bárbara, rogai por nós.</p>`
     }]
   },
@@ -4288,7 +4334,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Sabas',
-      imageUrl: '/images/santos/ext_e61995aecb8a.jpg',
+      imageUrl: 'https://i.postimg.cc/x8F8g34T/sao-sabas.jpg',
       story: `<h4>O Pai dos Monges</h4><p>São Sabas, nascido na Capadócia no ano 439, foi um dos patriarcas do monaquismo oriental. Buscando a solidão do deserto, fundou a Grande Lavra na Palestina, um mosteiro que se tornou um centro de espiritualidade e teologia. Defensor intrépido da fé católica contra as heresias de seu tempo, sua vida foi marcada pela oração, penitência e milagres. Sua influência moldou a liturgia e a vida monástica bizantina.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que no abade São Sabas nos destes um modelo de vida consagrada ao vosso serviço, concedei-nos, por sua intercessão, a graça de buscar sempre as coisas do alto.</p><p class="mt-2 italic">São Sabas, rogai por nós.</p>`
     }]
   },
@@ -4297,7 +4343,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Nicolau de Mira',
-      imageUrl: '/images/santos/ext_e303d953a24c.jpg',
+      imageUrl: 'https://i.postimg.cc/vBb4mBnv/sao-nicolau.jpg',
       story: `<h4>O Bispo da Caridade</h4><p>São Nicolau, bispo de Mira (na atual Turquia) no século IV, é um dos santos mais amados da cristandade. Famoso por sua generosidade e amor aos pobres, a lenda conta que ele salvou três irmãs da prostituição atirando bolsas de ouro pela janela de sua casa, origem da tradição dos presentes de Natal. Defensor da fé no Concílio de Niceia, é protetor das crianças, dos marinheiros e dos inocentes.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que fizestes o bispo São Nicolau ilustre por inúmeros milagres e pela sua caridade para com os pobres, concedei-nos, por seus méritos e preces, sermos livres das chamas do inferno e de todos os perigos.</p><p class="mt-2 italic">São Nicolau, rogai por nós.</p>`
     }]
   },
@@ -4306,7 +4352,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santo Ambrósio',
-      imageUrl: '/images/santos/ext_abf220cd3bac.jpg',
+      imageUrl: 'https://i.postimg.cc/vTmDWNXj/santo-ambrosio.jpg',
       story: `<h4>O Doutor da Melíflua Eloquência</h4><p>Santo Ambrósio, bispo de Milão no século IV, foi um gigante da Igreja. Aclamado bispo pelo povo when ainda era catecúmeno, tornou-se um pastor exemplar, teólogo profundo e defensor da liberdade da Igreja frente ao poder imperial. Suas pregações, doces como o mel (daí o símbolo da colmeia), foram decisivas para a conversão de Santo Agostinho. É um dos quatro grandes Doutores da Igreja Latina.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que fizestes do bispo Santo Ambrósio um doutor da fé católica e um exemplo de coragem apostólica, suscitai na vossa Igreja homens segundo o vosso coração.</p><p class="mt-2 italic">Santo Ambrósio, rogai por nós.</p>`
     }]
   },
@@ -4315,8 +4361,13 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Imaculada Conceição',
-      imageUrl: '/images/santos/ext_87fee87d8282.png',
+      imageUrl: 'https://iili.io/KpAtISf.png',
       story: `<h4>A Toda Pura</h4><p>A Solenidade da Imaculada Conceição celebra o dogma de fé definido pelo Papa Pio IX em 1854: a Virgem Maria, desde o primeiro instante de sua concepção, por singular graça e privilégio de Deus onipotente, em vista dos méritos de Jesus Cristo, Salvador do gênero humano, foi preservada imune de toda mancha de pecado original. Ela é a "Cheia de Graça", a nova Eva, a aurora da salvação.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que pela Imaculada Conceição da Virgem preparastes uma digna morada para o vosso Filho, nós vos rogamos que, assim como a preservastes de toda mancha pela previsão da morte de vosso Filho, nos concedais também a nós chegar até vós purificados por sua intercessão.</p><p class="mt-2 italic">Ó Maria concebida sem pecado, rogai por nós que recorremos a vós.</p>`
+    },
+    {
+      name: 'N.S. de Caacupé',
+      imageUrl: 'https://wp.pt.aleteia.org/wp-content/uploads/sites/5/2018/04/virgen-de-caacupe1.jpg',
+      story: `<h4>A Virgem de Caacupé</h4><p>N.S. dos Milagres de Caacupé é a padroeira incontestável e a mais amada devoção do Paraguai. A história da milagrosa imagem remonta ao final do século XVI, quando o índio guarani José, buscando fugir de guerreiros de uma tribo feroz, abrigou-se atrás de um grosso tronco de árvore. Ao ver-se salvo pela proteção intercessora da Virgem, prometeu esculpir uma imagem com aquela mesma madeira, dando início à veneração de "Caacupé" (que do guarani significa "atrás do mato").</p><p class="mt-4">Reconhecida pelos Papas e anualmente visitada por milhões de peregrinos em exaustivas caminhadas de gratidão e súplica que culminam todo dia 8 de dezembro, a Virgem Azul de Caacupé simboliza o amparo irrefutável, a cura de todas as dores e a proteção às famílias.</p><p class="mt-4"><b>Oração:</b> Senhora dos Milagres de Caacupé, que protegestes com o teu santo manto protetor o mais humilde de teus filhos, ajudai-nos também nas tempestades da vida. Guardai-nos do mal e dai-nos aquela graça tão desejada que hoje confiamos à vossa infinita compaixão. Amém.</p>`
     }]
   },
   {
@@ -4324,7 +4375,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São João Diego',
-      imageUrl: '/images/santos/ext_82f07150ad7a.png',
+      imageUrl: 'https://i.postimg.cc/fRdyjXj8/sao-joao-diego.png',
       story: `<h4>O Mensageiro da Virgem</h4><p>São João Diego Cuauhtlatoatzin, índio asteca convertido, foi o escolhido por N.S. de Guadalupe para ser seu mensageiro em 1531. Humilde e simples, ele presenciou as aparições no monte Tepeyac e levou ao bispo as rosas de Castela e a sua tilma (manto) onde ficou impressa milagrosamente a imagem da Virgem. Sua vida foi marcada pela devoção e pelo serviço ao santuário que se ergueu.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que por meio de São João Diego mostrastes o amor de vossa Mãe pelos mais humildes, concedei-nos a graça de ouvir com coração atento a vossa palavra e de servir aos nossos irmãos com generosidade.</p><p class="mt-2 italic">São João Diego, rogai por nós.</p>`
     }]
   },
@@ -4333,7 +4384,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'N.S. de Loreto',
-      imageUrl: '/images/santos/ext_5a8ddbe2e89c.png',
+      imageUrl: 'https://i.postimg.cc/J7Ts1Rzr/ns-loreto-1.png',
       story: `<h4>A Casa que Voou - O Mistério de Loreto</h4><p>A devoção a N.S. de Loreto é uma das mais fascinantes e antigas da cristandade, centrada no milagre da "Santa Casa" de Nazaré. Loreto, na Itália, é o local onde, segundo a tradição, encontra-se a autêntica casa de pedra onde a Virgem Maria nasceu, recebeu a Anunciação do Arcanjo Gabriel e onde a Sagrada Família viveu em Nazaré.</p><h4>O Transporte pelos Anjos</h4><p>A tradição conta que, em 1291, quando os cristãos estavam sendo expulsos da Terra Santa pelos sarracenos, a Santa Casa correu o risco de ser destruída. Milagrosamente, ela foi elevada da terra por anjos e transportada pelos ares, primeiro para a Dalmácia (atual Croácia) e, finalmente, em 1294, para um bosque de loureiros (lauretum, daí "Loreto") na costa adriática da Itália. Estudos arqueológicos e científicos modernos feitos nas pedras e na argamassa da casa confirmaram que elas são típicas da região de Nazaré e totalmente estranhas à geologia da Itália.</p><h4>Padroeira dos Aviadores</h4><p>Devido a este "voo" milagroso através dos mares, o Papa Bento XV declarou N.S. de Loreto a padroeira oficial de todos os aviadores e viajantes aéreos em 1920. É comum ver sua imagem ou medalhas em cabines de comando de aviões e em aeroportos por todo o mundo, pedindo proteção para os que cruzam os céus.</p><h4>A Basílica e o Ângelus de Loreto</h4><p>Em volta da pequena e humilde casa de tijolos, foi construída uma imponente basílica renascentista que é hoje um dos maiores santuários da Europa. Dentro da Santa Casa, a oração do Ângelus é feita de forma única: em vez de dizer "O Verbo se fez carne e habitou entre nós", os fiéis dizem "O Verbo se fez carne e habitou AQUI" (Hic Verbum Caro Factum Est), recordando que foi exatamente entre aquelas paredes que o mistério da Encarnação aconteceu.</p><h4>Mensagem Espiritual</h4><p>Loreto nos recorda a santidade da vida familiar e a humildade da casa de Maria. É o lugar onde o divino e o humano se encontraram de forma definitiva. Maria, em Loreto, convida-nos a fazer de nossos próprios corações uma "santa casa" onde Deus possa habitar. Ela é a protetora das viagens, sejam elas físicas nos céus ou a jornada espiritual da nossa vida rumo ao porto seguro do Céu.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que confiastes à proteção dos anjos a Santa Casa da Mãe do vosso Filho, concedei-nos, por intercessão de N.S. de Loreto, que sejamos protegidos em nossos caminhos e voos, e cheguemos seguros à morada eterna. Amém.</p><p class="mt-2 italic">N.S. de Loreto, rogai por nós.</p>`
     }]
   },
@@ -4342,7 +4393,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Dâmaso I',
-      imageUrl: '/images/santos/ext_4e5d932630c2.jpg',
+      imageUrl: 'https://i.postimg.cc/7hLbgWm6/sao-damaso.jpg',
       story: `<h4>O Papa das Catacumbas</h4><p>São Dâmaso I, papa do século IV, foi um grande defensor da fé e da memória dos mártires. Foi ele quem encarregou São Jerônimo de traduzir a Bíblia para o latim (a Vulgata) e quem restaurou e identificou os túmulos dos mártires nas catacumbas romanas, compondo belos epitáfios em verso. Fortaleceu a autoridade da Sé de Pedro.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que no Papa São Dâmaso nos destes um exemplo de amor à vossa Palavra e aos vossos santos, concedei-nos venerar a memória dos que nos precederam na fé e seguir seus exemplos.</p><p class="mt-2 italic">São Dâmaso, rogai por nós.</p>`
     }]
   },
@@ -4351,7 +4402,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'N.S. de Guadalupe',
-      imageUrl: '/images/santos/ext_1cbb1875c348.jpg',
+      imageUrl: 'https://images.cdn-files-a.com/uploads/5860772/2000_63cdf81a70b88.jpg',
       story: `<h4>A Imperatriz da América</h4><p>Em dezembro de 1531, a Virgem Maria apareceu ao humilde índio Juan Diego na colina de Tepeyac, no México. Ela pediu que fosse construído um templo naquele local. O bispo, cético, pediu um sinal. A Virgem instruiu Juan Diego a colher rosas no topo da colina árida e em pleno inverno. Ele as encontrou, colheu-as e levou-as em sua tilma (manto) ao bispo. Ao abrir o manto, as rosas caíram e revelaram a imagem milagrosa de N.S. impressa no tecido.</p>
       <h4>O Mistério da Tilma</h4><p>A tilma de Juan Diego, feita de fibra de cacto (ayate), deveria ter se desintegrado em poucos anos, mas permanece intacta há quase cinco séculos. Estudos científicos revelaram fatos impressionantes: a imagem não possui traços de pintura ou pinceladas; a temperatura do tecido mantém-se constante em 36,6°C (como o corpo humano); e nos olhos da Virgem, ampliações microscópicas revelaram o reflexo de 13 figuras humanas, correspondendo às pessoas presentes no momento do milagre.</p>
       <h4>Curiosidades</h4><p>A disposição das estrelas no manto da Virgem corresponde exatamente à constelação do céu do México no dia da aparição, 12 de dezembro de 1531. Além disso, a imagem sobreviveu a um atentado a bomba em 1921, onde um crucifixo de metal se dobrou, mas o vidro e a tilma permaneceram intactos. Ela é a Padroeira das Américas e a maior devoção mariana do mundo.</p>
@@ -4363,7 +4414,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santa Luzia',
-      imageUrl: '/images/santos/ext_9bc32805b453.png',
+      imageUrl: 'https://iili.io/ffgqFiN.png',
       story: `<h4>A Portadora da Luz</h4><p>Santa Luzia (cujo nome deriva de "lux", luz) foi uma jovem mártir de Siracusa, na Itália, no século IV. Consagrou sua virgindade a Deus e distribuiu sua fortuna aos pobres, o que enfureceu seu pretendente pagão, que a denunciou. Durante seu julgamento, tentaram levá-la à força para um prostíbulo, mas seu corpo tornou-se tão pesado que nem uma junta de bois conseguiu movê-la.</p>
       <h4>O Milagre dos Olhos</h4><p>A tradição mais famosa conta que, como parte de seu martírio, seus olhos foram arrancados (ou que ela mesma os arrancou para afastar o pretendente). Milagrosamente, Deus lhe restituiu a visão, dando-lhe olhos ainda mais belos antes de sua morte. Por isso, ela é invocada como a protetora da visão e das doenças oculares. Na arte, é frequentemente representada segurando uma bandeja com dois olhos.</p>
       <h4>Curiosidades</h4><p>Santa Luzia é uma das poucas santas celebradas também pelos luteranos, especialmente na Escandinávia, onde sua festa marca o início das celebrações de Natal com procissões de meninas vestidas de branco portando velas (trazendo luz no inverno escuro). Dante Alighieri, na "Divina Comédia", atribui a ela a graça iluminadora que o auxiliou em sua jornada.</p>
@@ -4375,7 +4426,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São João da Cruz',
-      imageUrl: '/images/santos/ext_1e31b74701c7.jpg',
+      imageUrl: 'https://iili.io/ffgFMWN.jpg',
       story: `<h4>O Místico do Carmelo</h4><p>São João da Cruz, frade carmelita espanhol, foi o grande reformador da Ordem do Carmo junto com Santa Teresa d'Ávila. Poeta sublime e teólogo profundo, descreveu como ninguém a "Noite Escura" da alma e a subida ao Monte Carmelo para a união de amor com Deus. Doutor da Igreja, ensina que "ao entardecer desta vida, seremos examinados no amor".</p><p class="mt-4"><b>Oração:</b> Ó Deus, que guiastes São João da Cruz à santa montanha que é Cristo através da noite escura da renúncia e do amor ardente, concedei-nos seguir seus passos para chegarmos à glória da vossa face.</p><p class="mt-2 italic">São João da Cruz, rogai por nós.</p>`
     }]
   },
@@ -4384,7 +4435,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Valeriano, Bispo',
-      imageUrl: '/images/santos/ext_30117bb24b8f.jpg',
+      imageUrl: 'https://i.postimg.cc/qq7g85jg/sao-valeriano.jpg',
       story: `<h4>O Bispo Confessor</h4><p>São Valeriano foi bispo de Abbenza, no norte da África, no século V. Durante a perseguição dos Vândalos, liderada pelo rei Genserico, que era ariano, Valeriano foi intimado a entregar os vasos sagrados da Igreja. O santo bispo recusou-se firmemente a profanar as coisas de Deus. Como punição, foi expulso da cidade aos 80 anos de idade, com a proibição de que alguém lhe desse abrigo ou alimento. Morreu ao relento, como um verdadeiro confessor da fé, preferindo perder a vida a trair o seu sagrado dever.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que concedestes a São Valeriano a graça de defender com coragem os bens da vossa Igreja, dai-nos a força de proteger a nossa fé e de nunca ceder diante das pressões do mundo.</p><p class="mt-2 italic">São Valeriano, rogai por nós.</p>`
     }]
   },
@@ -4393,7 +4444,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santa Adelaide',
-      imageUrl: '/images/santos/ext_0173514cbc0b.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/a7/cc/bf/a7ccbf33c3c75910c8a59922ba576d1d.jpg',
       story: `<h4>A Imperatriz da Caridade</h4><p>Santa Adelaide, imperatriz do Sacro Império Romano-Germânico no século X, teve uma vida marcada por reviravoltas, exílios e sofrimentos. No entanto, nunca perdeu a fé nem a bondade. Usou seu poder para construir igrejas, mosteiros e, principalmente, para socorrer os pobres e necessitados. Terminou seus dias num mosteiro, em oração.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que ornastes Santa Adelaide com a coroa da glória eterna por sua humildade e caridade, ajudai-nos a usar nossos dons para o bem do próximo e para a vossa glória.</p><p class="mt-2 italic">Santa Adelaide, rogai por nós.</p>`
     }]
   },
@@ -4402,7 +4453,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Lázaro',
-      imageUrl: '/images/santos/ext_c58e418eba9c.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/a7/db/aa/a7dbaa1c33184d629e80982c736b8b1a.jpg',
       story: `<h4>O Amigo de Jesus</h4><p>São Lázaro, irmão de Marta e Maria, vivia em Betânia e hospedava Jesus em sua casa. É conhecido pelo milagre de sua ressurreição, when Jesus o chamou para fora do túmulo após quatro dias de morto. A tradição conta que, após a Ascensão de Jesus, tornou-se bispo e morreu mártir. Sua vida nos lembra que Jesus é a Ressurreição e a Vida.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que concedestes a São Lázaro a graça de ser chamado amigo de vosso Filho e de ser por Ele ressuscitado, dai-nos crer firmemente na vida eterna e na vitória sobre a morte.</p><p class="mt-2 italic">São Lázaro, rogai por nós.</p>`
     }]
   },
@@ -4411,7 +4462,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'N.S. do Bom Parto',
-      imageUrl: '/images/santos/ext_387c112b17d3.jpg',
+      imageUrl: 'https://i.pinimg.com/1200x/cc/80/b9/cc80b9f6815e1ec29ad8815d63103fbb.jpg',
       story: `<h4>A Esperança das Mães</h4><p>A devoção a N.S. do Bom Parto é muito antiga e querida pelas gestantes. Invoca-se a Virgem Maria, que deu à luz o Salvador, para que proteja as mães e seus filhos no momento do nascimento, concedendo um parto feliz e seguro. É um título que celebra a maternidade divina e a proteção de Maria sobre toda vida nascente.</p><p class="mt-4"><b>Oração:</b> Ó Maria, Virgem Mãe, que no parto de Jesus sentistes as alegrias da maternidade divina, olhai com bondade para todas as gestantes e concedei-lhes um bom parto e filhos saudáveis para a glória de Deus.</p><p class="mt-2 italic">N.S. do Bom Parto, rogai por nós.</p>`
     }]
   },
@@ -4420,7 +4471,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Beato Urbano V',
-      imageUrl: '/images/santos/ext_993f84f6101b.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/21/d5/23/21d523ab078177d84417ab52d2d3a9d5.jpg',
       story: `<h4>O Papa Reformador</h4><p>O Beato Urbano V, papa beneditino do século XIV, foi um homem de grande santidade e cultura. Esforçou-se para reformar os costumes do clero, promover o estudo e, principalmente, trazer a sede do papado de volta a Roma, que estava exilada em Avignon. Embora tenha tido que retornar à França, seu pontificado foi marcado pelo zelo pastoral e pela caridade.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que no Beato Urbano V nos destes um exemplo de zelo pela vossa casa e de amor à Igreja, concedei-nos trabalhar sempre pela unidade e santidade do vosso povo.</p><p class="mt-2 italic">Beato Urbano V, rogai por nós.</p>`
     }]
   },
@@ -4429,7 +4480,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Domingos de Silos',
-      imageUrl: '/images/santos/ext_af79c5e466f8.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/4a/67/d4/4a67d4416911d4dbbbba777d0d17fd15.jpg',
       story: `<h4>O Abade Libertador</h4><p>São Domingos de Silos, abade beneditino espanhol do século XI, foi um grande reformador monástico. Transformou o mosteiro de Silos num centro de espiritualidade e cultura. É famoso pelos milagres de libertação de cristãos cativos dos mouros (daí as correntes em sua iconografia) e é invocado como patrono dos partos difíceis.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que concedestes a São Domingos de Silos a graça de libertar os cativos e socorrer as mães em perigo, ouvi as nossas preces e livrai-nos de todo mal.</p><p class="mt-2 italic">São Domingos de Silos, rogai por nós.</p>`
     }]
   },
@@ -4438,7 +4489,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Pedro Canísio',
-      imageUrl: '/images/santos/ext_7cff70ee2689.jpg',
+      imageUrl: 'https://i.pinimg.com/1200x/89/af/2e/89af2ecc3b58cd0a30fcda8693d59250.jpg',
       story: `<h4>O Segundo Apóstolo da Alemanha</h4><p>São Pedro Canísio, jesuíta holandês e Doutor da Igreja, foi uma figura chave da Contrarreforma católica. Percorreu a Alemanha pregando, fundando colégios e escrevendo catecismos populares que ajudaram a preservar e restaurar a fé católica em muitas regiões. Dizia que "não se deve combater os hereges com palavras ásperas, mas com a caridade e a verdade".</p><p class="mt-4"><b>Oração:</b> Ó Deus, que fortalecestes o sacerdote São Pedro Canísio com a sabedoria e a coragem para defender a fé católica, concedei-nos a graça de buscar a verdade com alegria e testemunhá-la com amor.</p><p class="mt-2 italic">São Pedro Canísio, rogai por nós.</p>`
     }]
   },
@@ -4447,7 +4498,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santa Francisca Xavier Cabrini',
-      imageUrl: '/images/santos/ext_6b23ac124fe5.jpg',
+      imageUrl: 'https://i.pinimg.com/1200x/61/ff/b6/61ffb6d0e283cd9c099b77d5fa806982.jpg',
       story: `<h4>A Mãe dos Imigrantes</h4><p>Santa Francisca Xavier Cabrini, primeira cidadã americana a ser canonizada, nasceu na Itália. Fundou as Missionárias do Sagrado Coração e, a pedido do Papa, foi para os Estados Unidos servir os imigrantes italianos. Construiu escolas, orfanatos e hospitais, cruzando o oceano inúmeras vezes. Sua vida foi uma entrega total aos mais necessitados.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que em Santa Francisca Xavier Cabrini nos destes um modelo de caridade incansável para com os migrantes e necessitados, ensinai-nos a ver o Cristo no irmão que sofre e a servi-lo com generosidade.</p><p class="mt-2 italic">Santa Francisca Xavier Cabrini, rogai por nós.</p>`
     }]
   },
@@ -4456,7 +4507,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São João Câncio',
-      imageUrl: '/images/santos/ext_2f63ef2aca55.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/a2/46/20/a24620abb59490786b9aea3bffbbb573.jpg',
       story: `<h4>O Professor Santo</h4><p>São João Câncio, sacerdote polonês, foi professor de teologia na Universidade de Cracóvia. Destacou-se não apenas pela sua erudição, mas principalmente pela sua profunda humildade, vida de oração e caridade para com os estudantes pobres. Partilhava tudo o que tinha, ensinando que o saber deve levar ao amor.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que fizestes de São João Câncio um modelo de perfeição sacerdotal e acadêmica, concedei-nos progredir na ciência dos santos e na prática da caridade.</p><p class="mt-2 italic">São João Câncio, rogai por nós.</p>`
     }]
   },
@@ -4465,7 +4516,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santa Paula Isabel Cerioli',
-      imageUrl: '/images/santos/ext_d4361216ce31.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/27/9d/cb/279dcb90b4e313d30649cc53595dd205.jpg',
       story: `<h4>A Mãe dos Órfãos</h4><p>Santa Paula Isabel Cerioli, nobre italiana, experimentou a dor da perda de seus filhos e do marido. Transformou seu luto em amor materno universal, dedicando sua vida e fortuna a acolher crianças órfãs e camponesas, fundando as Irmãs da Sagrada Família. Encontrou na caridade o consolo e a santidade.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que inspirastes Santa Paula Isabel a ver nos órfãos e pobres a imagem de vosso Filho Jesus, concedei-nos um coração compassivo e generoso para com os que sofrem.</p><p class="mt-2 italic">Santa Paula Isabel Cerioli, rogai por nós.</p>`
     }]
   },
@@ -4474,7 +4525,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'NATAL de N. S. JESUS CRISTO',
-      imageUrl: '/images/santos/ext_b3599b38eead.jpg',
+      imageUrl: 'https://iili.io/ffgFVsI.jpg',
       story: `<h4>O Verbo se Fez Carne</h4><p>Hoje celebramos o mistério do amor infinito de Deus: o Nascimento de Nosso Senhor Jesus Cristo. O Filho de Deus se fez homem, nascido da Virgem Maria, para nos salvar e nos tornar filhos de Deus. É a festa da luz que dissipa as trevas, da paz que o mundo não pode dar e da alegria que enche os corações. "Glória a Deus nas alturas e paz na terra aos homens por Ele amados!"</p><p class="mt-4"><b>Oração:</b> Ó Deus, que admiravelmente criastes o ser humano e mais admiravelmente ainda o restabelecestes em sua dignidade, concedei-nos participar da divindade daquele que se dignou assumir a nossa humanidade.</p><p class="mt-2 italic">Vinde, adoremos o Salvador!</p>`
     }]
   },
@@ -4483,7 +4534,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santo Estevão',
-      imageUrl: '/images/santos/ext_1404f3fa6ad9.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/80/b9/87/80b98711d3acd0555d7633c7d9cf27c6.jpg',
       story: `<h4>O Protomártir</h4><p>Santo Estevão foi o primeiro mártir cristão, um dos sete primeiros diáconos escolhidos pelos Apóstolos. Cheio de fé e do Espírito Santo, realizava grandes prodígios. Ao ser apedrejado até a morte, viu o céu aberto e Jesus à direita de Deus, e morreu perdoando seus assassinos, imitando perfeitamente o Mestre. Seu sangue foi semente de novos cristãos.</p><p class="mt-4"><b>Oração:</b> Ó Deus, concedei-nos a graça de imitar o que veneramos, para que aprendamos a amar também os nossos inimigos, pois celebramos o dia natalício daquele que soube rezar pelos seus perseguidores.</p><p class="mt-2 italic">Santo Estevão, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -4493,7 +4544,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São João Evangelista',
-      imageUrl: '/images/santos/ext_a37b6d40ae5c.jpg',
+      imageUrl: 'https://i.pinimg.com/1200x/3d/10/ba/3d10ba329befc198324840c694cc4dc5.jpg',
       story: `<h4>O Discípulo Amado</h4><p>São João, apóstolo e evangelista, é conhecido como "o discípulo que Jesus amava". Autor do quarto Evangelho, de três epístolas e do Apocalipse, foi quem reclinou a cabeça no peito do Mestre na Última Ceia e quem acolheu Maria como mãe aos pés da cruz. Sua teologia voa alto como a águia, contemplando o mistério do Verbo de Deus.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que pelo apóstolo São João nos revelastes os mistérios do vosso Verbo, tornai-nos capazes de compreender e amar o que ele nos ensinou com tanta excelência.</p><p class="mt-2 italic">São João Evangelista, rogai por nós.</p>`
     }]
   },
@@ -4502,7 +4553,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Santos Inocentes',
-      imageUrl: '/images/santos/ext_a86310efb04a.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/50/f6/a4/50f6a4e3c37cbadcc21019cded0ef610.jpg',
       story: `<h4>As Flores dos Mártires</h4><p>Os Santos Inocentes são as crianças de Belém, de dois anos para baixo, que foram mortas por ordem do rei Herodes, que buscava eliminar o Menino Jesus. São considerados as "primícias dos mártires", pois deram a vida por Cristo não com palavras, mas com o próprio sangue, antes mesmo de poderem falar. A Igreja os venera como tenras flores cortadas antes do tempo.</p><p class="mt-4"><b>Oração:</b> Ó Deus, cujos louvores os mártires Inocentes proclamaram hoje não com palavras, mas com a morte, mortificai em nós os vícios, para que a nossa vida testemunhe a fé que a nossa língua professa.</p><p class="mt-2 italic">Santos Inocentes, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -4512,7 +4563,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Tomás Becket',
-      imageUrl: '/images/santos/ext_77453c5992bb.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/e8/05/3c/e8053c153e8ec23ae84ec51cd9473066.jpg',
       story: `<h4>O Defensor da Liberdade da Igreja</h4><p>São Tomás Becket, arcebispo de Cantuária e chanceler da Inglaterra, passou de amigo do rei Henrique II a seu opositor when se tratou de defender os direitos e a liberdade da Igreja. Exilado e depois retornado, foi brutalmente assassinado na sua própria catedral por cavaleiros do rei. Seu martírio comoveu a Europa e tornou seu túmulo um grande centro de peregrinação.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que destes a São Tomás Becket a grandeza de alma para dar a vida por vossa Igreja, concedei-nos, por sua intercessão, que, perdendo a vida por Cristo neste mundo, a encontremos no céu.</p><p class="mt-2 italic">São Tomás Becket, rogai por nós.</p>`,
       isMartyr: true
     }]
@@ -4522,7 +4573,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'Sagrada Família',
-      imageUrl: '/images/santos/ext_8d0c7498ff8c.jpg',
+      imageUrl: 'https://i.pinimg.com/1200x/c1/b0/42/c1b0426b2a9ea9e6fd2a241a5be7c24b.jpg',
       story: `<h4>O Modelo de Nossos Lares</h4><p>A festa da Sagrada Família nos apresenta Jesus, Maria e José como o modelo santíssimo de vida doméstica. Na casa de Nazaré, reinava o amor, o trabalho, a oração, a obediência e o silêncio. É a escola do Evangelho, onde aprendemos a viver em comunhão e a buscar a vontade de Deus em todas as coisas. É o ícone da Igreja doméstica.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que nos destes a Sagrada Família como exemplo, concedei-nos imitar em nossos lares as suas virtudes e o seu amor, para que, um dia, possamos nos alegrar na vossa casa eterna.</p><p class="mt-2 italic">Jesus, Maria e José, a nossa família vossa é!</p>`
     }]
   },
@@ -4531,7 +4582,7 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     month: 'Dezembro',
     saints: [{
       name: 'São Silvestre I',
-      imageUrl: '/images/santos/ext_5eea9c15bf50.jpg',
+      imageUrl: 'https://i.pinimg.com/736x/81/e6/49/81e649c6691404ba50c1311cdf8d695f.jpg',
       story: `<h4>O Papa da Liberdade</h4><p>São Silvestre I foi o papa que governou a Igreja logo após o Edito de Milão, que deu liberdade aos cristãos. Seu longo pontificado viu a construção das grandes basílicas romanas (São João de Latrão, São Pedro) e a organização da vida litúrgica pública da Igreja. É o santo que encerra o ano civil, convidando-nos a agradecer a Deus pelos benefícios recebidos.</p><p class="mt-4"><b>Oração:</b> Ó Deus, vinde em auxílio do vosso povo, que se alegra com a intercessão do Papa São Silvestre, para que, passando esta vida sob a vossa direção, possa chegar à vida que não tem fim.</p><p class="mt-2 italic">São Silvestre, rogai por nós.</p>`
     }]
   },
@@ -4539,37 +4590,38 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
 
 // Complete February with all days (6-28) - Days 1-5 are in santosMarcoSetembro
 const saintsOfTheDayFevereiroExtra: SaintOfTheDayData[] = [
-  { day: 6, month: 'Fevereiro', saints: [{ name: 'São Paulo Miki e Companheiros', imageUrl: '/images/santos/ext_6669fab684c0.png', story: '<h4>Mártires do Japão - 26 Crucificados de Nagasaki</h4><p>São Paulo Miki nasceu em 1564 no Japão, filho de uma família samurai convertida ao cristianismo. Aos cinco anos, foi confiado aos jesuítas e educado em seus colégios. Tornou-se catequista e depois ingressou na Companhia de Jesus. Era um pregador eloquente que converteu muitos japoneses ao cristianismo.</p><p class="mt-4">Em 1587, o xogum Toyotomi Hideyoshi, temendo a influência europeia, proibiu o cristianismo. Em 1596, intensificou a perseguição. Paulo Miki foi preso junto com outros 25 cristãos: 6 missionários franciscanos (incluindo São Pedro Batista), 3 jesuítas japoneses e 17 leigos japoneses, entre eles três jovens coriças de 12, 13 e 14 anos.</p><p class="mt-4">Foram obrigados a caminhar 800 km de Kyoto a Nagasaki no inverno rigoroso, com parte das orelhas cortadas, sendo exibidos em várias cidades como exemplo. Em 5 de fevereiro de 1597, chegaram a Nagasaki. No dia 6, foram crucificados em uma colina (hoje chamada "Colina dos Mártires"). Diferentemente da crucificação romana, foram amarrados e pregados às cruzes que depois foram erguidas, e lanças atravessaram seus corpos.</p><p class="mt-4">Paulo Miki, pregado à cruz, pregou seu último sermão à multidão: "Declaro-vos que não há outro caminho de salvação senão o que seguem os cristãos. Perdoo de coração ao rei e a todos os responsáveis por minha morte, e peço-lhes que aceitem o batismo cristão." Foram os primeiros mártires do Japão canonizados (1862). São padroeiros do Japão.</p><p class="mt-4"><b>Oração:</b> São Paulo Miki e companheiros mártires, que derramastes vosso sangue pela fé em Cristo na terra do sol nascente, intercedei pela evangelização do Japão e de toda a Ásia. Dai-nos coragem para testemunhar Cristo mesmo diante da perseguição. Amém.</p><p class="mt-2 italic">São Paulo Miki e companheiros, rogai por nós.</p>', isMartyr: true }] },
-  { day: 7, month: 'Fevereiro', saints: [{ name: 'Beato Pio IX', imageUrl: '/images/santos/ext_a919c973074f.png', story: '<h4>Papa do Mais Longo Pontificado</h4><p>Giovanni Maria Mastai-Ferretti nasceu em 1792 em Senigallia, Itália. Ordenado sacerdote em 1819, foi nomeado bispo em 1827 e cardeal em 1840. Foi eleito Papa em 1846, adotando o nome Pio IX. Seu pontificado durou 31 anos e 8 meses (1846-1878), o mais longo da história depois de São Pedro.</p><p class="mt-4">Inicialmente visto como liberal, enfrentou a unificação italiana que resultou na perda dos Estados Pontifícios em 1870, tornando-se "prisioneiro do Vaticano". Em 8 de dezembro de 1854, proclamou solenemente o dogma da Imaculada Conceição de Maria, definindo que a Virgem Maria foi concebida sem pecado original. Quatro anos depois, N.S. confirmou este dogma em Lourdes, dizendo a Bernadette: "Eu sou a Imaculada Conceição".</p><p class="mt-4">Em 1864, publicou o "Syllabus" condenando os erros modernos. Convocou o Concílio Vaticano I (1869-1870), que definiu o dogma da infalibilidade papal. Promoveu a devoção ao Sagrado Coração de Jesus, proclamou São José padroeiro da Igreja Universal (1870) e expandiu as missões católicas pelo mundo.</p><p class="mt-4">Apesar das dificuldades políticas, foi um papa profundamente espiritual e mariano. Faleceu em 7 de fevereiro de 1878. Foi beatificado por São João Paulo II em 2000, junto com João XXIII.</p><p class="mt-4"><b>Oração:</b> Beato Pio IX, que defendestes a fé católica em tempos difíceis e proclamastes a Imaculada Conceição de Maria, intercedei pela Igreja e pelos Papas. Ensinai-nos a permanecer fiéis à doutrina de Cristo mesmo diante das pressões do mundo. Amém.</p><p class="mt-2 italic">Beato Pio IX, rogai por nós.</p>' }] },
-  { day: 8, month: 'Fevereiro', saints: [{ name: 'Santa Josefina Bakhita', imageUrl: '/images/santos/ext_599f6a463865.png', story: '<h4>Da Escravidão à Santidade - Padroeira do Sudão</h4><p>Josefina Bakhita nasceu em 1869 em Darfur, Sudão. Aos 7 anos, foi raptada por traficantes de escravos que a separaram de sua família. Foi vendida e revendida várias vezes, sofrendo torturas terríveis. Um de seus "donos" mandou marcar seu corpo com 114 cicatrizes usando lâminas e sal. Ela nem lembrava seu nome verdadeiro; "Bakhita" (sortuda) foi o apelido dado pelos escravizadores.</p><p class="mt-4">Em 1883, foi comprada por um cônsul italiano, Callisto Legnani, que a tratou com bondade. Quando ele retornou à Itália em 1885, levou Bakhita consigo. Lá, ela foi confiada a uma família amiga e conheceu as Irmãs Canossianas. Pela primeira vez, ouviu falar de Deus que a amava. Exclamou: "Vendo o sol, a lua e as estrelas, eu dizia: quem será o dono de todas estas coisas belas? E sentia uma grande vontade de vê-Lo, conhecê-Lo e prestá-Lo homenagem."</p><p class="mt-4">Foi batizada em 9 de janeiro de 1890, recebendo o nome de Josefina Margarida Fortunata. Quando sua "dona" quis levá-la de volta ao Sudão, Bakhita recusou-se. Um tribunal italiano declarou que, como a escravidão era ilegal na Itália, ela era livre. Em 1896, tornou-se religiosa canossiana. Viveu 50 anos como religiosa, servindo como porteira e cozinheira, sempre com um sorriso radiante.</p><p class="mt-4">Dizia: "Se eu encontrasse os escravizadores que me raptaram e torturaram, ajoelhar-me-ia para beijar suas mãos, porque, se não tivesse acontecido isso, não seria cristã e religiosa." Faleceu em 8 de fevereiro de 1947. Foi canonizada por São João Paulo II em 2000. É padroeira do Sudão e das vítimas do tráfico humano.</p><p class="mt-4"><b>Oração:</b> Santa Josefina Bakhita, que do sofrimento da escravidão chegastes à liberdade dos filhos de Deus, intercedei por todas as vítimas do tráfico humano e da escravidão moderna. Ensinai-nos o perdão e a gratidão. Protegei o povo do Sudão e de toda a África. Amém.</p><p class="mt-2 italic">Santa Josefina Bakhita, rogai por nós.</p>' }] },
-  { day: 9, month: 'Fevereiro', saints: [{ name: 'Santa Apolônia', imageUrl: '/images/santos/ext_b450d18d6a7c.png', story: '<h4>Virgem e Mártir - Padroeira dos Dentistas</h4><p>Santa Apolônia foi uma diáconisa cristã que viveu em Alexandria, Egito, no século III. Durante uma revolta anticristã instigada por um poeta pagão, foi capturada por uma multidão furiosa junto com outros cristãos. Já idosa, foi brutalmente torturada.</p><p class="mt-4">Os perseguidores arrancaram todos os seus dentes com tenazes e quebraram sua mandíbula. Ameaçaram queimar-lhe viva se não renunciasse à fé cristã. Apolônia pediu um momento para "considerar" a proposta. Quando a soltaram, surpreendeu a todos lançando-se voluntariamente nas chamas, preferindo morrer a negar Cristo. Seu martírio ocorreu por volta do ano 249, durante a perseguição do imperador Décio.</p><p class="mt-4">Tornou-se padroeira dos dentistas, higienistas dentais e de todos que sofrem de dores de dente. É invocada contra doenças dentais e bucais. Sua coragem extraordinária inspirou gerações de cristãos a permanecerem firmes na fé mesmo sob as mais terríveis torturas.</p><p class="mt-4"><b>Oração:</b> Santa Apolônia, virgem e mártir corajosa, que suportastes terríveis tormentos sem renunciar a Cristo, intercedei por nós. Protegei-nos das dores de dente e de todas as enfermidades da boca. Dai-nos força para suportar nossas dores com paciência e fé. Amém.</p><p class="mt-2 italic">Santa Apolônia, rogai por nós.</p>', isMartyr: true }] },
-  { day: 10, month: 'Fevereiro', saints: [{ name: 'Santa Escolástica', imageUrl: '/images/santos/ext_2f389f624a08.png', story: '<h4>Irmã de São Bento - Fundadora das Beneditinas</h4><p>Santa Escolástica nasceu em Núrsia, Itália, por volta do ano 480, irmã gêmea de São Bento de Núrsia. Desde jovem consagrou-se a Deus, tornando-se uma das primeiras mulheres a viver a vida religiosa segundo a Regra Beneditina. É considerada a fundadora da rama feminina da Ordem Beneditina.</p><p class="mt-4">Estabeleceu seu mosteiro em Plômbara, próximo a Monte Cassino, onde seu irmão havia fundado o famoso mosteiro beneditino. Escolástica e Bento encontravam-se uma vez por ano em uma casa a meio caminho entre os dois mostérios, onde passavam o dia em oração e conversas espirituais sobre Deus.</p><p class="mt-4">O episódio mais famoso de sua vida ocorreu em seu último encontro com Bento. Pressentindo que seria a última vez que se veriam nesta vida, pediu ao irmão que ficasse a noite toda conversando sobre as coisas do céu. Bento recusou, pois sua regra não permitia passar a noite fora do mosteiro. Escolástica então inclinou a cabeça e orou. Imediatamente desabou uma tempestade tão violenta que Bento não pôde partir. Ele exclamou: "Que Deus te perdoe, irmã! O que fizeste?" Ela respondeu: "Pedi-te um favor e não me atendeste. Pedi a Deus e Ele me atendeu."</p><p class="mt-4">Três dias depois, Bento teve uma visão de sua alma subindo ao céu em forma de pomba. Escolástica faleceu em 10 de fevereiro de 547. São Gregório Magno, ao narrar este episódio, comentou: "Não é de admirar que ela, que amava mais, pudesse mais." É padroeira contra tempestades e invocada para obter a chuva.</p><p class="mt-4"><b>Oração:</b> Santa Escolástica, que amastes a Deus acima de tudo e encontrastes nÉle vossa maior alegria, ensinai-nos a buscar as coisas do céu. Intercedei por todas as religiosas beneditinas e por todos que buscam viver em oração e contemplação. Amém.</p><p class="mt-2 italic">Santa Escolástica, rogai por nós.</p>' }] },
-  { day: 11, month: 'Fevereiro', saints: [{ name: 'N.S. de Lourdes', imageUrl: '/images/santos/ext_90ed39300017.jpg', story: '<h4>Aparições em Lourdes - Eu Sou a Imaculada Conceição</h4><p>Em 11 de fevereiro de 1858, N.S. apareceu pela primeira vez a Bernadette Soubirous, uma menina pobre de 14 anos, na gruta de Massabielle, em Lourdes, França. Ao todo, foram 18 aparições entre fevereiro e julho daquele ano.</p><p class="mt-4">Na terceira aparição, a "Bela Senhora" pediu a Bernadette que voltasse à gruta durante quinze dias. Pediu oração pelos pecadores e penitência. Na nona aparição (25 de fevereiro), mandou Bernadette cavar o chão com as mãos. Brotou uma fonte que hoje produz 120 mil litros de água por dia, conhecida por inúmeras curas milagrosas.</p><p class="mt-4">Na décima sexta aparição (25 de março), quando Bernadette insistiu em saber seu nome, a Senhora respondeu em dialeto local: "Que soy era Immaculada Councepciou" (Eu sou a Imaculada Conceição). Isto ocorreu apenas quatro anos após o Papa Pio IX ter proclamado o dogma da Imaculada Conceição (1854), que Bernadette, pobre e sem instrução, desconhecia.</p><p class="mt-4">As aparições foram reconhecidas pela Igreja em 1862. Lourdes tornou-se um dos maiores santuários marianos do mundo, visitado por milhões de peregrinos anualmente. Até hoje, 70 curas milagrosas foram oficialmente reconhecidas pela Igreja, entre milhares de curas físicas e espirituais relatadas. Bernadette tornou-se religiosa e foi canonizada em 1933.</p><p class="mt-4">N.S. de Lourdes é padroeira dos doentes e invocada para obter curas. O dia 11 de fevereiro foi instituído por São João Paulo II como Dia Mundial do Enfermo.</p><p class="mt-4"><b>Oração:</b> Ó Maria Imaculada, que vos dignastes aparecer em Lourdes à humilde Bernadette, trazendo uma mensagem de oração e penitência, olhai com bondade para nós, vossos filhos. Alcançai-nos a cura de nossas enfermidades físicas e espirituais. Ensinai-nos a aceitar com amor a vontade de Deus. Amém.</p><p class="mt-2 italic">N.S. de Lourdes, rogai por nós.</p>' }] },
-  { day: 12, month: 'Fevereiro', saints: [{ name: 'Santa Eulália', imageUrl: '/images/santos/ext_e6d9805ae32d.png', story: '<h4>Virgem e Mártir de Barcelona</h4><p>Santa Eulália nasceu em Barcelona, Espanha, por volta do ano 290, em uma família cristã. Desde muito jovem, destacou-se por sua fé ardente e pureza de vida. Quando o imperador Diocleciano desencadeou a mais violenta perseguição contra os cristãos (303-305), Eulália tinha apenas 13 anos.</p><p class="mt-4">Ao saber que o governador Daciano estava em Barcelona exigindo que os cristãos renunciassem à fé, Eulália, contra a vontade de seus pais que a haviam escondido no campo, fugiu de casa e apresentou-se corajosamente diante do tribunal. Repreendeu o governador por sua crueldade e declarou abertamente sua fé em Cristo, recusando-se a oferecer sacrifícios aos deuses pagãos.</p><p class="mt-4">Daciano, impressionado com sua beleza e juventude, tentou persuadi-la com promessas e ameaças. Diante de sua firme recusa, ordenou que fosse submetida a treze torturas diferentes, uma para cada ano de sua idade. Entre os tormentos, foi açoitada, queimada com tochas, teve seus seios arrancados e foi colocada em um barril cheio de cacos de vidro e rolada pela rua.</p><p class="mt-4">Conta a tradição que, durante as torturas, uma pomba branca saiu de sua boca no momento de sua morte, simbolizando sua alma pura subindo ao céu. Uma neve milagrosa caiu sobre Barcelona, cobrindo seu corpo martirizado. Seu martírio ocorreu em 12 de fevereiro de 304. É co-padroeira de Barcelona junto com N.S. da Mercê, e padroeira dos marinheiros.</p><p class="mt-4"><b>Oração:</b> Santa Eulália, virgem corajosa e mártir invencível, que aos treze anos preferistes a morte à negação de Cristo, ensinai-nos a ter coragem para confessar nossa fé. Intercedei pelos jovens para que permaneçam fiéis a Deus mesmo diante das pressões do mundo. Protegei a cidade de Barcelona e todos os navegantes. Amém.</p><p class="mt-2 italic">Santa Eulália, rogai por nós.</p>', isMartyr: true }] },
-  { day: 13, month: 'Fevereiro', saints: [{ name: 'Santa Catarina Ricci', imageUrl: '/images/santos/ext_274ca8959e07.png', story: '<h4>Mística Dominicana - Estigmatizada</h4><p>Santa Catarina de Ricci nasceu em Florença, Itália, em 1522, com o nome de Alexandrina de Ricci. Aos seis anos perdeu a mãe e foi educada por uma tia religiosa. Aos treze anos, contra a vontade do pai que desejava casá-la, ingressou no convento dominicano de Prato, adotando o nome de Catarina em honra a Santa Catarina de Siena.</p><p class="mt-4">Desde jovem, demonstrou extraordinária devoção à Paixão de Cristo. A partir de 1542, aos 20 anos, começou a experimentar êxtases místicos que duravam 28 horas, todas as quintas-feiras ao meio-dia até as sextas-feiras às 16h, revivendo em espírito toda a Paixão de Jesus, desde a agonia no Getsêmani até a morte na cruz. Estes êxtases se repetiram semanalmente durante doze anos consecutivos.</p><p class="mt-4">Em 1542, recebeu os estigmas - as cinco chagas de Cristo - que permaneceram visíveis pelo resto de sua vida. Também recebeu a coroa de espinhos invisível, que lhe causava intensas dores de cabeça. Durante seus êxtases, era vista conversando com Jesus, Maria e os santos. Muitos vinham de longe para testemunhar estes fenômenos místicos, incluindo três futuros papas: Marcelo II, Clemente VIII e Leão XI.</p><p class="mt-4">Apesar destes dons extraordinários, Catarina permaneceu humilde e dedicada ao serviço de sua comunidade. Foi eleita prioresa aos 30 anos e governou o convento com sabedoria por muitos anos. Mantinha correspondência com São Filipe Neri e São Carlos Borromeu. Faleceu em 2 de fevereiro de 1590, aos 68 anos. Foi canonizada em 1746 pelo Papa Bento XIV.</p><p class="mt-4"><b>Oração:</b> Santa Catarina de Ricci, que vivestes em profunda união com Cristo crucificado, ensinai-nos a meditar com amor na Paixão do Senhor. Alcançai-nos a graça de suportar nossas dores unindo-as aos sofrimentos de Jesus. Intercedei por todos que buscam uma vida de oração contemplativa. Amém.</p><p class="mt-2 italic">Santa Catarina de Ricci, rogai por nós.</p>' }] },
-  { day: 14, month: 'Fevereiro', saints: [{ name: 'Santos Cirilo e Metódio', imageUrl: '/images/santos/ext_81eef558157b.png', story: '<h4>Apóstolos dos Eslavos - Co-Padroeiros da Europa</h4><p>Cirilo (826-869) e Metódio (815-885) eram irmãos gregos nascidos em Tess alônica, então parte do Império Bizantino. Metódio, o mais velho, era governador de uma província antes de tornar-se monge. Cirilo, batizado como Constantino (adotou o nome Cirilo apenas antes de morrer), era um brilhante intelectual, filósofo e linguista, conhecido como "o Filósofo".</p><p class="mt-4">Em 863, o príncipe Rastislau da Grande Morávia (atual República Tcheca e Eslováquia) pediu ao imperador bizantino missionários que pudessem ensinar o cristianismo na língua eslava. Cirilo e Metódio foram escolhidos para esta missão. Cirilo criou um alfabeto especial - o glagolítico, precursor do cirílico - para transcrever a língua eslava, que até então não tinha forma escrita.</p><p class="mt-4">Os irmãos traduziram a Bíblia e a liturgia para o eslavo antigo, permitindo que os povos eslavos celebrassem a missa em sua própria língua. Esta foi uma inovação revolucionária, pois na época a liturgia era celebrada apenas em latim, grego ou hebraico. Enfrentaram forte oposição de missionários germânicos que defendiam o uso exclusivo do latim.</p><p class="mt-4">Viajaram a Roma para defender seu trabalho. O Papa Adriano II aprovou o uso da língua eslava na liturgia e ordenou Metódio bispo. Cirilo faleceu em Roma em 14 de fevereiro de 869, aos 42 anos. Metódio continuou a missão por mais 16 anos, enfrentando prisão e perseguições, até sua morte em 885. Foram declarados co-padroeiros da Europa por São João Paulo II em 1980, junto com São Bento.</p><p class="mt-4"><b>Oração:</b> Santos Cirilo e Metódio, apóstolos dos eslavos, que levastes a luz do Evangelho a muitos povos e respeitastes suas culturas e línguas, intercedei pela unidade da Europa e pela evangelização de todas as nações. Ensinai-nos a valorizar a diversidade cultural na Igreja. Amém.</p><p class="mt-2 italic">Santos Cirilo e Metódio, rogai por nós.</p>' }] },
-  { day: 15, month: 'Fevereiro', saints: [{ name: 'Santos Faustino e Jovita', imageUrl: '/images/santos/ext_92991a38f12f.png', story: '<h4>Irmãos Mártires de Bréscia</h4><p>Santos Faustino e Jovita eram irmãos nobres da cidade de Bréscia, no norte da Itália, que viveram no século II durante o reinado do imperador Adriano (117-138). Pertenciam a uma família aristocrática romana e, apesar de sua posição privilegiada, converteram-se ao cristianismo e dedicaram suas vidas à evangelização.</p><p class="mt-4">Foram ordenados sacerdotes pelo bispo São Apolônio de Bréscia e tornaram-se pregadores fervorosos, convertendo muitos pagãos ao cristianismo. Sua eloquência e os milagres que realizavam atraíam multidões. Quando o imperador Adriano visitou Bréscia, o prefeito Itálico denunciou os irmãos como perturbadores da ordem pública por pregarem contra os deuses romanos.</p><p class="mt-4">Foram presos e levados diante do imperador, que tentou persuadi-los a renunciar à fé cristã, oferecendo-lhes honras e riquezas. Diante da recusa, foram submetidos a uma série de torturas espetaculares. Segundo a tradição, foram lançados às feras no anfiteatro, mas os animais se recusaram a atacá-los. Foram então jogados em uma fornalha ardente, da qual saíram ilesos. Tentaram afogá-los no rio, mas as águas os sustentaram milagrosamente.</p><p class="mt-4">Vendo que nenhum tormento conseguia vencê-los e que cada milagre convertia mais pessoas ao cristianismo, o imperador ordenou que fossem decapitados. O martírio ocorreu em 15 de fevereiro de 120. Seus corpos foram sepultados em Bréscia, onde uma basílica foi construída em sua honra no século VIII. São padroeiros de Bréscia e invocados contra dores de cabeça.</p><p class="mt-4"><b>Oração:</b> Santos Faustino e Jovita, irmãos unidos na fé e no martírio, que preferistes perder a vida a renunciar a Cristo, intercedei por nós. Fortalecei os laços fraternos em nossas famílias e dai-nos coragem para testemunhar nossa fé. Protegei a cidade de Bréscia e todos que vos invocam. Amém.</p><p class="mt-2 italic">Santos Faustino e Jovita, rogai por nós.</p>', isMartyr: true }] },
-  { day: 16, month: 'Fevereiro', saints: [{ name: 'Santa Juliana', imageUrl: '/images/santos/ext_0c961cb6abb1.png', story: '<h4>Virgem e Mártir de Nicomédia</h4><p>Santa Juliana viveu em Nicomédia (atual Turquia) no início do século IV, durante a grande perseguição do imperador Maximiano (286-305). Nascida em família pagã, converteu-se secretamente ao cristianismo na adolescência e consagrou sua virgindade a Cristo, fazendo voto de castidade perpétua.</p><p class="mt-4">Seu pai, Africano, um senador romano, havia prometido sua mão em casamento a Elêusio, um jovem nobre e oficial do imperador. Quando Juliana revelou sua fé cristã e recusou-se a casar, alegando seu compromisso com Cristo, seu pai ficou furioso. Tentou persuadi-la com promessas e depois com ameaças, mas ela permaneceu firme. Elêusio, apaixonado, propôs converter-se ao cristianismo se ela aceitasse casar-se com ele, mas Juliana respondeu que só se casaria se ele se tornasse cristão de verdade, não por interesse.</p><p class="mt-4">Diante da persistente recusa, seu próprio pai a denunciou às autoridades como cristã. Elêusio, que havia sido nomeado prefeito, foi obrigado a julgá-la. Ainda apaixonado, ofereceu-lhe a liberdade se renunciasse à fé, mas Juliana recusou. Foi então submetida a terríveis torturas: açoitada, queimada com tochas, mergulhada em chumbo derretido e lançada em uma fornalha. Segundo a tradição, saiu ilesa de todos estes tormentos.</p><p class="mt-4">Durante sua prisão, o demônio apareceu-lhe disfarçado de anjo, tentando convencê-la a sacrificar aos ídolos para salvar sua vida. Juliana, discernindo o engano, agarrou o demônio e o espancou com as correntes de sua prisão, obrigando-o a confessar suas artimanhas. Finalmente, foi decapitada em 16 de fevereiro de 304. É invocada contra tentações e como protetora das mulheres em trabalho de parto.</p><p class="mt-4"><b>Oração:</b> Santa Juliana, virgem fiel e mártir corajosa, que resististes às tentações do demônio e às pressões do mundo, ensinai-nos a permanecer firmes em nossa consagração a Cristo. Intercedei pelas jovens que buscam viver a castidade e por todos que enfrentam tentações. Protegei as mulheres grávidas e dai-nos força para vencer o mal. Amém.</p><p class="mt-2 italic">Santa Juliana, rogai por nós.</p>', isMartyr: true }] },
-  { day: 17, month: 'Fevereiro', saints: [{ name: 'Sagrada Face', imageUrl: '/images/santos/ext_c86ee618b478.jpg', story: '<h4>Devoção à Face de Cristo</h4><p>A devoção à Sagrada Face de Jesus contempla o rosto de Cristo desfigurado pelos sofrimentos da Paixão. Tem origem nas revelações de Santa Veronica Giuliani (século XVII) e foi especialmente difundida por Santa Teresinha do Menino Jesus, que adotou o título "da Sagrada Face" em sua profissão religiosa.</p><p class="mt-4">A Irmã Maria de São Pedro, carmelita de Tours (1806-1848), recebeu revelações de Jesus pedindo reparação pelas blasfêmias e profanações do santo Nome de Deus. Jesus mostrou-lhe Sua Face coberta de sangue e lágrimas, pedindo almas que O consolassem. O Papa Leão XIII aprovou esta devoção em 1885, instituindo a festa da Sagrada Face.</p><p class="mt-4">Esta devoção nos convida a meditar nas humilhações que Jesus sofreu: as bofetadas, os cuspes, a coroa de espinhos, o sangue que cobriu Seu rosto. Isaias profetizou: "Não tinha aparência nem beleza... era desprezado e abandonado pelos homens" (Is 53,2-3). Ao contemplar a Face de Jesus desfigurada pelo pecado, somos chamados à conversão e à reparação.</p><p class="mt-4">A Sagrada Face é também associada ao Santo Sudario de Turim e ao Véu de Verônica. É invocada para obter conversão dos pecadores, reparação das blasfêmias e força para suportar humilhações.</p><p class="mt-4"><b>Oração:</b> Ó Jesus, que por amor a nós aceitastes ter Vossa Face adoravel desfigurada pelos sofrimentos da Paixão, dai-nos a graça de reconhecer Vossa presença nos que sofrem. Perdoai as blasfêmias e ofensas contra Vosso santo Nome. Concedei-nos a graça de contemplar Vossa Face gloriosa no céu. Amém.</p><p class="mt-2 italic">Sagrada Face de Jesus, tende piedade de nós.</p>' }] },
-  { day: 18, month: 'Fevereiro', saints: [
-    { name: 'B. João de Fiesole (Fra Angélico)', imageUrl: '/images/santos/ext_6ca08674d4b3.png', story: '<h4>Frade Dominicano e Pintor - Patrono dos Artistas</h4><p>Guido di Pietro nasceu por volta de 1395 em Vicchio, perto de Florença, Itália. Ainda jovem, demonstrou extraordinário talento para a pintura e foi aprendiz de um mestre florentino. Por volta de 1420, aos 25 anos, ingressou no Convento Dominicano de Fiesole, adotando o nome religioso de Fra Giovanni (Frei João). Seus contemporâneos o chamavam de "Fra Giovanni Angélico" (Frei João Angélico) devido à beleza celestial de suas pinturas e à sua santidade de vida.</p><p class="mt-4">Fra Angélico revolucionou a arte sacra ao combinar a técnica renascentista (perspectiva, luz, anatomia) com profunda espiritualidade medieval. Suas obras não eram meras representações artísticas, mas verdadeiras "teologias pintadas". Antes de pintar, sempre orava e jejuava. Dizia: "Quem pinta Cristo deve viver com Cristo." Nunca retocava suas obras, acreditando que a primeira inspiração vinha de Deus. Pintava sempre com lágrimas nos olhos quando representava a Crucificação.</p><p class="mt-4">Entre 1438 e 1445, pintou os afrescos do Convento de San Marco em Florença, sua obra-prima. Decorou 50 celas monásticas, cada uma com uma cena da vida de Cristo para meditação dos frades. Sua "Anunciação" no topo da escadaria é considerada uma das mais belas da história da arte. No Vaticano, pintou a Capela Niccolina (1447-1449) a pedido do Papa Nicolau V. Outras obras célebres incluem "O Juízo Final", "A Coroação da Virgem" e "A Deposição da Cruz".</p><p class="mt-4">Apesar da fama, permaneceu humilde. Recusou o arcebispado de Florença, dizendo que não era digno. Foi prior de San Marco e de Fiesole, sempre combinando vida contemplativa, artística e pastoral. Usava cores luminosas (especialmente azul ultramarino e ouro) que simbolizavam a luz divina. Seus anjos parecem realmente celestiais, daí seu apelido "Angélico".</p><p class="mt-4">Faleceu em Roma em 18 de fevereiro de 1455, aos 60 anos. Foi sepultado na Basílica de Santa Maria sopra Minerva. O Papa João Paulo II o beatificou em 1982 e o proclamou patrono universal dos artistas em 1984. Sua festa litúrgica é celebrada em 18 de fevereiro. Fra Angélico nos ensina que a arte verdadeira é oração, e que a beleza é um caminho para Deus.</p><p class="mt-4"><b>Oração:</b> Beato Fra Angélico, que transformastes vossa arte em oração e vossa vida em obra de arte espiritual, intercedei por todos os artistas para que usem seus talentos para a glória de Deus. Ensinai-nos a ver a beleza divina em todas as coisas e a buscar a santidade em nosso trabalho. Inspirai os pintores, escultores e artistas sacros a criarem obras que elevem as almas a Deus. Amém.</p><p class="mt-2 italic">Beato Fra Angélico, rogai por nós.</p>' },
-    { name: 'São Fláviano de Constantinopla', imageUrl: '/images/santos/sao-flaviano.jpg', imageObjectPosition: 'top', story: '<h4>Patriarca e Mártir da Fé Ortodoxa</h4><p>São Fláviano († 449) foi eleito Patriarca de Constantinopla em 446, destacando-se por sua santidade irrepreensível, zelo pastoral e caridade generosa para com os pobres. Homem de integridade inabalável, recusou-se a pagar o costumeiro suborno de ouro exigido pelo influente e corrupto eunuco Crisáfio da corte imperial, oferecendo em vez disso pães bentos como sinal de comunhão e caridade espiritual.</p><p class="mt-4">Pouco tempo depois, São Fláviano enfrentou corajosamente a heresia do monofisismo propagada pelo abade Eutiques, que negava a verdadeira humanidade de Nosso Senhor Jesus Cristo. Fláviano reuniu um sínodo em 448 que condenou o erro doutrinário e excomungou Eutiques. Em apoio à sua firmeza católica, o Papa São Leão Magno enviou-lhe a célebre carta dogmática <em>Tomo a Fláviano</em>, confirmando a doutrina cristã de que Cristo é perfeito Deus e perfeito Homem em uma só Pessoa divina.</p><p class="mt-4">Em 449, durante o violento e ilegítimo sínodo de Éfeso (conhecido na história da Igreja como o "Latrocínio de Éfeso"), presidido por Dióscoro com apoio armado imperial, São Fláviano foi injustamente deposto e brutalmente espancado. Deportado para o exílio, faleceu poucos dias depois em virtude das graves feridas recebidas em defesa da fé. Dois anos mais tarde, o solene Concílio Ecumênico de Calcedônia (451) reabilitou sua memória para sempre, proclamando-o mártir glorioso da Igreja de Cristo.</p><p class="mt-4"><b>Oração:</b> Ó Deus todo-poderoso, que destes ao santo bispo Fláviano a graça de combater com destemor e entregar a própria vida pela integridade da fé na Encarnação do vosso Filho divino, concedei-nos, por sua maternal intercessão, permanecer sempre firmes na verdadeira doutrina da Igreja e corajosos no testemunho do Evangelho. Por nosso Senhor Jesus Cristo. Amém.</p><p class="mt-2 italic">São Fláviano de Constantinopla, rogai por nós.</p>', isMartyr: true }
-  ] },
-  { day: 19, month: 'Fevereiro', saints: [{ name: 'São Conrado de Parzham', imageUrl: '/images/santos/ext_f234ca430e2d.jpg', story: '<h4>São Conrado de Parzham - O Porteiro dos Pobres</h4><p>João Birndorfer, que tomaria o nome religioso de Conrado, nasceu em 22 de dezembro de 1818 em Parzham, na Baviera (Alemanha), filho caçula de uma família de camponeses profundamente cristãos. Desde criança, destacou-se por sua piedade extraordinária: acordava de madrugada para rezar, passava horas em oração diante do Santíssimo Sacramento e tinha especial devoção à Virgem Maria e a São Francisco de Assis.</p><p class="mt-4">Após a morte dos pais, distribuiu sua herança aos pobres e, aos 31 anos, ingressou como irmão leigo na Ordem dos Frades Menores Capuchinhos no convento de Altötting, famoso santuário mariano da Baviera. Recebeu o nome de Conrado e foi designado para o cargo mais humilde do convento: porteiro.</p><p class="mt-4">Por 41 anos consecutivos, Conrado exerceu esta função com heroíca santidade. A porta do convento era o ponto de encontro de centenas de pobres, mendigos, peregrinos e doentes que vinham ao santuário de Altötting. Conrado recebia a todos com paciência infinita, bondade e alegria, distribuindo pão, roupas e palavras de conforto. Era chamado de "o porteiro dos pobres" e "o anjo da porta".</p><p class="mt-4">Sua vida era de oração contínua. Dormia apenas algumas horas, passando o resto da noite em adoração. Tinha o dom da leitura dos corações e muitos vinham de longe para pedir seu conselho. Apesar de sua humildade extrema, era reconhecido como homem de Deus. Nunca buscou honras ou reconhecimento, preferindo sempre o último lugar.</p><p class="mt-4">Faleceu em 21 de abril de 1894, aos 75 anos, com a coroa do rosário nas mãos. Seu funeral reuniu uma multidão imensa. Foi beatificado em 1930 e canonizado em 1934 pelo Papa Pio XI. É padroeiro dos porteiros e dos pobres, e um dos santos mais populares da Baviera.</p><p class="mt-4"><b>Oração:</b> São Conrado de Parzham, humilde porteiro que abristes a porta do convento a todos os que sofriam, ensinai-nos a servir os pobres com alegria e paciência. Intercedei por todos os que exercem serviços humildes e por todos os que batem à porta pedindo ajuda. Amém.</p><p class="mt-2 italic">São Conrado de Parzham, rogai por nós.</p>' }] },
+  { day: 6, month: 'Fevereiro', saints: [{ name: 'São Paulo Miki e Companheiros', imageUrl: 'https://i.postimg.cc/DwG0dsdS/sao-paulo-miki.png', story: '<h4>Mártires do Japão - 26 Crucificados de Nagasaki</h4><p>São Paulo Miki nasceu em 1564 no Japão, filho de uma família samurai convertida ao cristianismo. Aos cinco anos, foi confiado aos jesuítas e educado em seus colégios. Tornou-se catequista e depois ingressou na Companhia de Jesus. Era um pregador eloquente que converteu muitos japoneses ao cristianismo.</p><p class="mt-4">Em 1587, o xogum Toyotomi Hideyoshi, temendo a influência europeia, proibiu o cristianismo. Em 1596, intensificou a perseguição. Paulo Miki foi preso junto com outros 25 cristãos: 6 missionários franciscanos (incluindo São Pedro Batista), 3 jesuítas japoneses e 17 leigos japoneses, entre eles três jovens coriças de 12, 13 e 14 anos.</p><p class="mt-4">Foram obrigados a caminhar 800 km de Kyoto a Nagasaki no inverno rigoroso, com parte das orelhas cortadas, sendo exibidos em várias cidades como exemplo. Em 5 de fevereiro de 1597, chegaram a Nagasaki. No dia 6, foram crucificados em uma colina (hoje chamada "Colina dos Mártires"). Diferentemente da crucificação romana, foram amarrados e pregados às cruzes que depois foram erguidas, e lanças atravessaram seus corpos.</p><p class="mt-4">Paulo Miki, pregado à cruz, pregou seu último sermão à multidão: "Declaro-vos que não há outro caminho de salvação senão o que seguem os cristãos. Perdoo de coração ao rei e a todos os responsáveis por minha morte, e peço-lhes que aceitem o batismo cristão." Foram os primeiros mártires do Japão canonizados (1862). São padroeiros do Japão.</p><p class="mt-4"><b>Oração:</b> São Paulo Miki e companheiros mártires, que derramastes vosso sangue pela fé em Cristo na terra do sol nascente, intercedei pela evangelização do Japão e de toda a Ásia. Dai-nos coragem para testemunhar Cristo mesmo diante da perseguição. Amém.</p><p class="mt-2 italic">São Paulo Miki e companheiros, rogai por nós.</p>', isMartyr: true }] },
+  { day: 7, month: 'Fevereiro', saints: [{ name: 'Beato Pio IX', imageUrl: 'https://i.postimg.cc/Yqw1WrwV/beato-pio-ix.png', story: '<h4>Papa do Mais Longo Pontificado</h4><p>Giovanni Maria Mastai-Ferretti nasceu em 1792 em Senigallia, Itália. Ordenado sacerdote em 1819, foi nomeado bispo em 1827 e cardeal em 1840. Foi eleito Papa em 1846, adotando o nome Pio IX. Seu pontificado durou 31 anos e 8 meses (1846-1878), o mais longo da história depois de São Pedro.</p><p class="mt-4">Inicialmente visto como liberal, enfrentou a unificação italiana que resultou na perda dos Estados Pontifícios em 1870, tornando-se "prisioneiro do Vaticano". Em 8 de dezembro de 1854, proclamou solenemente o dogma da Imaculada Conceição de Maria, definindo que a Virgem Maria foi concebida sem pecado original. Quatro anos depois, N.S. confirmou este dogma em Lourdes, dizendo a Bernadette: "Eu sou a Imaculada Conceição".</p><p class="mt-4">Em 1864, publicou o "Syllabus" condenando os erros modernos. Convocou o Concílio Vaticano I (1869-1870), que definiu o dogma da infalibilidade papal. Promoveu a devoção ao Sagrado Coração de Jesus, proclamou São José padroeiro da Igreja Universal (1870) e expandiu as missões católicas pelo mundo.</p><p class="mt-4">Apesar das dificuldades políticas, foi um papa profundamente espiritual e mariano. Faleceu em 7 de fevereiro de 1878. Foi beatificado por São João Paulo II em 2000, junto com João XXIII.</p><p class="mt-4"><b>Oração:</b> Beato Pio IX, que defendestes a fé católica em tempos difíceis e proclamastes a Imaculada Conceição de Maria, intercedei pela Igreja e pelos Papas. Ensinai-nos a permanecer fiéis à doutrina de Cristo mesmo diante das pressões do mundo. Amém.</p><p class="mt-2 italic">Beato Pio IX, rogai por nós.</p>' }] },
+  { day: 8, month: 'Fevereiro', saints: [{ name: 'Santa Josefina Bakhita', imageUrl: 'https://iili.io/f6UqHve.png', story: '<h4>Da Escravidão à Santidade - Padroeira do Sudão</h4><p>Josefina Bakhita nasceu em 1869 em Darfur, Sudão. Aos 7 anos, foi raptada por traficantes de escravos que a separaram de sua família. Foi vendida e revendida várias vezes, sofrendo torturas terríveis. Um de seus "donos" mandou marcar seu corpo com 114 cicatrizes usando lâminas e sal. Ela nem lembrava seu nome verdadeiro; "Bakhita" (sortuda) foi o apelido dado pelos escravizadores.</p><p class="mt-4">Em 1883, foi comprada por um cônsul italiano, Callisto Legnani, que a tratou com bondade. Quando ele retornou à Itália em 1885, levou Bakhita consigo. Lá, ela foi confiada a uma família amiga e conheceu as Irmãs Canossianas. Pela primeira vez, ouviu falar de Deus que a amava. Exclamou: "Vendo o sol, a lua e as estrelas, eu dizia: quem será o dono de todas estas coisas belas? E sentia uma grande vontade de vê-Lo, conhecê-Lo e prestá-Lo homenagem."</p><p class="mt-4">Foi batizada em 9 de janeiro de 1890, recebendo o nome de Josefina Margarida Fortunata. Quando sua "dona" quis levá-la de volta ao Sudão, Bakhita recusou-se. Um tribunal italiano declarou que, como a escravidão era ilegal na Itália, ela era livre. Em 1896, tornou-se religiosa canossiana. Viveu 50 anos como religiosa, servindo como porteira e cozinheira, sempre com um sorriso radiante.</p><p class="mt-4">Dizia: "Se eu encontrasse os escravizadores que me raptaram e torturaram, ajoelhar-me-ia para beijar suas mãos, porque, se não tivesse acontecido isso, não seria cristã e religiosa." Faleceu em 8 de fevereiro de 1947. Foi canonizada por São João Paulo II em 2000. É padroeira do Sudão e das vítimas do tráfico humano.</p><p class="mt-4"><b>Oração:</b> Santa Josefina Bakhita, que do sofrimento da escravidão chegastes à liberdade dos filhos de Deus, intercedei por todas as vítimas do tráfico humano e da escravidão moderna. Ensinai-nos o perdão e a gratidão. Protegei o povo do Sudão e de toda a África. Amém.</p><p class="mt-2 italic">Santa Josefina Bakhita, rogai por nós.</p>' }] },
+  { day: 9, month: 'Fevereiro', saints: [{ name: 'Santa Apolônia', imageUrl: 'https://i.postimg.cc/Vv0bbh7w/santa-apolonia.png', story: '<h4>Virgem e Mártir - Padroeira dos Dentistas</h4><p>Santa Apolônia foi uma diáconisa cristã que viveu em Alexandria, Egito, no século III. Durante uma revolta anticristã instigada por um poeta pagão, foi capturada por uma multidão furiosa junto com outros cristãos. Já idosa, foi brutalmente torturada.</p><p class="mt-4">Os perseguidores arrancaram todos os seus dentes com tenazes e quebraram sua mandíbula. Ameaçaram queimar-lhe viva se não renunciasse à fé cristã. Apolônia pediu um momento para "considerar" a proposta. Quando a soltaram, surpreendeu a todos lançando-se voluntariamente nas chamas, preferindo morrer a negar Cristo. Seu martírio ocorreu por volta do ano 249, durante a perseguição do imperador Décio.</p><p class="mt-4">Tornou-se padroeira dos dentistas, higienistas dentais e de todos que sofrem de dores de dente. É invocada contra doenças dentais e bucais. Sua coragem extraordinária inspirou gerações de cristãos a permanecerem firmes na fé mesmo sob as mais terríveis torturas.</p><p class="mt-4"><b>Oração:</b> Santa Apolônia, virgem e mártir corajosa, que suportastes terríveis tormentos sem renunciar a Cristo, intercedei por nós. Protegei-nos das dores de dente e de todas as enfermidades da boca. Dai-nos força para suportar nossas dores com paciência e fé. Amém.</p><p class="mt-2 italic">Santa Apolônia, rogai por nós.</p>', isMartyr: true }] },
+  { day: 10, month: 'Fevereiro', saints: [{ name: 'Santa Escolástica', imageUrl: 'https://i.postimg.cc/SsvMR4fv/santa-escolastica.png', story: '<h4>Irmã de São Bento - Fundadora das Beneditinas</h4><p>Santa Escolástica nasceu em Núrsia, Itália, por volta do ano 480, irmã gêmea de São Bento de Núrsia. Desde jovem consagrou-se a Deus, tornando-se uma das primeiras mulheres a viver a vida religiosa segundo a Regra Beneditina. É considerada a fundadora da rama feminina da Ordem Beneditina.</p><p class="mt-4">Estabeleceu seu mosteiro em Plômbara, próximo a Monte Cassino, onde seu irmão havia fundado o famoso mosteiro beneditino. Escolástica e Bento encontravam-se uma vez por ano em uma casa a meio caminho entre os dois mostérios, onde passavam o dia em oração e conversas espirituais sobre Deus.</p><p class="mt-4">O episódio mais famoso de sua vida ocorreu em seu último encontro com Bento. Pressentindo que seria a última vez que se veriam nesta vida, pediu ao irmão que ficasse a noite toda conversando sobre as coisas do céu. Bento recusou, pois sua regra não permitia passar a noite fora do mosteiro. Escolástica então inclinou a cabeça e orou. Imediatamente desabou uma tempestade tão violenta que Bento não pôde partir. Ele exclamou: "Que Deus te perdoe, irmã! O que fizeste?" Ela respondeu: "Pedi-te um favor e não me atendeste. Pedi a Deus e Ele me atendeu."</p><p class="mt-4">Três dias depois, Bento teve uma visão de sua alma subindo ao céu em forma de pomba. Escolástica faleceu em 10 de fevereiro de 547. São Gregório Magno, ao narrar este episódio, comentou: "Não é de admirar que ela, que amava mais, pudesse mais." É padroeira contra tempestades e invocada para obter a chuva.</p><p class="mt-4"><b>Oração:</b> Santa Escolástica, que amastes a Deus acima de tudo e encontrastes nÉle vossa maior alegria, ensinai-nos a buscar as coisas do céu. Intercedei por todas as religiosas beneditinas e por todos que buscam viver em oração e contemplação. Amém.</p><p class="mt-2 italic">Santa Escolástica, rogai por nós.</p>' }] },
+  { day: 11, month: 'Fevereiro', saints: [{ name: 'N.S. de Lourdes', imageUrl: 'https://iili.io/f6UfbG2.jpg', story: '<h4>Aparições em Lourdes - Eu Sou a Imaculada Conceição</h4><p>Em 11 de fevereiro de 1858, N.S. apareceu pela primeira vez a Bernadette Soubirous, uma menina pobre de 14 anos, na gruta de Massabielle, em Lourdes, França. Ao todo, foram 18 aparições entre fevereiro e julho daquele ano.</p><p class="mt-4">Na terceira aparição, a "Bela Senhora" pediu a Bernadette que voltasse à gruta durante quinze dias. Pediu oração pelos pecadores e penitência. Na nona aparição (25 de fevereiro), mandou Bernadette cavar o chão com as mãos. Brotou uma fonte que hoje produz 120 mil litros de água por dia, conhecida por inúmeras curas milagrosas.</p><p class="mt-4">Na décima sexta aparição (25 de março), quando Bernadette insistiu em saber seu nome, a Senhora respondeu em dialeto local: "Que soy era Immaculada Councepciou" (Eu sou a Imaculada Conceição). Isto ocorreu apenas quatro anos após o Papa Pio IX ter proclamado o dogma da Imaculada Conceição (1854), que Bernadette, pobre e sem instrução, desconhecia.</p><p class="mt-4">As aparições foram reconhecidas pela Igreja em 1862. Lourdes tornou-se um dos maiores santuários marianos do mundo, visitado por milhões de peregrinos anualmente. Até hoje, 70 curas milagrosas foram oficialmente reconhecidas pela Igreja, entre milhares de curas físicas e espirituais relatadas. Bernadette tornou-se religiosa e foi canonizada em 1933.</p><p class="mt-4">N.S. de Lourdes é padroeira dos doentes e invocada para obter curas. O dia 11 de fevereiro foi instituído por São João Paulo II como Dia Mundial do Enfermo.</p><p class="mt-4"><b>Oração:</b> Ó Maria Imaculada, que vos dignastes aparecer em Lourdes à humilde Bernadette, trazendo uma mensagem de oração e penitência, olhai com bondade para nós, vossos filhos. Alcançai-nos a cura de nossas enfermidades físicas e espirituais. Ensinai-nos a aceitar com amor a vontade de Deus. Amém.</p><p class="mt-2 italic">N.S. de Lourdes, rogai por nós.</p>' }] },
+  { day: 12, month: 'Fevereiro', saints: [{ name: 'Santa Eulália', imageUrl: 'https://i.postimg.cc/02FrwZmk/santa-eulalia.png', story: '<h4>Virgem e Mártir de Barcelona</h4><p>Santa Eulália nasceu em Barcelona, Espanha, por volta do ano 290, em uma família cristã. Desde muito jovem, destacou-se por sua fé ardente e pureza de vida. Quando o imperador Diocleciano desencadeou a mais violenta perseguição contra os cristãos (303-305), Eulália tinha apenas 13 anos.</p><p class="mt-4">Ao saber que o governador Daciano estava em Barcelona exigindo que os cristãos renunciassem à fé, Eulália, contra a vontade de seus pais que a haviam escondido no campo, fugiu de casa e apresentou-se corajosamente diante do tribunal. Repreendeu o governador por sua crueldade e declarou abertamente sua fé em Cristo, recusando-se a oferecer sacrifícios aos deuses pagãos.</p><p class="mt-4">Daciano, impressionado com sua beleza e juventude, tentou persuadi-la com promessas e ameaças. Diante de sua firme recusa, ordenou que fosse submetida a treze torturas diferentes, uma para cada ano de sua idade. Entre os tormentos, foi açoitada, queimada com tochas, teve seus seios arrancados e foi colocada em um barril cheio de cacos de vidro e rolada pela rua.</p><p class="mt-4">Conta a tradição que, durante as torturas, uma pomba branca saiu de sua boca no momento de sua morte, simbolizando sua alma pura subindo ao céu. Uma neve milagrosa caiu sobre Barcelona, cobrindo seu corpo martirizado. Seu martírio ocorreu em 12 de fevereiro de 304. É co-padroeira de Barcelona junto com N.S. da Mercê, e padroeira dos marinheiros.</p><p class="mt-4"><b>Oração:</b> Santa Eulália, virgem corajosa e mártir invencível, que aos treze anos preferistes a morte à negação de Cristo, ensinai-nos a ter coragem para confessar nossa fé. Intercedei pelos jovens para que permaneçam fiéis a Deus mesmo diante das pressões do mundo. Protegei a cidade de Barcelona e todos os navegantes. Amém.</p><p class="mt-2 italic">Santa Eulália, rogai por nós.</p>', isMartyr: true }] },
+  { day: 13, month: 'Fevereiro', saints: [{ name: 'Santa Catarina Ricci', imageUrl: 'https://i.postimg.cc/XN2rVnYw/santa-catarina-ricci.png', story: '<h4>Mística Dominicana - Estigmatizada</h4><p>Santa Catarina de Ricci nasceu em Florença, Itália, em 1522, com o nome de Alexandrina de Ricci. Aos seis anos perdeu a mãe e foi educada por uma tia religiosa. Aos treze anos, contra a vontade do pai que desejava casá-la, ingressou no convento dominicano de Prato, adotando o nome de Catarina em honra a Santa Catarina de Siena.</p><p class="mt-4">Desde jovem, demonstrou extraordinária devoção à Paixão de Cristo. A partir de 1542, aos 20 anos, começou a experimentar êxtases místicos que duravam 28 horas, todas as quintas-feiras ao meio-dia até as sextas-feiras às 16h, revivendo em espírito toda a Paixão de Jesus, desde a agonia no Getsêmani até a morte na cruz. Estes êxtases se repetiram semanalmente durante doze anos consecutivos.</p><p class="mt-4">Em 1542, recebeu os estigmas - as cinco chagas de Cristo - que permaneceram visíveis pelo resto de sua vida. Também recebeu a coroa de espinhos invisível, que lhe causava intensas dores de cabeça. Durante seus êxtases, era vista conversando com Jesus, Maria e os santos. Muitos vinham de longe para testemunhar estes fenômenos místicos, incluindo três futuros papas: Marcelo II, Clemente VIII e Leão XI.</p><p class="mt-4">Apesar destes dons extraordinários, Catarina permaneceu humilde e dedicada ao serviço de sua comunidade. Foi eleita prioresa aos 30 anos e governou o convento com sabedoria por muitos anos. Mantinha correspondência com São Filipe Neri e São Carlos Borromeu. Faleceu em 2 de fevereiro de 1590, aos 68 anos. Foi canonizada em 1746 pelo Papa Bento XIV.</p><p class="mt-4"><b>Oração:</b> Santa Catarina de Ricci, que vivestes em profunda união com Cristo crucificado, ensinai-nos a meditar com amor na Paixão do Senhor. Alcançai-nos a graça de suportar nossas dores unindo-as aos sofrimentos de Jesus. Intercedei por todos que buscam uma vida de oração contemplativa. Amém.</p><p class="mt-2 italic">Santa Catarina de Ricci, rogai por nós.</p>' }] },
+  { day: 14, month: 'Fevereiro', saints: [{ name: 'Santos Cirilo e Metódio', imageUrl: 'https://i.postimg.cc/7Z30VpwW/sao-cirilo-metodio.png', story: '<h4>Apóstolos dos Eslavos - Co-Padroeiros da Europa</h4><p>Cirilo (826-869) e Metódio (815-885) eram irmãos gregos nascidos em Tess alônica, então parte do Império Bizantino. Metódio, o mais velho, era governador de uma província antes de tornar-se monge. Cirilo, batizado como Constantino (adotou o nome Cirilo apenas antes de morrer), era um brilhante intelectual, filósofo e linguista, conhecido como "o Filósofo".</p><p class="mt-4">Em 863, o príncipe Rastislau da Grande Morávia (atual República Tcheca e Eslováquia) pediu ao imperador bizantino missionários que pudessem ensinar o cristianismo na língua eslava. Cirilo e Metódio foram escolhidos para esta missão. Cirilo criou um alfabeto especial - o glagolítico, precursor do cirílico - para transcrever a língua eslava, que até então não tinha forma escrita.</p><p class="mt-4">Os irmãos traduziram a Bíblia e a liturgia para o eslavo antigo, permitindo que os povos eslavos celebrassem a missa em sua própria língua. Esta foi uma inovação revolucionária, pois na época a liturgia era celebrada apenas em latim, grego ou hebraico. Enfrentaram forte oposição de missionários germânicos que defendiam o uso exclusivo do latim.</p><p class="mt-4">Viajaram a Roma para defender seu trabalho. O Papa Adriano II aprovou o uso da língua eslava na liturgia e ordenou Metódio bispo. Cirilo faleceu em Roma em 14 de fevereiro de 869, aos 42 anos. Metódio continuou a missão por mais 16 anos, enfrentando prisão e perseguições, até sua morte em 885. Foram declarados co-padroeiros da Europa por São João Paulo II em 1980, junto com São Bento.</p><p class="mt-4"><b>Oração:</b> Santos Cirilo e Metódio, apóstolos dos eslavos, que levastes a luz do Evangelho a muitos povos e respeitastes suas culturas e línguas, intercedei pela unidade da Europa e pela evangelização de todas as nações. Ensinai-nos a valorizar a diversidade cultural na Igreja. Amém.</p><p class="mt-2 italic">Santos Cirilo e Metódio, rogai por nós.</p>' }] },
+  { day: 15, month: 'Fevereiro', saints: [{ name: 'Santos Faustino e Jovita', imageUrl: 'https://i.postimg.cc/7LX7v0CF/santos-faustino-jovita.png', story: '<h4>Irmãos Mártires de Bréscia</h4><p>Santos Faustino e Jovita eram irmãos nobres da cidade de Bréscia, no norte da Itália, que viveram no século II durante o reinado do imperador Adriano (117-138). Pertenciam a uma família aristocrática romana e, apesar de sua posição privilegiada, converteram-se ao cristianismo e dedicaram suas vidas à evangelização.</p><p class="mt-4">Foram ordenados sacerdotes pelo bispo São Apolônio de Bréscia e tornaram-se pregadores fervorosos, convertendo muitos pagãos ao cristianismo. Sua eloquência e os milagres que realizavam atraíam multidões. Quando o imperador Adriano visitou Bréscia, o prefeito Itálico denunciou os irmãos como perturbadores da ordem pública por pregarem contra os deuses romanos.</p><p class="mt-4">Foram presos e levados diante do imperador, que tentou persuadi-los a renunciar à fé cristã, oferecendo-lhes honras e riquezas. Diante da recusa, foram submetidos a uma série de torturas espetaculares. Segundo a tradição, foram lançados às feras no anfiteatro, mas os animais se recusaram a atacá-los. Foram então jogados em uma fornalha ardente, da qual saíram ilesos. Tentaram afogá-los no rio, mas as águas os sustentaram milagrosamente.</p><p class="mt-4">Vendo que nenhum tormento conseguia vencê-los e que cada milagre convertia mais pessoas ao cristianismo, o imperador ordenou que fossem decapitados. O martírio ocorreu em 15 de fevereiro de 120. Seus corpos foram sepultados em Bréscia, onde uma basílica foi construída em sua honra no século VIII. São padroeiros de Bréscia e invocados contra dores de cabeça.</p><p class="mt-4"><b>Oração:</b> Santos Faustino e Jovita, irmãos unidos na fé e no martírio, que preferistes perder a vida a renunciar a Cristo, intercedei por nós. Fortalecei os laços fraternos em nossas famílias e dai-nos coragem para testemunhar nossa fé. Protegei a cidade de Bréscia e todos que vos invocam. Amém.</p><p class="mt-2 italic">Santos Faustino e Jovita, rogai por nós.</p>', isMartyr: true }] },
+  { day: 16, month: 'Fevereiro', saints: [{ name: 'Santa Juliana', imageUrl: 'https://i.postimg.cc/7Yffhj5g/santa-juliana.png', story: '<h4>Virgem e Mártir de Nicomédia</h4><p>Santa Juliana viveu em Nicomédia (atual Turquia) no início do século IV, durante a grande perseguição do imperador Maximiano (286-305). Nascida em família pagã, converteu-se secretamente ao cristianismo na adolescência e consagrou sua virgindade a Cristo, fazendo voto de castidade perpétua.</p><p class="mt-4">Seu pai, Africano, um senador romano, havia prometido sua mão em casamento a Elêusio, um jovem nobre e oficial do imperador. Quando Juliana revelou sua fé cristã e recusou-se a casar, alegando seu compromisso com Cristo, seu pai ficou furioso. Tentou persuadi-la com promessas e depois com ameaças, mas ela permaneceu firme. Elêusio, apaixonado, propôs converter-se ao cristianismo se ela aceitasse casar-se com ele, mas Juliana respondeu que só se casaria se ele se tornasse cristão de verdade, não por interesse.</p><p class="mt-4">Diante da persistente recusa, seu próprio pai a denunciou às autoridades como cristã. Elêusio, que havia sido nomeado prefeito, foi obrigado a julgá-la. Ainda apaixonado, ofereceu-lhe a liberdade se renunciasse à fé, mas Juliana recusou. Foi então submetida a terríveis torturas: açoitada, queimada com tochas, mergulhada em chumbo derretido e lançada em uma fornalha. Segundo a tradição, saiu ilesa de todos estes tormentos.</p><p class="mt-4">Durante sua prisão, o demônio apareceu-lhe disfarçado de anjo, tentando convencê-la a sacrificar aos ídolos para salvar sua vida. Juliana, discernindo o engano, agarrou o demônio e o espancou com as correntes de sua prisão, obrigando-o a confessar suas artimanhas. Finalmente, foi decapitada em 16 de fevereiro de 304. É invocada contra tentações e como protetora das mulheres em trabalho de parto.</p><p class="mt-4"><b>Oração:</b> Santa Juliana, virgem fiel e mártir corajosa, que resististes às tentações do demônio e às pressões do mundo, ensinai-nos a permanecer firmes em nossa consagração a Cristo. Intercedei pelas jovens que buscam viver a castidade e por todos que enfrentam tentações. Protegei as mulheres grávidas e dai-nos força para vencer o mal. Amém.</p><p class="mt-2 italic">Santa Juliana, rogai por nós.</p>', isMartyr: true }] },
+  { day: 17, month: 'Fevereiro', saints: [{ name: 'Sagrada Face', imageUrl: 'https://iili.io/f6UfDCl.jpg', story: '<h4>Devoção à Face de Cristo</h4><p>A devoção à Sagrada Face de Jesus contempla o rosto de Cristo desfigurado pelos sofrimentos da Paixão. Tem origem nas revelações de Santa Veronica Giuliani (século XVII) e foi especialmente difundida por Santa Teresinha do Menino Jesus, que adotou o título "da Sagrada Face" em sua profissão religiosa.</p><p class="mt-4">A Irmã Maria de São Pedro, carmelita de Tours (1806-1848), recebeu revelações de Jesus pedindo reparação pelas blasfêmias e profanações do santo Nome de Deus. Jesus mostrou-lhe Sua Face coberta de sangue e lágrimas, pedindo almas que O consolassem. O Papa Leão XIII aprovou esta devoção em 1885, instituindo a festa da Sagrada Face.</p><p class="mt-4">Esta devoção nos convida a meditar nas humilhações que Jesus sofreu: as bofetadas, os cuspes, a coroa de espinhos, o sangue que cobriu Seu rosto. Isaias profetizou: "Não tinha aparência nem beleza... era desprezado e abandonado pelos homens" (Is 53,2-3). Ao contemplar a Face de Jesus desfigurada pelo pecado, somos chamados à conversão e à reparação.</p><p class="mt-4">A Sagrada Face é também associada ao Santo Sudario de Turim e ao Véu de Verônica. É invocada para obter conversão dos pecadores, reparação das blasfêmias e força para suportar humilhações.</p><p class="mt-4"><b>Oração:</b> Ó Jesus, que por amor a nós aceitastes ter Vossa Face adoravel desfigurada pelos sofrimentos da Paixão, dai-nos a graça de reconhecer Vossa presença nos que sofrem. Perdoai as blasfêmias e ofensas contra Vosso santo Nome. Concedei-nos a graça de contemplar Vossa Face gloriosa no céu. Amém.</p><p class="mt-2 italic">Sagrada Face de Jesus, tende piedade de nós.</p>' }] },
+  {
+    day: 18, month: 'Fevereiro', saints: [
+      { name: 'B. João de Fiesole (Fra Angélico)', imageUrl: 'https://i.postimg.cc/Y0Sj1sbt/fra-angelico.png', story: '<h4>Frade Dominicano e Pintor - Patrono dos Artistas</h4><p>Guido di Pietro nasceu por volta de 1395 em Vicchio, perto de Florença, Itália. Ainda jovem, demonstrou extraordinário talento para a pintura e foi aprendiz de um mestre florentino. Por volta de 1420, aos 25 anos, ingressou no Convento Dominicano de Fiesole, adotando o nome religioso de Fra Giovanni (Frei João). Seus contemporâneos o chamavam de "Fra Giovanni Angélico" (Frei João Angélico) devido à beleza celestial de suas pinturas e à sua santidade de vida.</p><p class="mt-4">Fra Angélico revolucionou a arte sacra ao combinar a técnica renascentista (perspectiva, luz, anatomia) com profunda espiritualidade medieval. Suas obras não eram meras representações artísticas, mas verdadeiras "teologias pintadas". Antes de pintar, sempre orava e jejuava. Dizia: "Quem pinta Cristo deve viver com Cristo." Nunca retocava suas obras, acreditando que a primeira inspiração vinha de Deus. Pintava sempre com lágrimas nos olhos quando representava a Crucificação.</p><p class="mt-4">Entre 1438 e 1445, pintou os afrescos do Convento de San Marco em Florença, sua obra-prima. Decorou 50 celas monásticas, cada uma com uma cena da vida de Cristo para meditação dos frades. Sua "Anunciação" no topo da escadaria é considerada uma das mais belas da história da arte. No Vaticano, pintou a Capela Niccolina (1447-1449) a pedido do Papa Nicolau V. Outras obras célebres incluem "O Juízo Final", "A Coroação da Virgem" e "A Deposição da Cruz".</p><p class="mt-4">Apesar da fama, permaneceu humilde. Recusou o arcebispado de Florença, dizendo que não era digno. Foi prior de San Marco e de Fiesole, sempre combinando vida contemplativa, artística e pastoral. Usava cores luminosas (especialmente azul ultramarino e ouro) que simbolizavam a luz divina. Seus anjos parecem realmente celestiais, daí seu apelido "Angélico".</p><p class="mt-4">Faleceu em Roma em 18 de fevereiro de 1455, aos 60 anos. Foi sepultado na Basílica de Santa Maria sopra Minerva. O Papa João Paulo II o beatificou em 1982 e o proclamou patrono universal dos artistas em 1984. Sua festa litúrgica é celebrada em 18 de fevereiro. Fra Angélico nos ensina que a arte verdadeira é oração, e que a beleza é um caminho para Deus.</p><p class="mt-4"><b>Oração:</b> Beato Fra Angélico, que transformastes vossa arte em oração e vossa vida em obra de arte espiritual, intercedei por todos os artistas para que usem seus talentos para a glória de Deus. Ensinai-nos a ver a beleza divina em todas as coisas e a buscar a santidade em nosso trabalho. Inspirai os pintores, escultores e artistas sacros a criarem obras que elevem as almas a Deus. Amém.</p><p class="mt-2 italic">Beato Fra Angélico, rogai por nós.</p>' },
+      { name: 'São Fláviano de Constantinopla', imageUrl: '/images/santos/sao-flaviano.jpg', imageObjectPosition: 'top', story: '<h4>Patriarca e Mártir da Fé Ortodoxa</h4><p>São Fláviano († 449) foi eleito Patriarca de Constantinopla em 446, destacando-se por sua santidade irrepreensível, zelo pastoral e caridade generosa para com os pobres. Homem de integridade inabalável, recusou-se a pagar o costumeiro suborno de ouro exigido pelo influente e corrupto eunuco Crisáfio da corte imperial, oferecendo em vez disso pães bentos como sinal de comunhão e caridade espiritual.</p><p class="mt-4">Pouco tempo depois, São Fláviano enfrentou corajosamente a heresia do monofisismo propagada pelo abade Eutiques, que negava a verdadeira humanidade de Nosso Senhor Jesus Cristo. Fláviano reuniu um sínodo em 448 que condenou o erro doutrinário e excomungou Eutiques. Em apoio à sua firmeza católica, o Papa São Leão Magno enviou-lhe a célebre carta dogmática <em>Tomo a Fláviano</em>, confirmando a doutrina cristã de que Cristo é perfeito Deus e perfeito Homem em uma só Pessoa divina.</p><p class="mt-4">Em 449, durante o violento e ilegítimo sínodo de Éfeso (conhecido na história da Igreja como o "Latrocínio de Éfeso"), presidido por Dióscoro com apoio armado imperial, São Fláviano foi injustamente deposto e brutalmente espancado. Deportado para o exílio, faleceu poucos dias depois em virtude das graves feridas recebidas em defesa da fé. Dois anos mais tarde, o solene Concílio Ecumênico de Calcedônia (451) reabilitou sua memória para sempre, proclamando-o mártir glorioso da Igreja de Cristo.</p><p class="mt-4"><b>Oração:</b> Ó Deus todo-poderoso, que destes ao santo bispo Fláviano a graça de combater com destemor e entregar a própria vida pela integridade da fé na Encarnação do vosso Filho divino, concedei-nos, por sua maternal intercessão, permanecer sempre firmes na verdadeira doutrina da Igreja e corajosos no testemunho do Evangelho. Por nosso Senhor Jesus Cristo. Amém.</p><p class="mt-2 italic">São Fláviano de Constantinopla, rogai por nós.</p>', isMartyr: true }
+    ]
+  },
+  { day: 19, month: 'Fevereiro', saints: [{ name: 'São Conrado de Parzham', imageUrl: 'https://i.postimg.cc/JzVjj1VS/sao-conrado.jpg', story: '<h4>São Conrado de Parzham - O Porteiro dos Pobres</h4><p>João Birndorfer, que tomaria o nome religioso de Conrado, nasceu em 22 de dezembro de 1818 em Parzham, na Baviera (Alemanha), filho caçula de uma família de camponeses profundamente cristãos. Desde criança, destacou-se por sua piedade extraordinária: acordava de madrugada para rezar, passava horas em oração diante do Santíssimo Sacramento e tinha especial devoção à Virgem Maria e a São Francisco de Assis.</p><p class="mt-4">Após a morte dos pais, distribuiu sua herança aos pobres e, aos 31 anos, ingressou como irmão leigo na Ordem dos Frades Menores Capuchinhos no convento de Altötting, famoso santuário mariano da Baviera. Recebeu o nome de Conrado e foi designado para o cargo mais humilde do convento: porteiro.</p><p class="mt-4">Por 41 anos consecutivos, Conrado exerceu esta função com heroíca santidade. A porta do convento era o ponto de encontro de centenas de pobres, mendigos, peregrinos e doentes que vinham ao santuário de Altötting. Conrado recebia a todos com paciência infinita, bondade e alegria, distribuindo pão, roupas e palavras de conforto. Era chamado de "o porteiro dos pobres" e "o anjo da porta".</p><p class="mt-4">Sua vida era de oração contínua. Dormia apenas algumas horas, passando o resto da noite em adoração. Tinha o dom da leitura dos corações e muitos vinham de longe para pedir seu conselho. Apesar de sua humildade extrema, era reconhecido como homem de Deus. Nunca buscou honras ou reconhecimento, preferindo sempre o último lugar.</p><p class="mt-4">Faleceu em 21 de abril de 1894, aos 75 anos, com a coroa do rosário nas mãos. Seu funeral reuniu uma multidão imensa. Foi beatificado em 1930 e canonizado em 1934 pelo Papa Pio XI. É padroeiro dos porteiros e dos pobres, e um dos santos mais populares da Baviera.</p><p class="mt-4"><b>Oração:</b> São Conrado de Parzham, humilde porteiro que abristes a porta do convento a todos os que sofriam, ensinai-nos a servir os pobres com alegria e paciência. Intercedei por todos os que exercem serviços humildes e por todos os que batem à porta pedindo ajuda. Amém.</p><p class="mt-2 italic">São Conrado de Parzham, rogai por nós.</p>' }] },
 
-  { day: 20, month: 'Fevereiro', saints: [{ name: 'Santos Francisco e Jacinta Marto', imageUrl: '/images/santos/ext_8d8d6bbd694c.jpg', story: '<h4>Santos Francisco e Jacinta Marto - Os Pastorinhos de Fátima</h4><p>Francisco e Jacinta Marto eram irmãos, filhos de Manuel Pedro Marto e Olímpia de Jesus, nascidos em Aljustrel, aldeia próxima a Fátima, Portugal. Francisco nasceu em 11 de junho de 1908 e Jacinta em 11 de março de 1910. Eram primos de Lúcia dos Santos, com quem pastoreavam ovelhas nos campos de Cova da Iria.</p><p class="mt-4">Em 13 de maio de 1917, junto com Lúcia, os três pastorinhos viram pela primeira vez N.S., que se apresentou como "a Senhora do Rosário". As aparições se repetiram nos dias 13 de cada mês até outubro de 1917, quando ocorreu o famoso Milagre do Sol, testemunhado por cerca de 70.000 pessoas. N.S. revelou três segredos e pediu oração, penitência e consagração ao Imaculado Coração de Maria.</p><p class="mt-4">Francisco era um menino contemplativo e silencioso. Após as aparições, passou horas em oração diante do Santíssimo Sacramento, querendo "consolar a Jesus" que via tão triste. Aceitou com alegria os sofrimentos que N.S. lhe havia anunciado. Contraiu gripe espanhola e faleceu em 4 de abril de 1919, aos 10 anos, com expressão de paz no rosto.</p><p class="mt-4">Jacinta era a mais jovem e a mais sensível das três videntes. Após as aparições, tornou-se apóstola fervorosa da penitência pelos pecadores. Tinha visões dos sofrimentos dos pecadores no inferno e chorava por eles. Também contraiu gripe espanhola e depois tuberculose óssea. Sofreu operações sem anestesia com heroíca paciência. Faleceu em Lisboa em 20 de fevereiro de 1920, aos 9 anos, sozinha no hospital, como N.S. havia predito.</p><p class="mt-4">João Paulo II beatificou Francisco e Jacinta em 13 de maio de 2000, em Fátima. Francisco e Jacinta foram canonizados pelo Papa Francisco em 13 de maio de 2017, durante as comemorações do centenário das aparições de Fátima. São os santos canonizados mais jovens da história da Igreja que não foram mártires.</p><p class="mt-4"><b>Oração:</b> Santos Francisco e Jacinta, pastorinhos que vistes N.S. e dedicastes vossas curtas vidas à oração e penitência pelos pecadores, intercedei por nós. Ensinai-nos a amar o Imaculado Coração de Maria e a rezar o Rosário com fervor. Amém.</p><p class="mt-2 italic">Santos Francisco e Jacinta, rogai por nós.</p>' }] },
+  { day: 20, month: 'Fevereiro', saints: [{ name: 'Santos Francisco e Jacinta Marto', imageUrl: 'https://i.postimg.cc/HL35GXJ4/santos-francisco-jacinta.jpg', story: '<h4>Santos Francisco e Jacinta Marto - Os Pastorinhos de Fátima</h4><p>Francisco e Jacinta Marto eram irmãos, filhos de Manuel Pedro Marto e Olímpia de Jesus, nascidos em Aljustrel, aldeia próxima a Fátima, Portugal. Francisco nasceu em 11 de junho de 1908 e Jacinta em 11 de março de 1910. Eram primos de Lúcia dos Santos, com quem pastoreavam ovelhas nos campos de Cova da Iria.</p><p class="mt-4">Em 13 de maio de 1917, junto com Lúcia, os três pastorinhos viram pela primeira vez N.S., que se apresentou como "a Senhora do Rosário". As aparições se repetiram nos dias 13 de cada mês até outubro de 1917, quando ocorreu o famoso Milagre do Sol, testemunhado por cerca de 70.000 pessoas. N.S. revelou três segredos e pediu oração, penitência e consagração ao Imaculado Coração de Maria.</p><p class="mt-4">Francisco era um menino contemplativo e silencioso. Após as aparições, passou horas em oração diante do Santíssimo Sacramento, querendo "consolar a Jesus" que via tão triste. Aceitou com alegria os sofrimentos que N.S. lhe havia anunciado. Contraiu gripe espanhola e faleceu em 4 de abril de 1919, aos 10 anos, com expressão de paz no rosto.</p><p class="mt-4">Jacinta era a mais jovem e a mais sensível das três videntes. Após as aparições, tornou-se apóstola fervorosa da penitência pelos pecadores. Tinha visões dos sofrimentos dos pecadores no inferno e chorava por eles. Também contraiu gripe espanhola e depois tuberculose óssea. Sofreu operações sem anestesia com heroíca paciência. Faleceu em Lisboa em 20 de fevereiro de 1920, aos 9 anos, sozinha no hospital, como N.S. havia predito.</p><p class="mt-4">João Paulo II beatificou Francisco e Jacinta em 13 de maio de 2000, em Fátima. Francisco e Jacinta foram canonizados pelo Papa Francisco em 13 de maio de 2017, durante as comemorações do centenário das aparições de Fátima. São os santos canonizados mais jovens da história da Igreja que não foram mártires.</p><p class="mt-4"><b>Oração:</b> Santos Francisco e Jacinta, pastorinhos que vistes N.S. e dedicastes vossas curtas vidas à oração e penitência pelos pecadores, intercedei por nós. Ensinai-nos a amar o Imaculado Coração de Maria e a rezar o Rosário com fervor. Amém.</p><p class="mt-2 italic">Santos Francisco e Jacinta, rogai por nós.</p>' }] },
 
-  { day: 21, month: 'Fevereiro', saints: [{ name: 'São Pedro Damião', imageUrl: '/images/santos/ext_c6f378d30f6f.jpg', story: '<h4>São Pedro Damião - Doutor da Igreja e Reformador</h4><p>Pedro Damião nasceu em Ravena, Itália, por volta do ano 1007, o mais jovem de uma família numerosa. Ficou órfão cedo e foi criado por um irmão mais velho que o tratava como servo. Outro irmão, Damião, arcediago de Ravena, teve compaixão dele e o mandou estudar. Em gratidão, Pedro adotou o sobrenome do irmão bienfeitor, chamando-se Pedro Damião.</p><p class="mt-4">Tornou-se professor renomado em Ravena, mas a vida intelectual não o satisfazia espiritualmente. Aos 28 anos, abandonou a carreira acadêmica e ingressou no mosteiro beneditino de Fonte Avellana, famoso por sua austeridade. Ali viveu como eremita, entregando-se a mortificações severas, jejuns prolongados e oração contínua.</p><p class="mt-4">Eleito prior do mosteiro, transformou-o em centro de reforma monástica e espiritual. Fundou vários eremitérios na Itália central, formando uma congregação de vida eremítica. Sua fama de santidade e sabedoria atraiu muitos discípulos e chegou aos ouvidos dos papas reformadores do século XI.</p><p class="mt-4">Tornou-se o grande apoio dos papas reformadores — Leão IX, Estêvão IX, Nicolau II e Alexandre II — na luta contra a simonia (compra e venda de cargos eclesiásticos) e o nicolaísmo (casamento do clero). Escreveu obras vigorosas denunciando a corrupção na Igreja e defendendo a reforma gregoriana. Em 1057, foi nomeado cardeal-bispo de Óstia pelo Papa Estêvão IX, cargo que aceitou relutantemente.</p><p class="mt-4">Foi enviado como legado papal em missões delicadas: reconciliar o imperador Henrique IV com o papa, resolver disputas entre bispos e reformar mosteiros. Escreveu mais de 170 cartas, 53 sermões e numerosos tratados teológicos. Faleceu em 22 de fevereiro de 1072, em Faenza, durante uma missão papal. Foi declarado Doutor da Igreja pelo Papa Leão XII em 1828.</p><p class="mt-4"><b>Oração:</b> São Pedro Damião, doutor ardente e reformador corajoso, que combatestes a corrupção na Igreja com a força da oração e da penitência, intercedei pela pureza e santidade da Igreja. Ensinai-nos a unir a vida contemplativa ao serviço ativo de Deus. Amém.</p><p class="mt-2 italic">São Pedro Damião, rogai por nós.</p>' }] },
+  { day: 21, month: 'Fevereiro', saints: [{ name: 'São Pedro Damião', imageUrl: 'https://i.postimg.cc/5yX8SytJ/sao-pedro-damiao.jpg', story: '<h4>São Pedro Damião - Doutor da Igreja e Reformador</h4><p>Pedro Damião nasceu em Ravena, Itália, por volta do ano 1007, o mais jovem de uma família numerosa. Ficou órfão cedo e foi criado por um irmão mais velho que o tratava como servo. Outro irmão, Damião, arcediago de Ravena, teve compaixão dele e o mandou estudar. Em gratidão, Pedro adotou o sobrenome do irmão bienfeitor, chamando-se Pedro Damião.</p><p class="mt-4">Tornou-se professor renomado em Ravena, mas a vida intelectual não o satisfazia espiritualmente. Aos 28 anos, abandonou a carreira acadêmica e ingressou no mosteiro beneditino de Fonte Avellana, famoso por sua austeridade. Ali viveu como eremita, entregando-se a mortificações severas, jejuns prolongados e oração contínua.</p><p class="mt-4">Eleito prior do mosteiro, transformou-o em centro de reforma monástica e espiritual. Fundou vários eremitérios na Itália central, formando uma congregação de vida eremítica. Sua fama de santidade e sabedoria atraiu muitos discípulos e chegou aos ouvidos dos papas reformadores do século XI.</p><p class="mt-4">Tornou-se o grande apoio dos papas reformadores — Leão IX, Estêvão IX, Nicolau II e Alexandre II — na luta contra a simonia (compra e venda de cargos eclesiásticos) e o nicolaísmo (casamento do clero). Escreveu obras vigorosas denunciando a corrupção na Igreja e defendendo a reforma gregoriana. Em 1057, foi nomeado cardeal-bispo de Óstia pelo Papa Estêvão IX, cargo que aceitou relutantemente.</p><p class="mt-4">Foi enviado como legado papal em missões delicadas: reconciliar o imperador Henrique IV com o papa, resolver disputas entre bispos e reformar mosteiros. Escreveu mais de 170 cartas, 53 sermões e numerosos tratados teológicos. Faleceu em 22 de fevereiro de 1072, em Faenza, durante uma missão papal. Foi declarado Doutor da Igreja pelo Papa Leão XII em 1828.</p><p class="mt-4"><b>Oração:</b> São Pedro Damião, doutor ardente e reformador corajoso, que combatestes a corrupção na Igreja com a força da oração e da penitência, intercedei pela pureza e santidade da Igreja. Ensinai-nos a unir a vida contemplativa ao serviço ativo de Deus. Amém.</p><p class="mt-2 italic">São Pedro Damião, rogai por nós.</p>' }] },
 
-  { day: 22, month: 'Fevereiro', saints: [{ name: 'Cátedra de São Pedro', imageUrl: '/images/santos/ext_e486655077e1.jpg', story: '<h4>Autoridade de Pedro</h4><p>Celebra a missão de ensinar confiada por Cristo a São Pedro e seus sucessores, os Papas. Fundamento da unidade da Igreja.</p><p class="mt-4"><b>Oração:</b> São Pedro, rogai por nós.</p>' }] },
-  { day: 23, month: 'Fevereiro', saints: [{ name: 'São Policarpo', imageUrl: '/images/santos/ext_fc7b9f24c590.jpg', story: '<h4>Bispo e Mártir - Discípulo dos Apóstolos</h4><p>São Policarpo nasceu por volta do ano 69 d.C. e foi um dos últimos elos vivos com a era apostólica. Discípulo direto do Apóstolo João, foi por ele ordenado bispo de Esmirna (atual Turquia), cidade da Ásia Menor. Sua formação direta ao lado de um apóstolo conferia a suas palavras uma autoridade particular na Igreja primitiva.</p><p class="mt-4">Foi um dos grandes defensores da ortodoxia da fé nos séculos II, combatendo com vigor as heresias gnósticas que ameaçavam a unidade cristã. O historiador Eusébio registra que, ao encontrar o herege Marción que lhe perguntou "não me reconheces?", Policarpo respondeu: "Reconheço-te como o primogênito de Satanás." Sua firmeza na fé era inabalável.</p><p class="mt-4">Por volta do ano 155, viajou a Roma para discutir com o papa Aniceto a questão da data da Páscoa — os cristãos do Oriente seguiam tradição diferente da do Ocidente. Apesar da divergência, os dois bispos mantiveram a comunhão fraterna, demonstrando que a unidade na caridade prevalecia sobre divergências disciplinares.</p><p class="mt-4">Aos 86 anos de idade, durante a perseguição de Marco Aurélio, foi preso e levado ao anfiteatro. O procônsul lhe pediu que abjurasse a Cristo para salvar sua vida. Policarpo respondeu com sua famosa declaração: <em>"Oitenta e seis anos sirvo a Cristo, e Ele nunca me fez mal algum. Como poderia eu blasfemar contra meu Rei que me salvou?"</em> Recusou-se a renegar a fé e foi condenado à fogueira. Conta a tradição que as chamas não o consumiam, formando um arco ao redor de seu corpo, e que foi finalmente morto com uma faca. Era o dia 23 de fevereiro de 156.</p><p class="mt-4">A <em>Carta da Igreja de Esmirna</em>, que narra seu martírio em detalhes, é o mais antigo relato de martírio cristão fora do Novo Testamento e estabeleceu o modelo de como a Igreja passaria a venerar seus mártires.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que sustentastes o vosso servo São Policarpo na confissão da fé até o martírio, concedei-nos, por sua intercessão, participar do cálice de Cristo para ressuscitar na glória. Amém.</p><p class="mt-2 italic">São Policarpo, rogai por nós.</p>', isMartyr: true }] },
-  { day: 24, month: 'Fevereiro', saints: [{ name: 'São Sérgio', imageUrl: '/images/santos/ext_7a1b58e04881.jpg', story: '<h4>Mártir Romano - Soldado de Cristo</h4><p>São Sérgio foi um oficial do exército romano que viveu no século III, durante o reinado do imperador Maximiano. Era de nobre família e exercia cargo elevado nas tropas imperiais. Juntamente com seu companheiro de armas São Baco, professava secretamente a fé cristã enquanto servia com distinção no exército.</p><p class="mt-4">A descoberta de sua fé ocorreu quando se recusaram a participar de um sacrifício pagão em homenagem a Júpiter. Denunciados ao imperador, foram enviados ao general Antíoco para punição e tentativa de apostasia. Baco morreu primeiro sob as torturas. Sérgio, fortalecido pela visão de seu amigo martirizado, resistiu a todos os tormentos, sendo obrigado a calçar sapatos cravejados de pregos e caminhar longas distâncias.</p><p class="mt-4">Finalmente, em 7 de outubro de 303 (também venerado em 24 de fevereiro), foi decapitado em Resafa (atual Síria), cidade que posteriormente passou a ser chamada de Sergiopólis em sua honra. Seu martírio tornou-se rapidamente popular em todo o Oriente Médio.</p><p class="mt-4">São Sérgio tornou-se um dos santos mais populares do Oriente cristão. Constantino I construiu uma basílica em sua honra em Resafa, e Justiniano I restaurou e ampliou o santuário. Era venerado por cristãos, muçulmanos e judeus como intercessor poderoso. Seu culto se espalhou por toda a Síria, Mesopotâmia e além.</p><p class="mt-4"><b>Oração:</b> São Sérgio, soldado corajoso que preferiste a morte à apostasia, intercedei por nós para que sejamos fiéis a Cristo em todas as circunstâncias da vida. Protegei todos os militares e agentes de segurança. Amém.</p><p class="mt-2 italic">São Sérgio, rogai por nós.</p>', isMartyr: true }] },
-  { day: 25, month: 'Fevereiro', saints: [{ name: 'São Cesário de Nazianzo', imageUrl: '/images/santos/ext_3ccdf89d7f41.jpg', story: '<h4>Médico e Homem de Deus - Irmão de São Gregório</h4><p>São Cesário nasceu por volta do ano 330 em Arianzo, na Capadócia (atual Turquia), filho do bispo Gregório de Nazianzo (o Velho) e de Santa Nona. Era irmão de São Gregório de Nazianzo, um dos maiores teólogos da história da Igreja (Doutor da Igreja), e de Gorgônia, também venerada como santa.</p><p class="mt-4">Cesário demonstrou desde jovem aptidão extraordinária para as ciências. Estudou em Alexandria e mais tarde em Constantinopla, onde se tornou médico renomado. Sua fama na medicina chegou ao imperador Constâncio II, que o convidou para ser seu médico pessoal. Posteriormente, serviu também ao imperador Juliano, o Apóstata, que tentou sem sucesso persuadi-lo a abandonar o Cristianismo.</p><p class="mt-4">Mesmo servindo na corte imperial, Cesário manteve inabalável sua fé cristã. Quando Juliano pressionou os funcionários do palácio a apostatarem, Cesário não cedeu e manteve pública sua condição de cristão. Regressou a sua terra natal após a morte de Juliano, recusando novos cargos imperiais. Seu irmão São Gregório o instou a abandonar definitivamente a vida mundana da corte.</p><p class="mt-4">Após sobreviver milagrosamente ao grande terremoto de Niceia em 368, que destruiu a cidade matando muitos, Cesário interpretou o evento como um chamado divino. Decidiu então distribuir todos os seus bens aos pobres em preparação para receber o batismo — que naquela época muitas vezes era adiado por temor de pecar após recebê-lo.</p><p class="mt-4">Pouco depois do terremoto, foi batizado e faleceu em 369, ainda jovem. Seu irmão São Gregório proferiu um belo discurso fúnebre em sua memória, que é uma das fontes históricas mais ricas sobre sua vida. Seu exemplo mostra como é possível ser santo vivendo no meio do mundo, em meio a honras e pressões, mantendo intacta a integridade cristã.</p><p class="mt-4"><b>Oração:</b> São Cesário de Nazianzo, médico e servidor fiel que soubeste ser luz de Cristo no meio da corte imperial, intercedei por todos os profissionais de saúde e por aqueles que vivem no mundo cumprindo sua missão cristã com integridade. Amém.</p><p class="mt-2 italic">São Cesário de Nazianzo, rogai por nós.</p>' }] },
-  { day: 26, month: 'Fevereiro', saints: [{ name: 'Santo Alexandre', imageUrl: '/images/santos/ext_699292f8cd4c.jpg', story: '<h4>Patriarca de Alexandria - Defensor da Divindade de Cristo</h4><p>Santo Alexandre nasceu por volta do ano 250 e tornou-se bispo de Alexandria — a mais importante sede cristã no Oriente depois de Roma — por volta do ano 312. Seu episcopado seria marcado por uma das maiores crises da história da Igreja: a heresia ariana.</p><p class="mt-4">Por volta de 318, um de seus próprios sacerdotes, Ário, começou a ensinar que o Filho de Deus era uma criatura, embora superior às demais — "houve um tempo em que Ele não existia." Esta negação da plena divindade de Cristo ameaçava destruir o fundamento da fé cristã. Alexandre reconheceu imediatamente o perigo e convocou um sínodo de cerca de cem bispos que condenou as doutrinas de Ário e o exonerou, por volta de 320.</p><p class="mt-4">Ário, porém, não se rendeu e buscou apoio em outros bispos, especialmente Eusébio de Nicomédia. A controvérsia alastrou-se por todo o Império, ameaçando a unidade política e religiosa. O imperador Constantino convocou então o Primeiro Concílio Ecumênico, realizado em Niceia em 325 — o primeiro grande concílio de toda a Igreja.</p><p class="mt-4">Alexandre participou do Concílio de Niceia acompanhado de seu diácono Atanásio, que seria seu sucessor e o grande campeão da fé nicena. O Concílio definiu solenemente que o Filho é <em>"consubstancial ao Pai"</em> (homoousios), usando o termo que expressava com precisão a plena divindade de Cristo. Ário foi condenado e enviado ao exílio.</p><p class="mt-4">Alexandre faleceu em 17 de abril de 328, antes de ver a implementação plena das decisões de Niceia. Em seu leito de morte, chamou por Atanásio, provando que reconhecia nele o herdeiro de sua missão. Seu legado foi imenso: preservou e transmitiu a fé na divindade de Cristo em momento crucial.</p><p class="mt-4"><b>Oração:</b> Santo Alexandre, pastor corajoso que defendestes a divindade de Cristo em momento de grave crise para a Igreja, intercedei por nós. Fortifica nossa crença na plena divindade e humanidade de Jesus Cristo, nosso Senhor e Salvador. Amém.</p><p class="mt-2 italic">Santo Alexandre, rogai por nós.</p>' }] },
-  { day: 27, month: 'Fevereiro', saints: [{ name: 'São Gabriel das Dores', imageUrl: '/images/santos/ext_496b5174be05.jpg', story: '<h4>São Gabriel das Dores - Jovem Passionista</h4><p>Francisco Possenti nasceu em Assis, Itália, em 1838, filho de um governador pontifício. Desde jovem, era alegre, sociável e amado por todos. Apesar de duas promessas de entrar para a vida religiosa, adiava a decisão. Mas Deus o chamava com insistência. Numa procissão, ao ver a imagem de N.S., ouviu claramente no coração: "Francisco, o mundo não é para ti." Desta vez, respondeu com generosidade total.</p><p class="mt-4">Ao entrar na Congregação da Paixão (Passionistas), tomou o nome de Gabriel das Dores. Mergulhou com todo o coração na contemplação da Paixão de Jesus, encontrando nela não tristeza, mas uma alegria profunda e sobrenatural. Era conhecido por sua humildade, pureza e alegria contagiante — provou que a vida de penitência e oração não é triste, mas fonte de uma felicidade que o mundo não pode dar.</p><p class="mt-4">Tinha devoção filial e ardente a N.S. das Dores, vendo em Maria a Mãe que compartilhou plenamente a Paixão do Filho. Adoeceu de tuberculose e enfrentou a doença com serenidade admirável, oferecendo seus sofrimentos unidos aos de Cristo. Morreu com um sorriso nos lábios, contemplando a imagem de N.S. das Dores, em 27 de fevereiro de 1862, com apenas 24 anos.</p><p class="mt-4">Foi beatificado em 1908 e canonizado em 1920 pelo Papa Bento XV. É padroeiro e intercessor especial da juventude. Seu corpo, encontrado incorrupto, repousa em Isola del Gran Sasso, na Itália.</p><p class="mt-4"><b>Oração:</b> Ó São Gabriel das Dores, jovem que encontrastes na Paixão de Cristo a fonte de toda alegria, intercede por nós, especialmente pelos jovens. Que o teu exemplo nos inspire a viver com alegria e generosidade a nossa fé. Amém.</p><p class="mt-2 italic">São Gabriel das Dores, rogai por nós.</p>' }] },
+  { day: 22, month: 'Fevereiro', saints: [{ name: 'Cátedra de São Pedro', imageUrl: 'https://iili.io/f6UfQjf.jpg', story: '<h4>Autoridade de Pedro</h4><p>Celebra a missão de ensinar confiada por Cristo a São Pedro e seus sucessores, os Papas. Fundamento da unidade da Igreja.</p><p class="mt-4"><b>Oração:</b> São Pedro, rogai por nós.</p>' }] },
+  { day: 23, month: 'Fevereiro', saints: [{ name: 'São Policarpo', imageUrl: 'https://www.a12.com/source/files/originals/23_de_fevereiro_-_Sao_Policarpo-358400.jpg', story: '<h4>Bispo e Mártir - Discípulo dos Apóstolos</h4><p>São Policarpo nasceu por volta do ano 69 d.C. e foi um dos últimos elos vivos com a era apostólica. Discípulo direto do Apóstolo João, foi por ele ordenado bispo de Esmirna (atual Turquia), cidade da Ásia Menor. Sua formação direta ao lado de um apóstolo conferia a suas palavras uma autoridade particular na Igreja primitiva.</p><p class="mt-4">Foi um dos grandes defensores da ortodoxia da fé nos séculos II, combatendo com vigor as heresias gnósticas que ameaçavam a unidade cristã. O historiador Eusébio registra que, ao encontrar o herege Marción que lhe perguntou "não me reconheces?", Policarpo respondeu: "Reconheço-te como o primogênito de Satanás." Sua firmeza na fé era inabalável.</p><p class="mt-4">Por volta do ano 155, viajou a Roma para discutir com o papa Aniceto a questão da data da Páscoa — os cristãos do Oriente seguiam tradição diferente da do Ocidente. Apesar da divergência, os dois bispos mantiveram a comunhão fraterna, demonstrando que a unidade na caridade prevalecia sobre divergências disciplinares.</p><p class="mt-4">Aos 86 anos de idade, durante a perseguição de Marco Aurélio, foi preso e levado ao anfiteatro. O procônsul lhe pediu que abjurasse a Cristo para salvar sua vida. Policarpo respondeu com sua famosa declaração: <em>"Oitenta e seis anos sirvo a Cristo, e Ele nunca me fez mal algum. Como poderia eu blasfemar contra meu Rei que me salvou?"</em> Recusou-se a renegar a fé e foi condenado à fogueira. Conta a tradição que as chamas não o consumiam, formando um arco ao redor de seu corpo, e que foi finalmente morto com uma faca. Era o dia 23 de fevereiro de 156.</p><p class="mt-4">A <em>Carta da Igreja de Esmirna</em>, que narra seu martírio em detalhes, é o mais antigo relato de martírio cristão fora do Novo Testamento e estabeleceu o modelo de como a Igreja passaria a venerar seus mártires.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que sustentastes o vosso servo São Policarpo na confissão da fé até o martírio, concedei-nos, por sua intercessão, participar do cálice de Cristo para ressuscitar na glória. Amém.</p><p class="mt-2 italic">São Policarpo, rogai por nós.</p>', isMartyr: true }] },
+  { day: 24, month: 'Fevereiro', saints: [{ name: 'São Sérgio', imageUrl: 'https://www.radiostellamaris.cl/wp-content/uploads/2024/02/San-Sergio.jpg', story: '<h4>Mártir Romano - Soldado de Cristo</h4><p>São Sérgio foi um oficial do exército romano que viveu no século III, durante o reinado do imperador Maximiano. Era de nobre família e exercia cargo elevado nas tropas imperiais. Juntamente com seu companheiro de armas São Baco, professava secretamente a fé cristã enquanto servia com distinção no exército.</p><p class="mt-4">A descoberta de sua fé ocorreu quando se recusaram a participar de um sacrifício pagão em homenagem a Júpiter. Denunciados ao imperador, foram enviados ao general Antíoco para punição e tentativa de apostasia. Baco morreu primeiro sob as torturas. Sérgio, fortalecido pela visão de seu amigo martirizado, resistiu a todos os tormentos, sendo obrigado a calçar sapatos cravejados de pregos e caminhar longas distâncias.</p><p class="mt-4">Finalmente, em 7 de outubro de 303 (também venerado em 24 de fevereiro), foi decapitado em Resafa (atual Síria), cidade que posteriormente passou a ser chamada de Sergiopólis em sua honra. Seu martírio tornou-se rapidamente popular em todo o Oriente Médio.</p><p class="mt-4">São Sérgio tornou-se um dos santos mais populares do Oriente cristão. Constantino I construiu uma basílica em sua honra em Resafa, e Justiniano I restaurou e ampliou o santuário. Era venerado por cristãos, muçulmanos e judeus como intercessor poderoso. Seu culto se espalhou por toda a Síria, Mesopotâmia e além.</p><p class="mt-4"><b>Oração:</b> São Sérgio, soldado corajoso que preferiste a morte à apostasia, intercedei por nós para que sejamos fiéis a Cristo em todas as circunstâncias da vida. Protegei todos os militares e agentes de segurança. Amém.</p><p class="mt-2 italic">São Sérgio, rogai por nós.</p>', isMartyr: true }] },
+  { day: 25, month: 'Fevereiro', saints: [{ name: 'São Cesário de Nazianzo', imageUrl: 'https://www.a12.com/source/files/originals/Sao_Cesario_de_Nazianzo-928991.jpg', story: '<h4>Médico e Homem de Deus - Irmão de São Gregório</h4><p>São Cesário nasceu por volta do ano 330 em Arianzo, na Capadócia (atual Turquia), filho do bispo Gregório de Nazianzo (o Velho) e de Santa Nona. Era irmão de São Gregório de Nazianzo, um dos maiores teólogos da história da Igreja (Doutor da Igreja), e de Gorgônia, também venerada como santa.</p><p class="mt-4">Cesário demonstrou desde jovem aptidão extraordinária para as ciências. Estudou em Alexandria e mais tarde em Constantinopla, onde se tornou médico renomado. Sua fama na medicina chegou ao imperador Constâncio II, que o convidou para ser seu médico pessoal. Posteriormente, serviu também ao imperador Juliano, o Apóstata, que tentou sem sucesso persuadi-lo a abandonar o Cristianismo.</p><p class="mt-4">Mesmo servindo na corte imperial, Cesário manteve inabalável sua fé cristã. Quando Juliano pressionou os funcionários do palácio a apostatarem, Cesário não cedeu e manteve pública sua condição de cristão. Regressou a sua terra natal após a morte de Juliano, recusando novos cargos imperiais. Seu irmão São Gregório o instou a abandonar definitivamente a vida mundana da corte.</p><p class="mt-4">Após sobreviver milagrosamente ao grande terremoto de Niceia em 368, que destruiu a cidade matando muitos, Cesário interpretou o evento como um chamado divino. Decidiu então distribuir todos os seus bens aos pobres em preparação para receber o batismo — que naquela época muitas vezes era adiado por temor de pecar após recebê-lo.</p><p class="mt-4">Pouco depois do terremoto, foi batizado e faleceu em 369, ainda jovem. Seu irmão São Gregório proferiu um belo discurso fúnebre em sua memória, que é uma das fontes históricas mais ricas sobre sua vida. Seu exemplo mostra como é possível ser santo vivendo no meio do mundo, em meio a honras e pressões, mantendo intacta a integridade cristã.</p><p class="mt-4"><b>Oração:</b> São Cesário de Nazianzo, médico e servidor fiel que soubeste ser luz de Cristo no meio da corte imperial, intercedei por todos os profissionais de saúde e por aqueles que vivem no mundo cumprindo sua missão cristã com integridade. Amém.</p><p class="mt-2 italic">São Cesário de Nazianzo, rogai por nós.</p>' }] },
+  { day: 26, month: 'Fevereiro', saints: [{ name: 'Santo Alexandre', imageUrl: 'https://diocesedeamparo.org.br/wp-content/uploads/2018/02/st-alexandre-egito.jpg', story: '<h4>Patriarca de Alexandria - Defensor da Divindade de Cristo</h4><p>Santo Alexandre nasceu por volta do ano 250 e tornou-se bispo de Alexandria — a mais importante sede cristã no Oriente depois de Roma — por volta do ano 312. Seu episcopado seria marcado por uma das maiores crises da história da Igreja: a heresia ariana.</p><p class="mt-4">Por volta de 318, um de seus próprios sacerdotes, Ário, começou a ensinar que o Filho de Deus era uma criatura, embora superior às demais — "houve um tempo em que Ele não existia." Esta negação da plena divindade de Cristo ameaçava destruir o fundamento da fé cristã. Alexandre reconheceu imediatamente o perigo e convocou um sínodo de cerca de cem bispos que condenou as doutrinas de Ário e o exonerou, por volta de 320.</p><p class="mt-4">Ário, porém, não se rendeu e buscou apoio em outros bispos, especialmente Eusébio de Nicomédia. A controvérsia alastrou-se por todo o Império, ameaçando a unidade política e religiosa. O imperador Constantino convocou então o Primeiro Concílio Ecumênico, realizado em Niceia em 325 — o primeiro grande concílio de toda a Igreja.</p><p class="mt-4">Alexandre participou do Concílio de Niceia acompanhado de seu diácono Atanásio, que seria seu sucessor e o grande campeão da fé nicena. O Concílio definiu solenemente que o Filho é <em>"consubstancial ao Pai"</em> (homoousios), usando o termo que expressava com precisão a plena divindade de Cristo. Ário foi condenado e enviado ao exílio.</p><p class="mt-4">Alexandre faleceu em 17 de abril de 328, antes de ver a implementação plena das decisões de Niceia. Em seu leito de morte, chamou por Atanásio, provando que reconhecia nele o herdeiro de sua missão. Seu legado foi imenso: preservou e transmitiu a fé na divindade de Cristo em momento crucial.</p><p class="mt-4"><b>Oração:</b> Santo Alexandre, pastor corajoso que defendestes a divindade de Cristo em momento de grave crise para a Igreja, intercedei por nós. Fortifica nossa crença na plena divindade e humanidade de Jesus Cristo, nosso Senhor e Salvador. Amém.</p><p class="mt-2 italic">Santo Alexandre, rogai por nós.</p>' }] },
+  { day: 27, month: 'Fevereiro', saints: [{ name: 'São Gabriel das Dores', imageUrl: 'https://i.postimg.cc/qvV22kVL/sao-gabriel-dores.jpg', story: '<h4>São Gabriel das Dores - Jovem Passionista</h4><p>Francisco Possenti nasceu em Assis, Itália, em 1838, filho de um governador pontifício. Desde jovem, era alegre, sociável e amado por todos. Apesar de duas promessas de entrar para a vida religiosa, adiava a decisão. Mas Deus o chamava com insistência. Numa procissão, ao ver a imagem de N.S., ouviu claramente no coração: "Francisco, o mundo não é para ti." Desta vez, respondeu com generosidade total.</p><p class="mt-4">Ao entrar na Congregação da Paixão (Passionistas), tomou o nome de Gabriel das Dores. Mergulhou com todo o coração na contemplação da Paixão de Jesus, encontrando nela não tristeza, mas uma alegria profunda e sobrenatural. Era conhecido por sua humildade, pureza e alegria contagiante — provou que a vida de penitência e oração não é triste, mas fonte de uma felicidade que o mundo não pode dar.</p><p class="mt-4">Tinha devoção filial e ardente a N.S. das Dores, vendo em Maria a Mãe que compartilhou plenamente a Paixão do Filho. Adoeceu de tuberculose e enfrentou a doença com serenidade admirável, oferecendo seus sofrimentos unidos aos de Cristo. Morreu com um sorriso nos lábios, contemplando a imagem de N.S. das Dores, em 27 de fevereiro de 1862, com apenas 24 anos.</p><p class="mt-4">Foi beatificado em 1908 e canonizado em 1920 pelo Papa Bento XV. É padroeiro e intercessor especial da juventude. Seu corpo, encontrado incorrupto, repousa em Isola del Gran Sasso, na Itália.</p><p class="mt-4"><b>Oração:</b> Ó São Gabriel das Dores, jovem que encontrastes na Paixão de Cristo a fonte de toda alegria, intercede por nós, especialmente pelos jovens. Que o teu exemplo nos inspire a viver com alegria e generosidade a nossa fé. Amém.</p><p class="mt-2 italic">São Gabriel das Dores, rogai por nós.</p>' }] },
 
-  { day: 28, month: 'Fevereiro', saints: [{ name: 'Santos Romão e Lupicino', imageUrl: '/images/santos/ext_8eaa3391abc6.jpg', story: '<h4>Abades e Fundadores - Pais do Monaquismo na Gália</h4><p>Santos Romão e Lupicino eram irmãos que viveram no século V e são considerados os pais do monaquismo no Jura, região hoje entre a França e a Suíça. Sua vida é conhecida sobretudo através da <em>Vida dos Padres do Jura</em>, escrita por um de seus discípulos anônimos por volta do ano 515.</p><p class="mt-4">Romão, o mais velho, nasceu por volta de 390. Tocado pela leitura da Vida de São Martinho de Tours e pelas obras de São Cassiano, sentiu o chamado à vida contemplativa em plena solidão. Por volta de 435, partiu sozinho para as florestas selvagens e impenetráveis do Jura, levando apenas um machado e algumas ferramentas. Ali, nas margens do rio Bienne, construiu com suas mãos uma cela e um pequeno oratório.</p><p class="mt-4">Pouco depois, seu irmão Lupicino juntou-se a ele, e aos poucos outros discípulos foram chegando atraídos pelo exemplo dos dois irmãos. Fundaram dois mosteiros: Condat (hoje Saint-Claude) e Leucone. A regras que seguiam era rígida e austera, baseada nas tradições dos Padres do Deserto e na regra de São Cassiano.</p><p class="mt-4">Os dois irmãos exerciam a liderança de forma complementar: Romão era más misericordioso e acolhedor, enquanto Lupicino era mais rigoroso na disciplina. Juntos formavam uma comunidade equilibrada. Lupicino, inclusive, é lembrado por ter vendido os utensílios do mosteiro para pagar dívidas de escravos e libertá-los, demonstrando que a vida monástica não era indiferente ao sofrimento humano.</p><p class="mt-4">São Romão faleceu por volta de 463 e São Lupicino por volta de 480. Seus mosteiros floresceram por séculos e foram centros de irradiação do Evangelho por toda a região do Jura. A cidade de Saint-Claude na França e várias igrejas na Suíça perpetuam sua memória.</p><p class="mt-4"><b>Oração:</b> Santos Romão e Lupicino, abades que fuistes à solidão do Jura em busca de Deus e criastes comunidades onde Ele era amado, intercedei por todos os monges e religiosos. Ensinai-nos a buscar Deus acima de tudo. Amém.</p><p class="mt-2 italic">Santos Romão e Lupicino, rogai por nós.</p>' }] },
-  { day: 29, month: 'Fevereiro', saints: [{ name: 'Santo Osvaldo de Worcester', imageUrl: '/images/santos/ext_c1f6d9d19fe4.jpg', imageObjectPosition: 'top', story: '<h4>Bispo Reformador da Igreja na Inglaterra</h4><p>Santo Osvaldo de Worcester (c. 925–992) foi um bispo inglês de origem dinamarquesa que desempenhou papel decisivo na renovação monástica e espiritual da Inglaterra no século X, ao lado de São Dunstano e Santo Ethelwold. Educado em Winchester e formado na rigorosa vida monástica da Abadia de Fleury, na França, levou consigo profundo amor à Regra de São Bento, às Escrituras e à liturgia.</p><p class="mt-4">Nomeado Bispo de Worcester em 961 e posteriormente Arcebispo de York em 972, Osvaldo fundou e restaurou diversos mosteiros — destacando-se a célebre Abadia de Ramsey — e promoveu o estudo, a disciplina do clero e a caridade aos pobres. Faleceu em 29 de fevereiro de 992, enquanto lavava os pés de doze pobres durante a Quaresma, gesto que realizava diariamente.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que inspirastes Santo Osvaldo a renovar a vida da Vossa Igreja com zelo pastoral e humildade no serviço aos mais pobres, concedei-nos um coração generoso e fiel ao Vosso Evangelho. Por Cristo, Nosso Senhor. Amém.</p><p class="mt-2 italic">Santo Osvaldo de Worcester, rogai por nós.</p>' }] },
+  { day: 28, month: 'Fevereiro', saints: [{ name: 'Santos Romão e Lupicino', imageUrl: 'https://img.cancaonova.com/cnimages/canais/uploads/sites/2/2013/02/santododia-Santos-Rom%C3%A3o-e-Lupicino.jpg', story: '<h4>Abades e Fundadores - Pais do Monaquismo na Gália</h4><p>Santos Romão e Lupicino eram irmãos que viveram no século V e são considerados os pais do monaquismo no Jura, região hoje entre a França e a Suíça. Sua vida é conhecida sobretudo através da <em>Vida dos Padres do Jura</em>, escrita por um de seus discípulos anônimos por volta do ano 515.</p><p class="mt-4">Romão, o mais velho, nasceu por volta de 390. Tocado pela leitura da Vida de São Martinho de Tours e pelas obras de São Cassiano, sentiu o chamado à vida contemplativa em plena solidão. Por volta de 435, partiu sozinho para as florestas selvagens e impenetráveis do Jura, levando apenas um machado e algumas ferramentas. Ali, nas margens do rio Bienne, construiu com suas mãos uma cela e um pequeno oratório.</p><p class="mt-4">Pouco depois, seu irmão Lupicino juntou-se a ele, e aos poucos outros discípulos foram chegando atraídos pelo exemplo dos dois irmãos. Fundaram dois mosteiros: Condat (hoje Saint-Claude) e Leucone. A regras que seguiam era rígida e austera, baseada nas tradições dos Padres do Deserto e na regra de São Cassiano.</p><p class="mt-4">Os dois irmãos exerciam a liderança de forma complementar: Romão era más misericordioso e acolhedor, enquanto Lupicino era mais rigoroso na disciplina. Juntos formavam uma comunidade equilibrada. Lupicino, inclusive, é lembrado por ter vendido os utensílios do mosteiro para pagar dívidas de escravos e libertá-los, demonstrando que a vida monástica não era indiferente ao sofrimento humano.</p><p class="mt-4">São Romão faleceu por volta de 463 e São Lupicino por volta de 480. Seus mosteiros floresceram por séculos e foram centros de irradiação do Evangelho por toda a região do Jura. A cidade de Saint-Claude na França e várias igrejas na Suíça perpetuam sua memória.</p><p class="mt-4"><b>Oração:</b> Santos Romão e Lupicino, abades que fuistes à solidão do Jura em busca de Deus e criastes comunidades onde Ele era amado, intercedei por todos os monges e religiosos. Ensinai-nos a buscar Deus acima de tudo. Amém.</p><p class="mt-2 italic">Santos Romão e Lupicino, rogai por nós.</p>' }] },
 ];
 
 // Use imported data from santos-completo-fev-set.ts
@@ -4671,7 +4723,6 @@ saintsOfTheDay.push(...saintsOfTheDayDecember);
     });
   });
 })();
-
 
 
 

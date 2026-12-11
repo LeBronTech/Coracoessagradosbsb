@@ -716,11 +716,25 @@ em favor de Abraão e de sua descendência para sempre. Amém.`}
       {showFormula && (
         <Card className="border-2 border-red-200 dark:border-red-900 shadow-xl bg-gradient-to-br from-red-50 to-rose-50 dark:from-slate-900 dark:to-red-950/30 animate-in fade-in duration-300">
           <CardHeader className="bg-red-100/60 dark:bg-red-900/30 pb-3">
-            <CardTitle className="text-xl font-bold font-brand text-red-900 dark:text-red-100 flex items-center gap-2">
-              <Heart className="w-5 h-5 text-red-600 fill-red-500" />
-              Fórmula Solene de Consagração a Jesus Cristo, a Sabedoria Encarnada, pelas Mãos de Maria
-            </CardTitle>
-            <CardDescription>Escrita por São Luís Maria Grignion de Montfort (rezada no 33º dia)</CardDescription>
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div>
+                <CardTitle className="text-xl font-bold font-brand text-red-900 dark:text-red-100 flex items-center gap-2">
+                  <Heart className="w-5 h-5 text-red-600 fill-red-500 shrink-0" />
+                  Fórmula Solene de Consagração a Jesus Cristo, a Sabedoria Encarnada, pelas Mãos de Maria
+                </CardTitle>
+                <CardDescription className="mt-1">Escrita por São Luís Maria Grignion de Montfort (rezada no 33º dia)</CardDescription>
+              </div>
+              <a
+                href="https://drive.google.com/file/d/1VTgaTBlEVmh_ahCjsw0bEC2KXR7QFhih/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-red-700 hover:bg-red-800 text-white text-xs sm:text-sm font-bold shadow-md transition-all hover:scale-[1.02] shrink-0"
+              >
+                <Download className="w-4 h-4" />
+                Baixar / Imprimir Fórmula (PDF)
+                <ExternalLink className="w-3.5 h-3.5 opacity-80" />
+              </a>
+            </div>
           </CardHeader>
           <CardContent className="pt-6 space-y-4 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed font-serif whitespace-pre-line bg-white/70 dark:bg-slate-800/60 p-6 rounded-2xl border border-red-200 dark:border-red-800 shadow-inner">
             {`Ó Sabedoria eterna e encarnada! Ó amabilíssimo e adorável Jesus, verdadeiro Deus e verdadeiro homem, Filho único do Pai Eterno e de Maria, sempre Virgem! Adoro-Vos profundamente no seio e nos esplendores de vosso Pai, durante a eternidade; e adoro-Vos também no seio virginal de Maria, vossa digníssima Mãe, no tempo da vossa Encarnação.
