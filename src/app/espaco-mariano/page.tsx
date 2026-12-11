@@ -32,11 +32,26 @@ export default function EspacoMarianoPage() {
         if (typeof window !== "undefined") {
             const params = new URLSearchParams(window.location.search);
             const sectionParam = params.get("secao") || params.get("section");
-            if (sectionParam === "consagracao" || window.location.hash === "#consagracao") {
-                setActiveSection("consagracao");
+            const hash = window.location.hash.replace("#", "");
+            const validSections = ["galeria", "nove_meses", "oracoes", "rosario", "consagracao"];
+            if (sectionParam && validSections.includes(sectionParam)) {
+                setActiveSection(sectionParam as typeof activeSection);
+            } else if (hash && validSections.includes(hash)) {
+                setActiveSection(hash as typeof activeSection);
+            } else {
+                const saved = localStorage.getItem("espaco-mariano-active-section");
+                if (saved && validSections.includes(saved)) {
+                    setActiveSection(saved as typeof activeSection);
+                }
             }
         }
     }, []);
+
+    React.useEffect(() => {
+        if (hydrated && typeof window !== "undefined") {
+            localStorage.setItem("espaco-mariano-active-section", activeSection);
+        }
+    }, [activeSection, hydrated]);
 
     const handleBackTransition = (e: React.MouseEvent<HTMLAnchorElement>) => {
         e.preventDefault();

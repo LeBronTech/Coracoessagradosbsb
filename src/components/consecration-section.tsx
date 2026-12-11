@@ -846,12 +846,14 @@ em favor de Abraão e de sua descendência para sempre. Amém.`}
                 <h4 className="font-bold text-sm text-purple-950 dark:text-purple-100 leading-tight">Fórmula de Consagração</h4>
                 <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Para imprimir, assinar e datar</p>
               </div>
-              <button
-                onClick={() => setShowFormula(true)}
-                className="text-[11px] font-bold text-purple-700 dark:text-purple-300 mt-3 text-left hover:underline"
+              <a
+                href="https://drive.google.com/file/d/1VTgaTBlEVmh_ahCjsw0bEC2KXR7QFhih/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[11px] font-bold text-purple-700 dark:text-purple-300 mt-3 text-left hover:underline inline-block"
               >
-                📄 Ver Fórmula Solene
-              </button>
+                📄 Baixar Fórmula Solene (PDF)
+              </a>
             </div>
 
             <div className="p-3.5 rounded-xl border-2 border-amber-200 hover:border-amber-400 dark:border-amber-800 bg-amber-50/50 dark:bg-slate-800/70 hover:shadow-md transition-all flex flex-col justify-between">
