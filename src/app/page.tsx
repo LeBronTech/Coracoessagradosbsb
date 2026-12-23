@@ -1494,7 +1494,7 @@ export default function Home() {
           <div className="mt-8" ref={novenaDisplaySectionRef}>
             <NovenaDisplay
               novena={selectedNovena ?? undefined}
-              saint={selectedSaint}
+              saint={selectedSaint ?? undefined}
               theme={theme}
               setTheme={setTheme}
               onSwitchNovena={handleNavigateToNovena}
