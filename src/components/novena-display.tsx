@@ -665,7 +665,7 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitch
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
-    const activeId = saint?.id || novena?.id;
+    const activeId = saint?.id || novena?.title;
     const activeTitle = novena?.title || saint?.name;
     if (!activeId || !activeTitle) return;
     localStorage.setItem(
@@ -673,7 +673,7 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitch
       JSON.stringify({ id: activeId, title: activeTitle })
     );
     window.dispatchEvent(new Event('csbsb-active-novena-changed'));
-  }, [saint?.id, saint?.name, novena?.id, novena?.title]);
+  }, [saint?.id, saint?.name, novena?.title]);
 
   const scrollTo = useCallback((index: number) => {
     api?.scrollTo(index);
