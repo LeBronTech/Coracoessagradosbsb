@@ -665,15 +665,15 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitch
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
-    const activeId = saint?.id || novena?.title;
-    const activeTitle = novena?.title || saint?.name;
+    const activeId = saint?.id;
+    const activeTitle = saint?.name;
     if (!activeId || !activeTitle) return;
     localStorage.setItem(
       'csbsb_active_novena',
       JSON.stringify({ id: activeId, title: activeTitle })
     );
     window.dispatchEvent(new Event('csbsb-active-novena-changed'));
-  }, [saint?.id, saint?.name, novena?.title]);
+  }, [saint?.id, saint?.name]);
 
   const scrollTo = useCallback((index: number) => {
     api?.scrollTo(index);
