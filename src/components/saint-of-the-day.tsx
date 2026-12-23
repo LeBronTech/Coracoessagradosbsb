@@ -1001,7 +1001,7 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
                           {liturgicalData.readings.firstReading && (
                             <button
                               type="button"
-                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.firstReading, label: '1ª Leitura' })}
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings?.firstReading ?? '', label: '1ª Leitura' })}
                               className="w-full text-left group rounded-lg p-1.5 -m-1.5 hover:bg-amber-50/80 transition-colors cursor-pointer"
                             >
                               <span className="text-xs font-bold uppercase text-gray-500 tracking-wider flex items-center justify-between">
@@ -1015,7 +1015,7 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
                           {liturgicalData.readings.psalm && (
                             <button
                               type="button"
-                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.psalm, label: 'Salmo Responsorial' })}
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings?.psalm ?? '', label: 'Salmo Responsorial' })}
                               className="w-full text-left group rounded-lg p-1.5 -m-1.5 hover:bg-amber-50/80 transition-colors cursor-pointer"
                             >
                               <span className="text-xs font-bold uppercase text-gray-500 tracking-wider flex items-center justify-between">
@@ -1029,7 +1029,7 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
                           {liturgicalData.readings.secondReading && (
                             <button
                               type="button"
-                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.secondReading!, label: '2ª Leitura' })}
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings?.secondReading ?? '', label: '2ª Leitura' })}
                               className="w-full text-left group rounded-lg p-1.5 -m-1.5 hover:bg-amber-50/80 transition-colors cursor-pointer"
                             >
                               <span className="text-xs font-bold uppercase text-gray-500 tracking-wider flex items-center justify-between">
@@ -1043,7 +1043,7 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
                           {liturgicalData.readings.gospel && (
                             <button
                               type="button"
-                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.gospel, label: 'Evangelho do Dia' })}
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings?.gospel ?? '', label: 'Evangelho do Dia' })}
                               className="w-full text-left group border-l-4 border-primary pl-3 py-1.5 bg-primary/5 hover:bg-primary/10 rounded-r-md transition-colors cursor-pointer"
                             >
                               <span className="text-xs font-bold uppercase text-primary tracking-wider flex items-center justify-between pr-2">
