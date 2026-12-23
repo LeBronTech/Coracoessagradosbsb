@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { saintsOfTheDay, months as allMonths } from '@/lib/data';
 import type { SaintStory } from '@/lib/data';
 import { liturgicalCalendar, type LiturgicalDay } from '@/lib/liturgical-calendar';
+import { BibleModal } from '@/components/bible-modal';
 import { resolveSaintsWithPriority, getDynamicLiturgicalDay } from '@/lib/liturgy-engine';
 import { cn, formatSaintName, getProxiedImageUrl, getDropCapClass } from '@/lib/utils';
 import type { Theme as NovenaTheme } from '@/app/page';
@@ -373,6 +374,7 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
   const [currentSlide, setCurrentSlide] = useState(0);
   const [selectedSaintInDayIndex, setSelectedSaintInDayIndex] = useState(0);
   const [hydrated, setHydrated] = useState(false);
+  const [bibleModalData, setBibleModalData] = useState<{ ref: string; label: string } | null>(null);
   const [theme, setTheme] = useState<Theme>('light');
   const [isLiturgicalColorInfoOpen, setIsLiturgicalColorInfoOpen] = useState(false);
   const colorHoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -997,32 +999,67 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
                         <div className="bg-white/50 rounded-lg p-4 space-y-4 shadow-sm border border-gray-100/50">
 
                           {liturgicalData.readings.firstReading && (
-                            <div>
-                              <span className="text-xs font-bold uppercase text-gray-500 tracking-wider">1ª Leitura</span>
-                              <p className="font-medium text-gray-800">{liturgicalData.readings.firstReading}</p>
-                            </div>
+                            <button
+                              type="button"
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.firstReading, label: '1ª Leitura' })}
+                              className="w-full text-left group rounded-lg p-1.5 -m-1.5 hover:bg-amber-50/80 transition-colors cursor-pointer"
+                            >
+                              <span className="text-xs font-bold uppercase text-gray-500 tracking-wider flex items-center justify-between">
+                                <span>1ª Leitura</span>
+                                <span className="text-[10px] text-amber-700 font-semibold opacity-80 group-hover:opacity-100">📖 Ler (CNBB)</span>
+                              </span>
+                              <p className="font-medium text-gray-800 group-hover:text-amber-900">{liturgicalData.readings.firstReading}</p>
+                            </button>
                           )}
 
                           {liturgicalData.readings.psalm && (
-                            <div>
-                              <span className="text-xs font-bold uppercase text-gray-500 tracking-wider">Salmo Responsorial</span>
-                              <p className="font-medium text-gray-800">{liturgicalData.readings.psalm}</p>
-                            </div>
+                            <button
+                              type="button"
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.psalm, label: 'Salmo Responsorial' })}
+                              className="w-full text-left group rounded-lg p-1.5 -m-1.5 hover:bg-amber-50/80 transition-colors cursor-pointer"
+                            >
+                              <span className="text-xs font-bold uppercase text-gray-500 tracking-wider flex items-center justify-between">
+                                <span>Salmo Responsorial</span>
+                                <span className="text-[10px] text-amber-700 font-semibold opacity-80 group-hover:opacity-100">📖 Ler (CNBB)</span>
+                              </span>
+                              <p className="font-medium text-gray-800 group-hover:text-amber-900">{liturgicalData.readings.psalm}</p>
+                            </button>
                           )}
 
                           {liturgicalData.readings.secondReading && (
-                            <div>
-                              <span className="text-xs font-bold uppercase text-gray-500 tracking-wider">2ª Leitura</span>
-                              <p className="font-medium text-gray-800">{liturgicalData.readings.secondReading}</p>
-                            </div>
+                            <button
+                              type="button"
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.secondReading!, label: '2ª Leitura' })}
+                              className="w-full text-left group rounded-lg p-1.5 -m-1.5 hover:bg-amber-50/80 transition-colors cursor-pointer"
+                            >
+                              <span className="text-xs font-bold uppercase text-gray-500 tracking-wider flex items-center justify-between">
+                                <span>2ª Leitura</span>
+                                <span className="text-[10px] text-amber-700 font-semibold opacity-80 group-hover:opacity-100">📖 Ler (CNBB)</span>
+                              </span>
+                              <p className="font-medium text-gray-800 group-hover:text-amber-900">{liturgicalData.readings.secondReading}</p>
+                            </button>
                           )}
 
                           {liturgicalData.readings.gospel && (
-                            <div className="border-l-4 border-primary pl-3 py-1 bg-primary/5 rounded-r-md">
-                              <span className="text-xs font-bold uppercase text-primary tracking-wider">Evangelho</span>
+                            <button
+                              type="button"
+                              onClick={() => setBibleModalData({ ref: liturgicalData.readings.gospel, label: 'Evangelho do Dia' })}
+                              className="w-full text-left group border-l-4 border-primary pl-3 py-1.5 bg-primary/5 hover:bg-primary/10 rounded-r-md transition-colors cursor-pointer"
+                            >
+                              <span className="text-xs font-bold uppercase text-primary tracking-wider flex items-center justify-between pr-2">
+                                <span>Evangelho</span>
+                                <span className="text-[10px] text-primary font-semibold">📖 Abrir na Bíblia (CNBB)</span>
+                              </span>
                               <p className="font-bold text-gray-900 text-lg font-brand">{liturgicalData.readings.gospel}</p>
-                            </div>
+                            </button>
                           )}
+
+                          <BibleModal
+                            reference={bibleModalData?.ref || null}
+                            label={bibleModalData?.label}
+                            isOpen={!!bibleModalData}
+                            onClose={() => setBibleModalData(null)}
+                          />
                           <div className="mt-2 flex justify-center">
                             {(() => {
                               const colorKey = liturgicalData.color || 'Verde';

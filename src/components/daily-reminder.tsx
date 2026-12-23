@@ -134,7 +134,7 @@ export function DailyReminder() {
           type="button"
           aria-label="Lembrete diário de oração"
           title={enabled ? `Lembrete ativo (${time})` : 'Ativar lembrete diário'}
-          className={`fixed bottom-4 right-4 z-40 flex items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg hover:opacity-90 transition-all duration-300 ${
+          className={`fixed bottom-4 right-4 z-40 flex items-center justify-center rounded-full bg-white/15 dark:bg-slate-900/15 backdrop-blur-md border border-white/25 text-stone-800 dark:text-white shadow-lg hover:bg-white/25 transition-all duration-300 ${
             showLabel ? 'gap-1.5 px-3.5 py-2.5 text-xs font-semibold' : 'p-3'
           }`}
         >

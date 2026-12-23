@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/toaster';
 import { PwaRegister } from '@/components/pwa-register';
 import { DailyReminder } from '@/components/daily-reminder';
+import { FontSizeControl } from '@/components/font-size-control';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -43,6 +44,7 @@ export default function RootLayout({
         {children}
         <PwaRegister />
         <DailyReminder />
+        <FontSizeControl />
         <Toaster />
       </body>
     </html>
