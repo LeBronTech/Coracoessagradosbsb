@@ -1493,7 +1493,7 @@ export default function Home() {
 
           <div className="mt-8" ref={novenaDisplaySectionRef}>
             <NovenaDisplay
-              novena={selectedNovena}
+              novena={selectedNovena ?? undefined}
               saint={selectedSaint}
               theme={theme}
               setTheme={setTheme}
