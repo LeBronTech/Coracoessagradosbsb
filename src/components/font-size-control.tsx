@@ -1,15 +1,17 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import { ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
+import React, { useState, useEffect, useRef } from 'react';
+import { ZoomIn, ZoomOut, Search } from 'lucide-react';
 
 const MIN_SCALE = 85;
 const MAX_SCALE = 140;
-const STEP = 10;
+const STEP = 5;
 
 export function FontSizeControl() {
   const [scale, setScale] = useState<number>(100);
   const [mounted, setMounted] = useState(false);
+  const [expanded, setExpanded] = useState(true);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
     setMounted(true);
@@ -21,48 +23,81 @@ export function FontSizeControl() {
         document.documentElement.style.fontSize = `${parsed}%`;
       }
     }
+    timerRef.current = setTimeout(() => {
+      setExpanded(false);
+    }, 10000);
+    return () => {
+      if (timerRef.current) clearTimeout(timerRef.current);
+    };
   }, []);
+
+  const resetCollapseTimer = () => {
+    if (timerRef.current) clearTimeout(timerRef.current);
+    timerRef.current = setTimeout(() => {
+      setExpanded(false);
+    }, 3000);
+  };
+
+  const handleOpen = () => {
+    setExpanded(true);
+    resetCollapseTimer();
+  };
 
   const updateScale = (newScale: number) => {
     const clamped = Math.max(MIN_SCALE, Math.min(MAX_SCALE, newScale));
     setScale(clamped);
     document.documentElement.style.fontSize = `${clamped}%`;
     localStorage.setItem('site-font-scale', String(clamped));
+    resetCollapseTimer();
   };
 
   if (!mounted) return null;
 
   return (
     <div
-      className="fixed top-3 right-3 z-[90] flex items-center gap-1 rounded-full bg-white/20 dark:bg-slate-900/20 backdrop-blur-md border border-white/30 dark:border-white/15 shadow-lg px-2 py-1"
+      onMouseEnter={() => {
+        if (timerRef.current) clearTimeout(timerRef.current);
+        setExpanded(true);
+      }}
+      onMouseLeave={() => {
+        if (timerRef.current) clearTimeout(timerRef.current);
+        setExpanded(false);
+      }}
+      className="fixed top-3 right-3 z-[90] flex items-center rounded-full bg-white/20 dark:bg-slate-900/20 backdrop-blur-md border border-white/30 dark:border-white/15 shadow-lg p-1"
       aria-label="Controle de tamanho da fonte"
     >
-      <button
-        type="button"
-        onClick={() => updateScale(scale - STEP)}
-        disabled={scale <= MIN_SCALE}
-        className="p-1.5 rounded-full hover:bg-stone-200/70 dark:hover:bg-slate-800 text-stone-700 dark:text-stone-200 disabled:opacity-35 transition-colors cursor-pointer"
-        title="Diminuir tamanho da letra"
-        aria-label="Diminuir tamanho da letra"
+      <div
+        className={`flex items-center overflow-hidden transition-[max-width,opacity] duration-300 ease-in-out ${
+          expanded ? 'max-w-[120px] opacity-100 mr-0.5' : 'max-w-0 opacity-0 pointer-events-none'
+        }`}
       >
-        <ZoomOut className="w-4 h-4" />
-      </button>
+        <button
+          type="button"
+          onClick={() => updateScale(scale - STEP)}
+          disabled={scale <= MIN_SCALE}
+          className="p-1.5 rounded-full hover:bg-white/25 text-stone-800 dark:text-white disabled:opacity-35 transition-colors cursor-pointer shrink-0"
+          title="Diminuir tamanho da letra (-5%)"
+          aria-label="Diminuir tamanho da letra"
+        >
+          <ZoomOut className="w-4 h-4" />
+        </button>
+
+        <button
+          type="button"
+          onClick={() => updateScale(100)}
+          className="px-1.5 text-[11px] font-bold text-stone-800 dark:text-white hover:text-primary transition-colors cursor-pointer min-w-[38px] text-center shrink-0"
+          title="Restaurar tamanho padrão (100%)"
+        >
+          {scale}%
+        </button>
+      </div>
 
       <button
         type="button"
-        onClick={() => updateScale(100)}
-        className="px-1.5 text-[11px] font-bold text-stone-700 dark:text-stone-200 hover:text-primary transition-colors cursor-pointer min-w-[38px] text-center"
-        title="Restaurar tamanho padrão (100%)"
-      >
-        {scale !== 100 ? `${scale}%` : 'A'}
-      </button>
-
-      <button
-        type="button"
-        onClick={() => updateScale(scale + STEP)}
-        disabled={scale >= MAX_SCALE}
-        className="p-1.5 rounded-full hover:bg-stone-200/70 dark:hover:bg-slate-800 text-stone-700 dark:text-stone-200 disabled:opacity-35 transition-colors cursor-pointer"
-        title="Aumentar tamanho da letra"
+        onClick={() => (expanded ? updateScale(scale + STEP) : handleOpen())}
+        disabled={expanded && scale >= MAX_SCALE}
+        className="p-1.5 rounded-full hover:bg-white/25 text-stone-800 dark:text-white disabled:opacity-35 transition-colors cursor-pointer shrink-0"
+        title={expanded ? 'Aumentar tamanho da letra (+5%)' : 'Ajustar tamanho da letra'}
         aria-label="Aumentar tamanho da letra"
       >
         <ZoomIn className="w-4 h-4" />
