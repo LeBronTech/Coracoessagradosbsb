@@ -337,7 +337,7 @@ function cleanInitialPrayer(html: string): string {
   return cleaned.trim();
 }
 
-export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitchNovena }: { saint?: Saint; novena?: Novena; theme: Theme; setTheme: (theme: Theme) => void; onSwitchNovena?: (id: string) => void; }) {
+export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitchNovena }: { saint?: Saint; novena?: Novena; theme: Theme; setTheme: (theme: Theme | ((prev: Theme) => Theme)) => void; onSwitchNovena?: (id: string) => void; }) {
   const autoHeightPlugin = useMemo(() => AutoHeight(), []);
   const [animationState, setAnimationState] = useState<'idle' | 'out' | 'in'>('idle');
   const [api, setApi] = useState<CarouselApi>();
@@ -662,6 +662,18 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitch
       localStorage.setItem(storageKey, newCurrent.toString());
     }
   }, [api, saint, selectedVersionId]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const activeId = saint?.id || novena?.id;
+    const activeTitle = novena?.title || saint?.name;
+    if (!activeId || !activeTitle) return;
+    localStorage.setItem(
+      'csbsb_active_novena',
+      JSON.stringify({ id: activeId, title: activeTitle })
+    );
+    window.dispatchEvent(new Event('csbsb-active-novena-changed'));
+  }, [saint?.id, saint?.name, novena?.id, novena?.title]);
 
   const scrollTo = useCallback((index: number) => {
     api?.scrollTo(index);
