@@ -111,7 +111,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: "São José Operário",
     novenaTitle: "Novena a São José Operário",
     description: "Esta é uma novena tradicional em honra a São José, pai virginal de Nosso Senhor. A oração pode ser feita a qualquer tempo do ano, mas é especialmente recomendada do dia 22 ao 30 de abril, véspera da festa de São José Operário.",
-    image: "/images/santos/ext_12bc678506d7.png",
     image: "/images/postimg/9QfFWvTB_image.png",
     initialPrayer: `<p>Não me lembro de até hoje lhe ter pedido alguma coisa que não me tenha concedido, nem posso pensar sem admiração nas graças que Deus me tem concedido por sua intercessão e nos perigos de que me tem livrado, tanto para a alma como para o corpo. Parece-me que Deus concede aos outros santos a graça de nos auxiliar nesta ou naquela necessidade, mas sei por experiência que São José nos socorre em todas, como se Nosso Senhor quisesse fazer-nos compreender que, assim como Ele lhe era submisso na terra, porque estava no lugar de pai e como tal era chamado, também no céu não pode recusar-lhe nada. <em>(Santa Teresa d’Ávila)</em></p>`,
     finalPrayer: `<h4 class="section-title">Oração Final</h4><div class="prayer-block"><p>Glorioso São José, que fostes exaltado pelo Eterno Pai, obedecido pelo Verbo Encarnado, favorecido pelo Espírito Santo e amado pela Virgem Maria; louvo e bendigo a Santíssima Trindade pelos privilégios e méritos com que vos enriqueceu. Sois poderosíssimo e jamais se ouviu dizer que alguém tenha recorrido a vós e fosse por vós desamparado. Sois o consolador dos aflitos, o amparo dos míseros e o advogado dos pecadores. Acolhei, pois, com bondade paternal a quem vos invoca com filial confiança e alcançai-me as graças que vos peço nesta novena. Eu vos escolho por meu especial protetor. Sede, depois de Jesus e Maria, minha consolação nesta terra, meu refúgio nas desgraças, meu guia nas incertezas, meu conforto nas tribulações, meu pai solícito em todas as necessidades. Obtende-me, finalmente, como coroa dos vossos favores, uma boa e santa morte na graça de Nosso Senhor. Amém.</p></div>`,
@@ -167,7 +166,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: "São José",
     novenaTitle: "Novena a São José - 19 de Março",
     description: "Novena em honra a São José, esposo de Maria Santíssima e pai nutrício de Jesus, celebrada em preparação para sua festa em 19 de março.",
-    image: "/images/santos/sao-jose-nazare.jpg",
     image: "/images/santos/sao-jose-nazare.jpg",
     finalPrayer: `<div class="final-prayer-text"><h4 class="section-title">Oração final para todos os dias</h4><div class="prayer-block"><p>Lembrai-vos, ó puríssimo Esposo da Virgem Maria, ó meu doce Protetor São José, que jamais se ouviu dizer que alguém tivesse invocado vossa proteção, implorando vosso socorro e não fosse por vós consolado.</p><p>Com grande confiança, venho a vossa presença recomendar-me fervorosamente a vós. Não desprezeis as minhas súplicas, ó pai adotivo do Redentor, mas dignai-vos acolhê-la piedosamente. Assim seja.</p><p class="mt-4"><b>ANT.</b> José, filho de Davi, não temas receber Maria, vossa Esposa Santíssima, em vossa companhia, porque o que ela leva em suas puríssimas entranhas é obra do Espírito Santo.</p><p class="mt-2">V. Rogai por nós, José santíssimo.<br>R. Para que sejamos dignos das promessas de Cristo.</p><p class="mt-4 font-semibold">Oremos: Ó Jesus, que por uma inefável providência, dignastes-Vos escolher o bem-aventurado esposo de Vossa Mãe Santíssima; concedei-nos que aquele mesmo que veneramos como protetor, mereçamos tê-lo no céu por nosso intercessor. Vós que viveis e reinais por todos os séculos dos séculos. Amém.</p><p class="mt-4 italic">Pede-se agora a graça que necessita conseguir.</p><p class="mt-2">Para melhor alcançar as graças pedidas, rezaremos sete Pais-Nossos, sete Ave-Marias e sete Glórias ao Pai em honra das alegrias e dores do glorioso patriarca.</p></div></div>`,
     days: [
@@ -746,56 +744,6 @@ export const novenaData: Record<string, Novena> = {
   santo_andre: {
     saintName: 'Santo André Apóstolo',
     novenaTitle: 'Novena a Santo André Apóstolo',
-    description: 'Irmão de São Pedro e o primeiro dos Apóstolos a seguir Jesus Cristo (Protocletos), Santo André intercede pela fé, pelas vocações e pela coragem de carregar a cruz.',
-    initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Início da Novena</h4><p class="font-semibold italic mb-3">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><h5 class="font-bold text-primary mb-1">Oração para todos os dias</h5><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Glorioso Santo André, vós fostes o primeiro a reconhecer e a seguir o Cordeiro de Deus. Com o vosso amigo São João, permanecestes com Jesus naquele primeiro dia, por toda a vossa vida e agora por toda a eternidade. Assim como levastes a Cristo o vosso irmão, São Pedro, e muitos outros depois dele, atraí-nos também a Ele. Ensinai-nos a conduzir os outros a Cristo unicamente por amor a Ele e por dedicação ao Seu serviço. Ajudai-nos a aprender a lição da Cruz e a carregar as nossas cruzes de cada dia sem queixas, para que elas nos conduzam a Deus Pai Todo-Poderoso. Amém.</p></div></div></div>`,
-    finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 1 Pai-Nosso, 1 Ave-Maria e 1 Glória ao Pai.</div><p class="text-center font-bold text-primary mt-2">Santo André Apóstolo, rogai por nós!</p><p class="text-center text-xs italic text-stone-500 mt-1">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p></div></div>`,
-    days: [
-      {
-        day: '1º Dia',
-        title: '1º Dia — O Primeiro Chamado',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, vós fostes uma das primeiras pessoas chamadas pessoalmente por Nosso Senhor. Ele chamou a vós e ao vosso irmão São Pedro para deixardes a vida de pescadores e segui-Lo como Apóstolos, tornando-vos “pescadores de homens”. Permanecestes fiéis a esse chamado durante todo o Seu ministério e propagastes o Evangelho depois da Sua Ressurreição.</p><p class="mt-3">Rogai por mim, para que eu esteja tão pronto a servir a Cristo como vós estivestes.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor, nós Vos agradecemos por nos terdes dado Santo André Apóstolo como exemplo de santidade. Ajudai-nos a imitar a sua abertura ao Vosso chamado em nossa própria vida. Amém.</p></div></div>`
-      },
-      {
-        day: '2º Dia',
-        title: '2º Dia — Prontidão para Seguir Cristo',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, quando o Senhor vos chamou às margens do mar da Galileia, não hesitastes nem adiaste a resposta, mas deixastes imediatamente as redes e o barco para segui-Lo.</p><p class="mt-3">Alcançai-me a graça de responder com generosidade e prontidão aos chamados de Deus no meu dia a dia, sem me prender às coisas passageiras deste mundo.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor Jesus, dai-nos um coração livre e disponível como o de Santo André, para que Vos sigamos sem reservas por toda a vida. Amém.</p></div></div>`
-      },
-      {
-        day: '3º Dia',
-        title: '3º Dia — Zelo por Levar Outros a Jesus',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, assim que encontrastes o Messias, fostes imediatamente ao encontro do vosso irmão Simão Pedro e lhe dissestes: “Encontramos o Messias!”, levando-o até Jesus.</p><p class="mt-3">Obtende-me o mesmo zelo apostólico para testemunhar o amor de Cristo na minha família, entre meus amigos e no meu trabalho, conduzindo muitos corações ao encontro com o Salvador.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor, fazei de nós instrumentos da Vossa graça para que, a exemplo de Santo André, saibamos apresentar Jesus a todos os que nos cercam. Amém.</p></div></div>`
-      },
-      {
-        day: '4º Dia',
-        title: '4º Dia — Confiança na Providência (Multiplicação dos Pães)',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, diante da multidão faminta no deserto, apresentastes a Jesus o menino que trazia cinco pães de cevada e dois peixes, confiando no poder do Mestre mesmo quando tudo parecia insuficiente.</p><p class="mt-3">Ensinai-me a entregar nas mãos do Senhor o pouco que tenho e sou, confiando que Ele pode multiplicar os meus esforços e prover todas as minhas necessidades.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor Jesus, aumentai a nossa fé na Vossa Divina Providência nas horas de escassez e incerteza. Amém.</p></div></div>`
-      },
-      {
-        day: '5º Dia',
-        title: '5º Dia — Acolhimento e Ponte para os Povos',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, quando alguns gregos desejaram ver Jesus em Jerusalém, vós os acolhestes junto com Filipe e os levastes à presença do Senhor, abrindo as portas da graça a todos os povos.</p><p class="mt-3">Intercedei para que eu tenha um coração acolhedor, paciente e caridoso com todos os que buscam a verdade e o consolo de Deus.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor, dai-nos a mansidão e a caridade de Santo André para acolher a todos com amor cristão. Amém.</p></div></div>`
-      },
-      {
-        day: '6º Dia',
-        title: '6º Dia — Fidelidade na Oração e no Cenáculo',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, após a Ascensão do Senhor, perseverastes em oração unânime no Cenáculo junto com a Virgem Maria e os demais Apóstolos, aguardando a vinda do Espírito Santo em Pentecostes.</p><p class="mt-3">Alcançai-me a graça da perseverança na oração diária, especialmente nos momentos de aridez espiritual ou provação.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Vinde, Espírito Santo, e inflamai os nossos corações com o mesmo fogo que renovou Santo André no dia de Pentecostes. Amém.</p></div></div>`
-      },
-      {
-        day: '7º Dia',
-        title: '7º Dia — Coragem Missionária',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, fortalecido pelo Espírito Santo, partistes para terras distantes enfrentando perigos, incompreensões e perseguições para anunciar Jesus Cristo crucificado e ressuscitado.</p><p class="mt-3">Dai-me coragem para não me envergonhar da minha fé católica e para defendê-la com firmeza e alegria diante do mundo.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor, fortalecei a nossa fé e livrai-nos de todo respeito humano que nos impeça de testemunhar o Vosso nome. Amém.</p></div></div>`
-      },
-      {
-        day: '8º Dia',
-        title: '8º Dia — Amor à Santa Cruz',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, ao contemplardes a cruz preparada para o vosso martírio em Patras, saudastes o santo madeiro com alegria, considerando uma honra imensa dar a vida por Aquele que morreu por nós na Cruz.</p><p class="mt-3">Ajudai-me a aceitar com paciência e amor as cruzes, doenças e contrariedades de cada dia, unindo-as ao sacrifício redentor de Cristo.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Nós Vos adoramos, ó Cristo, e Vos bendizemos, porque pela Vossa Santa Cruz remistes o mundo. Amém.</p></div></div>`
-      },
-      {
-        day: '9º Dia',
-        title: '9º Dia — Perseverança Final e Glória Eterna',
-        content: `<div class="day-specific-content"><div class="prayer-block"><p>Santo André, mesmo pregado à cruz em forma de X durante dois dias, não cessastes de pregar o Evangelho aos que se aproximavam, até entregardes a vossa alma ao Pai no dia 30 de novembro.</p><p class="mt-3">Intercedei por mim e por todos os meus familiares para que alcancemos a graça da perseverança final e possamos contemplar a Deus face a face na eternidade.</p><p class="mt-3 italic text-primary font-medium">(Faça aqui o seu pedido particular desta novena)</p><p class="mt-3">Senhor nosso Deus, pela intercessão de Santo André Apóstolo, concedei-nos a graça que humildemente Vos suplicamos nesta novena, se for para a Vossa maior glória e salvação da nossa alma. Amém.</p></div></div>`
-      }
-    ],
     description: 'Irmão de São Pedro e primeiro a seguir o Cristo, Santo André é padroeiro da Escócia e intercede por todos que buscam vocações.',
     initialPrayer: `<div class="prayer-block"><p>Oração Inicial para todos os dias.</p></div>`,
     finalPrayer: `<div class="prayer-block"><p>Oração Final para todos os dias.</p></div>`,
@@ -810,7 +758,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'Santa Terezinha',
     novenaTitle: 'Novena Milagrosa de Santa Terezinha do Menino Jesus',
     description: 'A Novena das Rosas — “Do céu eu farei cair sobre a Terra uma chuva de Rosas”.',
-    image: '/images/santos/ext_4991795d56c5.png',
     image: '/images/santos/ext_4991795d56c5.png',
     initialPrayer: `<div class="initial-prayer-text w-full flex justify-center"><div class="novena-rosas-container w-full text-center py-2 my-2"><span class="novena-rosas-title font-novena-rosas text-4xl sm:text-5xl md:text-6xl text-rose-200 font-normal tracking-wide whitespace-nowrap drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] inline-block">Novena das Rosas</span></div></div>`,
     finalPrayer: `<div class="final-prayer-text"><div class="p-4 bg-rose-50/60 dark:bg-rose-950/20 border border-rose-200/60 dark:border-rose-900/30 rounded-xl text-center mt-4"><p class="text-sm sm:text-base font-serif italic text-rose-800 dark:text-rose-200 font-medium">“Do céu eu farei cair sobre a Terra uma chuva de Rosas”</p><p class="text-xs sm:text-sm font-semibold text-rose-900 dark:text-rose-200 mt-2">Santa Terezinha do Menino Jesus e da Sagrada Face, rogai por nós <span class="font-normal italic">(por mim ou nome da pessoa por quem está intercedendo)</span>.</p></div></div>`,
@@ -866,8 +813,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'S. Lucas',
     novenaTitle: 'Novena a São Lucas pela Saúde',
     description: 'Padroeiro dos médicos e artistas, reze pela saúde e pela inspiração divina.',
-    initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração Inicial (Para todos os dias)</h4><p class="font-semibold italic mb-2">Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><p class="mb-2">Glorioso São Lucas, que tivestes a graça de ser inspirado por Deus Altíssimo para escrever o Seu santo Evangelho, rogai por todos nós, para que sejamos sempre fiéis estudiosos das Sagradas Escrituras e confiantes seguidores de Cristo. Santo evangelista, intercedei por nós!</p><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mt-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed">Ó São Lucas, glorioso apóstolo e evangelista, eu vos saúdo pelo Coração de Jesus; e pela alegria e doçura que o vosso coração sentiu ao registrar os ensinamentos do Divino Mestre. Alcançai-me a graça de seguir com fidelidade a Jesus, pelo seu caminho, com a sua verdade em favor da vida. Ó meu bom São Lucas, médico que, com vossas santas mãos — invocando o nome de Deus —, curastes tantos enfermos de graves enfermidades, rogai ao bom Jesus que me livre das enfermidades do corpo e do espírito, se for do agrado de Deus, para a maior glória por toda a eternidade. Amém!</p></div></div></div>`,
-    finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 3 Pai-Nossos, 3 Ave-Marias e 3 Glórias ao Pai.</div><p class="text-center font-bold text-primary mt-2">São Lucas Evangelista, rogai por nós!</p></div></div>`,
     initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><p>Comecemos, Em nome do Pai, do Filho e do Espírito Santo. Amém.</p><p>Caro São Lucas, amo-te de todo o coração. Inflamar meu coração com um amor ardente a Deus e adoração à Trindade.</p><p class="italic my-4">Por favor, interceda por mim e ajude-me nesta necessidade: (pense em sua necessidade)</p><p>São Lucas, por favor, ajude-me a crescer na graça e na santidade, mas acima de tudo, para que eu possa descansar contigo na eternidade, ajude-me a fazer a vontade de Deus a cada dia com o melhor de minha capacidade. Ajude-me a ouvir a voz do meu Pai e amar a todos com todo o meu coração. Querido São Lucas, eu te amo.</p></div></div>`,
     finalPrayer: `<div class="final-prayer-text"><p class="mt-4 font-semibold">Rezar um Pai Nosso, uma Ave Maria e um Glória ao Pai.</p></div>`,
     days: [
@@ -1280,37 +1225,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'São John Henry Newman',
     novenaTitle: 'Novena a São John Henry Newman',
     description: 'Cardeal, teólogo e grande mestre da fé, intercessor na busca sincera da verdade e na perseverança cristã.',
-    initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração de São John Henry Newman (Para todos os dias)</h4><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed italic">“Deus me criou para prestar-Lhe um serviço definido. Ele me confiou uma obra que não confiou a mais ninguém. Tenho a minha missão... Sou um elo numa corrente, um laço de ligação entre pessoas. Ele não me criou em vão. Farei o bem; farei a Sua obra. Serei um anjo de paz, um pregador da verdade no meu próprio lugar, mesmo sem o saber, se apenas guardar os Seus mandamentos. Confiarei Nele, onde quer que eu esteja.”</p></div><p class="mt-2">Ó Deus, que destes a São John Henry Newman a graça de seguir a Vossa Luz com coragem e retidão de consciência, conduzi-nos também pela Vossa verdade. Amém.</p></div></div>`,
-    finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 1 Pai-Nosso, 1 Ave-Maria e 1 Glória ao Pai.</div><p class="text-center font-bold text-primary mt-2">São John Henry Newman, rogai por nós!</p></div></div>`,
-    days: Array.from({ length: 9 }, (_, i) => {
-      const titles = [
-        'A busca sincera da verdade',
-        'A conversão ao Senhor',
-        'O papel da consciência',
-        'A Igreja como Mãe e Mestra',
-        'O desenvolvimento da doutrina',
-        'A amizade espiritual',
-        'A educação cristã',
-        'A esperança na vida eterna',
-        'O descanso em Deus'
-      ];
-      const contents = [
-        `<div class="day-specific-content"><p>São John Henry Newman, foste um homem de busca incansável da verdade. Da Igreja Anglicana à Igreja Católica, seguiu a voz da consciência e da graça, mesmo ciente dos sacrifícios que isso implicaria.</p><p>Neste primeiro dia, peço tua intercessão para que eu também busque a verdade com sinceridade de coração, não me deixando levar por opiniões passageiras, mas sim pela luz que vem de Deus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, fonte de toda verdade, pela intercessão de São John Henry Newman, concedei-nos a graça de reconhecer e seguir a vossa verdade com coragem e humildade. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Newman experimentou a conversão não como um momento único, mas como um caminho de abertura à vontade de Deus. Ele nos ensina que a conversão é um contínuo retorno ao Senhor, um "cor ad cor loquitur" — o coração fala ao coração.</p><p>Neste segundo dia, encomendo à tua intercessão a minha própria conversão diária. Que eu possa abrir meu coração ao amor de Deus e deixar que Ele transforme minha vida.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que chamais todo homem à conversão e à santidade, pela intercessão de São John Henry Newman, concedei-nos um coração arrependido e disposto a vos seguir. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Para Newman, a consciência é "o aborígene vica de Cristo" — o sinal mais íntimo da presença de Deus na alma. Ele ensinou que devemos seguir a consciência bem formada, mesmo que isso custe caro.</p><p>Neste terceiro dia, peço tua ajuda para formar bem minha consciência à luz do Evangelho e da doutrina da Igreja, e para ter coragem de segui-la em todas as circunstâncias.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que escrevestes a vossa lei nos corações dos homens, pela intercessão de São John Henry Newman, ensinai-nos a ouvir e seguir a voz da vossa graça em nossa consciência. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Newman amava profundamente a Igreja, a qual chamava de "Mãe e Mestra". Ele defendia a unidade dos fiéis sob o magistério legítimo e a importância da tradição viva da Igreja.</p><p>Neste quarto dia, peço tua intercessão para que eu ame a Igreja, ore pelos seus pastores e seja um membro fiel e ativo da comunidade cristã.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que constituístes a Igreja como sinal e instrumento de vossa união com a humanidade, pela intercessão de São John Henry Newman, concedei-nos amor e fidelidade à vossa Igreja. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Uma das maiores contribuições de Newman foi a compreensão do "desenvolvimento da doutrina": a fé cresce e se aprofunda ao longo dos séculos, permanecendo sempre a mesma em sua essência.</p><p>Neste quinto dia, peço tua intercessão para que eu aprofunde meu conhecimento da fé católica, estudando o Catecismo e os ensinamentos da Igreja com abertura de coração.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos revelastes vossa verdade de modo progressivo e pleno, pela intercessão de São John Henry Newman, concedei-nos sede de conhecimento da vossa palavra e da vossa vontade. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Newman valorizava muito a amizade espiritual, considerando-a um dom de Deus que ajuda na caminhada da fé. Ele cultivou amizades profundas e duradouras, baseadas na caridade e na verdade.</p><p>Neste sexto dia, encomendo à tua intercessão as minhas amizades. Que elas sejam verdadeiras, santas e ajudem todos os envolvidos a crescer na graça de Deus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que nos criastes para a comunhão e a amizade, pela intercessão de São John Henry Newman, abençoai as nossas relações e fazei delas instrumentos do vosso amor. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Como reitor da Universidade Católica da Irlanda e fundador do Oratório de São Filipe Neri em Birmingham, Newman dedicou-se à educação cristã, formando jovens na fé e na razão.</p><p>Neste sétimo dia, peço tua intercessão por todos os educadores, estudantes e jovens. Que a educação seja sempre a serviço da verdade e do bem da pessoa humana.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, fonte de toda sabedoria, pela intercessão de São John Henry Newman, abençoai educadores e estudantes, e conduzi todos os jovens ao conhecimento do vosso amor. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Newman viveu com a certeza da vida eterna, escrevendo em seu hino "Lead, Kindly Light" sobre a confiança na guia de Deus mesmo nas trevas. Sua esperança estava firmemente ancorada em Cristo.</p><p>Neste oitavo dia, peço tua intercessão para que eu viva com a esperança firme na vida eterna, não temendo a morte, mas acolhendo-a como passagem para a plenitude da vida com Deus.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nossa esperança e nossa vida, pela intercessão de São John Henry Newman, fortalecei nossa fé na vida eterna e conduzi-nos ao vosso reino. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>No final de sua vida, Newman descansou na certeza de que havia seguido a verdade e que agora repousaria no amor de Deus. Seu lema episcopal, "Cor ad cor loquitur", resume toda a sua espiritualidade: o diálogo do coração com o Coração de Cristo.</p><p>Neste nono e último dia, peço tua intercessão para que, ao final da minha jornada, eu possa encontrar o descanso eterno no abraço do Pai, junto a todos os santos.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai e nosso fim, pela intercessão de São John Henry Newman, concedei-nos a graça de viver em vosso amor e de alcançar a bem-aventurança eterna. Por Cristo nosso Senhor. Amém.</p></div>`
-      ];
-      return {
-        day: `${i + 1}º Dia`,
-        title: titles[i],
-        content: contents[i]
-      };
-    }),
     initialPrayer: '',
     finalPrayer: '',
     days: Array.from({ length: 9 }, (_, i) => ({
@@ -1323,37 +1237,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'São João XXIII',
     novenaTitle: 'Novena a São João XXIII',
     description: 'O amado Papa Bom, que convocou o Concílio Vaticano II com espírito de paz, diálogo e bondade paternal.',
-    initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><h4 class="section-title">Oração a São João XXIII (Para todos os dias)</h4><div class="p-3.5 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm mb-3"><p class="text-stone-700 dark:text-stone-300 leading-relaxed">“Querido Papa João, a tua simplicidade e mansidão traziam o perfume de Deus e acendiam nos corações o desejo de bondade. Falavas frequentemente da beleza da família reunida ao redor da mesa para partilhar o pão e a fé: roga por nós para que verdadeiras famílias voltem a habitar nos nossos lares. Com as mãos abertas semeaste esperança e ensinaste-nos a escutar os passos de Deus enquanto Ele prepara uma nova humanidade: ajuda-nos a ter um otimismo saudável para vencer o mal com o bem. Roga por nós para que não nos limitemos a amaldiçoar as trevas, mas que levemos a luz, levando Jesus a toda a parte e rezando sempre a Maria. Amém.”</p></div></div></div>`,
-    finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><div class="prayer-block"><div class="instruction-badge p-3 bg-stone-100 dark:bg-stone-800/50 rounded-xl text-sm text-center my-3 font-semibold text-primary">Rezar: 1 Pai-Nosso, 1 Ave-Maria e 1 Glória ao Pai.</div><p class="text-center font-bold text-primary mt-2">São João XXIII, Papa Bom, rogai por nós!</p></div></div>`,
-    days: Array.from({ length: 9 }, (_, i) => {
-      const titles = [
-        'O espírito de paz e bondade',
-        'A abertura ao Concílio Vaticano II',
-        'A humildade do "Papa Bom"',
-        'A paz no mundo e nas famílias',
-        'A unidade dos cristãos',
-        'O cuidado com os pobres e necessitados',
-        'A alegria da fé',
-        'A confiança na Providência Divina',
-        'O descanso eterno no Senhor'
-      ];
-      const contents = [
-        `<div class="day-specific-content"><p>São João XXIII, conhecido como o "Papa Bom", foste um homem de profunda bondade, humildade e espírito de paz. Teu sorriso simples e tua acolhida paternal cativaram o mundo inteiro.</p><p>Neste primeiro dia, peço tua intercessão para que eu cultive a bondade e a paz em meu coração, sendo um instrumento de reconciliação onde houver divisão.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, fonte de toda paz e bondade, pela intercessão de São João XXIII, concedei-nos um coração manso e humilde, capaz de levar consolo a todos. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>João XXIII convocou o Concílio Vaticano II, uma assembleia que buscava renovar a Igreja e abrir-lhe as janelas para o mundo moderno. Foi um ato de coragem e de confiança no Espírito Santo.</p><p>Neste segundo dia, encomendo à tua intercessão a Igreja de Deus. Peço que ela continue sendo luz para as nações e sal para a terra, sempre fiel ao Evangelho.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que renovais a vossa Igreja em cada época, pela intercessão de São João XXIII, abençoai o Concílio e todas as iniciativas que buscam a unidade e a santidade do vosso povo. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Apesar de sua elevada posição, João XXIII jamais esqueceu suas origens humildes. Filho de camponeses, ele viveu a pobreza de espírito e tratou a todos com igualdade e respeito.</p><p>Neste terceiro dia, peço tua ajuda para viver a humildade no dia a dia, tratando todos como irmãos e irmãs, independentemente de condição social ou posição.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que escolhestes os humildes para confundir os poderosos, pela intercessão de São João XXIII, ensinai-nos a viver com simplicidade e caridade. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>São João XXIII escreveu a encíclica "Pacem in Terris" (Paz na Terra), um apelo urgente pela paz entre as nações e dentro de cada coração humano.</p><p>Neste quarto dia, encomendo à tua intercessão a paz no mundo, em minha família e em meu coração. Que eu possa ser um artesão da paz, semeando concórdia onde houver discórdia.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que desejais a paz de todos os povos, pela intercessão de São João XXIII, derramai sobre o mundo o vosso espírito de paz e de reconciliação. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>João XXIII desejava ardentemente a unidade de todos os cristãos. Ele abriu a porta para o diálogo ecumênico, abraçando irmãos separados com amor fraterno.</p><p>Neste quinto dia, peço tua intercessão pela unidade dos cristãos. Que todos os que creem em Cristo sejam um, como Ele é um com o Pai.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que desejais que todos os vossos filhos sejam um só rebanho sob um só Pastor, pela intercessão de São João XXIII, conduzi todos os cristãos à plena unidade na vossa verdade e caridade. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>O Papa Bom tinha um coração especial pelos pobres, pelos doentes e pelos marginalizados. Ele visitava prisões e hospitais, levando a proximidade de Deus a quem mais sofria.</p><p>Neste sexto dia, encomendo à tua intercessão todos os pobres e necessitados. Que eu nunca feche meus olhos ao sofrimento do próximo, mas sim estenda minha mão na caridade de Cristo.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, que sois o Pai dos pobres e o consolo dos aflitos, pela intercessão de São João XXIII, ensinai-nos a ver Cristo no rosto dos necessitados e a servi-los com amor. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>Mesmo em tempos difíceis, João XXIII irradiava alegria e esperança. Sua fé era profunda e contagiante, convidando todos a confiar na bondade de Deus.</p><p>Neste sétimo dia, peço tua intercessão para que eu viva com a alegria do Evangelho, mesmo nas provações. Que minha vida seja um testemunho de esperança cristã.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nossa alegria e nossa esperança, pela intercessão de São João XXIII, enchei nossos corações do vosso Espírito de alegria e paz. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>João XXIII confiava plenamente na Providência Divina. Mesmo diante das incertezas do mundo e dos desafios da Igreja, ele permaneceu sereno, sabendo que Deus guia a história.</p><p>Neste oitavo dia, encomendo à tua intercessão a minha confiança na Providência de Deus. Que eu não me preocupe excessivamente com o amanhã, mas deposite todas as minhas preocupações nas mãos do Pai.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai providente, pela intercessão de São João XXIII, concedei-nos a graça de confiar plenamente em vossa vontade e em vossa sabedoria. Por Cristo nosso Senhor. Amém.</p></div>`,
-        `<div class="day-specific-content"><p>São João XXIII faleceu em 3 de junho de 1963, deixando um legado de amor, paz e abertura ao mundo. Sua tumba na Basílica de São Pedro é visitada por milhões que buscam sua intercessão.</p><p>Neste nono e último dia, peço tua intercessão para que, ao final da minha vida, eu possa descansar na paz de Deus, como tu repousaste no Senhor.</p><p class="mt-4 font-semibold">Oremos: Ó Deus, nosso Pai e nosso descanso eterno, pela intercessão de São João XXIII, concedei-nos a graça de viver em vosso amor e de alcançar a bem-aventurança eterna. Por Cristo nosso Senhor. Amém.</p></div>`
-      ];
-      return {
-        day: `${i + 1}º Dia`,
-        title: titles[i],
-        content: contents[i]
-      };
-    }),
     initialPrayer: '',
     finalPrayer: '',
     days: Array.from({ length: 9 }, (_, i) => ({
@@ -1462,7 +1345,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'N.S. de Guadalupe',
     novenaTitle: 'Novena de N.S. de Guadalupe',
     description: 'Padroeira das Américas. Reze pedindo proteção e consolo maternal.',
-    image: '/images/santos/ext_1cbb1875c348.jpg',
     image: 'https://images.cdn-files-a.com/uploads/5860772/2000_63cdf81a70b88.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <p class="italic">Pelo Sinal da Santa Cruz ♱<br/>Vinde Espírito Santo ❦</p>
@@ -1579,7 +1461,6 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena a Santa Luzia',
     description: 'Padroeira dos olhos. Peça pela saúde da visão física e espiritual.',
     image: '/images/santos/ext_9bc32805b453.png',
-    image: '/images/santos/ext_9bc32805b453.png',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração Preparatória</h4>
         <p class="italic mb-4">Reza-se no início de todos os dias da novena, antes da meditação.</p>
@@ -1683,7 +1564,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'São João da Cruz',
     novenaTitle: 'Novena a São João da Cruz',
     description: 'Doutor da Igreja. Mestre da vida espiritual na busca pela união com Deus.',
-    image: '/images/santos/ext_1e31b74701c7.jpg',
     image: '/images/santos/ext_1e31b74701c7.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração Inicial</h4>
@@ -1839,7 +1719,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'São Leão Magno',
     novenaTitle: 'Novena de Natal (São Leão Magno)',
     description: 'Prepare-se para o Natal com as meditações profundas de São Leão Magno.',
-    image: '/images/santos/ext_b3599b38eead.jpg',
     image: '/images/santos/ext_b3599b38eead.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração Inicial</h4>
@@ -2049,7 +1928,6 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena a Santa Maria Mãe de Deus',
     description: 'Comece o ano novo sob a proteção da Mãe de Deus e da Igreja.',
     image: '/images/santos/ext_8e01115f07b6.png',
-    image: '/images/santos/ext_8e01115f07b6.png',
     initialPrayer: `<div class="initial-prayer-text">
         <p class="italic">Pelo Sinal da Santa Cruz ♱<br/>Em nome do Pai e do Filho e do Espírito Santo.</p>
         <h4 class="section-title">Oração inicial para todos os dias</h4>
@@ -2154,7 +2032,6 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena da Epifania',
     description: 'Contemple a manifestação de Jesus aos Reis Magos e a todos os povos.',
     image: '/images/santos/ext_faa999b310cc.jpg',
-    image: '/images/santos/ext_faa999b310cc.jpg',
     initialPrayer: `<div class="initial-prayer-text">
         <h4 class="section-title">Oração para todos os dias</h4>
         <div class="prayer-block">
@@ -2254,7 +2131,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'Santo Antão',
     novenaTitle: 'Novena a Santo Antão',
     description: 'Pai do monaquismo cristão e protetor contra as tentações.',
-    image: '/images/santos/ext_64390e2a396c.jpg',
     image: 'https://i.pinimg.com/736x/cf/a9/b6/cfa9b672576ad12bf372aecd49d2ef60.jpg',
     initialPrayer: `<div class="initial-prayer-text"><div class="prayer-block"><p>Pelo sinal da Santa Cruz, livrai-nos, Deus, nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém.</p></div></div>`,
     finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração Final</h4><div class="prayer-block"><p>Ó Deus, que permitistes que, mesmo na solidão de uma gruta, no deserto, o demónio perturbasse Santo Antão com violentas tentações, mas lhe destes força de vencê-las, enviai-me, do céu, o Vosso socorro, because eu vivo num ambiente minado de tentações que me agridem, pelo celular, rádio, televisão, novelas, bailes, cinemas, revistas, propagandas e maus companheiros.</p><p>Santo Antão, ficai sempre ao meu lado; vós que vencestes o demônio, na aparência de um bicho imundo, me dareis força na tentação. Amém.</p><p class="mt-4 font-semibold">Santo Antão, rogai por nós!</p></div></div>`,
@@ -2310,7 +2186,6 @@ export const novenaData: Record<string, Novena> = {
     saintName: 'São Sebastião',
     novenaTitle: 'Novena de São Sebastião',
     description: 'Novena em honra a São Sebastião, mártir da fé e protetor contra pestes e adversidades.',
-    image: '/images/santos/ext_f027a13a351b.png',
     image: '/images/santos/ext_f027a13a351b.png',
     initialPrayer: `<div class="initial-prayer-text">
       <div class="prayer-block">
@@ -2513,7 +2388,6 @@ export const novenaData: Record<string, Novena> = {
     novenaTitle: 'Novena de São Francisco de Sales',
     description: 'Doutor da Igreja, mestre da mansidão e padroeiro dos escritores.',
     image: '/images/santos/ext_fdd9b976b6de.png',
-    image: '/images/santos/ext_fdd9b976b6de.png',
     initialPrayer: `<div class="initial-prayer-text">
       <div class="prayer-block">
         <p>Ó bem-aventurado São Francisco de Sales, em tua vida sobressaíste em todas as virtudes, no amor à Deus e ao próximo, no exemplo de mansidão e amabilidade e no fervor missionário.</p>
@@ -2573,64 +2447,6 @@ export const novenaData: Record<string, Novena> = {
       },
       {
   day: '4º Dia',
-    title: 'O Renovador da Igreja',
-      content: `<div class="day-specific-content">
-          <h4 class="section-title">Meditação</h4>
-          <p>No seu discurso inaugural como Preboste, Francisco de Sales confessou a culpa coletiva da Igreja no cisma: culpa coletiva pelos males entre o clero e a decadência na vida religiosa. Como bispo, trabalhava sistematicamente na reforma da Igreja, cujo efeito repercutia além das fronteiras de sua diocese.</p>
-          <p class="mt-4">Antes de tudo, exortava os sacerdotes ao estudo, pois, dizia ele: “A ciência é o oitavo sacramento para o clero”. Deu-lhes uma instrução fundamental sobre a administração do sacramento da Penitência e decretou, nos sínodos diocesanos, as diretrizes necessárias para a renovação da pastoral. Para a admissão à Ordem sacerdotal e para a transmissão de uma paróquia, ele insistia na aptidão necessária. Nomeava sacerdotes exemplares e capacitados para os cargos importantes e lhes dava a sua total confiança.</p>
-          <p class="mt-4">Seu empenho quanto à reforma dos mosteiros mundanizados foi lento e apenas parcialmente coroado de êxito. Tentava, especialmente ajudado por religiosos de boa vontade, reformar as comunidades interiormente. Apenas como meio extremo, ele usava de rigor, para excluir escândalos públicos e possibilitar um reinício.</p>
-          <p class="mt-4">Primeiramente Francisco catequizava pessoalmente na sé episcopal e organizava, mais tarde, a catequese em toda a diocese, para remediar a ignorância do povo. Ele promovia o ensino para todos, nomeando religiosos com o fim de fundarem e dirigirem escolas.</p>
-          <p class="mt-4">A força motriz mais eficaz da renovação era o exemplo de sua própria vida, que se distinguia fundamentalmente da conduta de muitos bispos daquela época. Nas suas visitas canônicas ele chegava aos lugares mais remotos de sua diocese. Ele pregava, administrava o sacramento da Crisma, mas também aconselhava e consolava. Assim, os fieis chegaram a conhecer, estimar e amar o seu bispo; e com isso o coração se lhes abriu para a renovação da vida cristã.</p>
-        </div>`
-},
-{
-  day: '5º Dia',
-    title: 'O Guia da Perfeição',
-      content: `<div class="day-specific-content">
-          <h4 class="section-title">Meditação</h4>
-          <p>Vida verdadeiramente religiosa não pode restringir-se a cumprir mais ou menos os deveres religiosos e, fora disso, levar uma vida de ateu. Já antes de sua ordenação sacerdotal, Francisco fundara a confraria da Santa Cruz, que obrigava os seus membros à recepção mais frequente dos sacramentos, a prática da caridade fraterna e à ação apostólica. Mais tarde, graças a seus sermões, um número cada vez maior de fieis de diversos estados de vida, sentia-se atraído a uma vida religiosa mais intensa e lhe pedia instruções mais explícitas.</p>
-          <p class="mt-4">Apesar de todo o peso que lhe causaram os deveres do encargo de administrar e de reformar a diocese, o bispo assumiu pessoalmente a direção espiritual de tais pessoas, mediante escritos básicos, entrevistas e inúmeras cartas, demonstrava-lhes um caminho para a plenitude da vida cristã, apropriado para o estado e nas circunstâncias de vida em questão.</p>
-          <p class="mt-4">Das instruções gerais e dos conselhos pessoais à sua parenta, Senhora Charmoisy, originou-se a “Filoteia”, uma instrução para os que aspiram a perfeição cristã. Nela São Francisco de Sales demonstra o fato e a maneira como isso é possível em cada estado de vida e profissão, que se deve assumir, porém, em cada caso, formas diferentes. Então a piedade não pode prejudicar nenhuma profissão. Além disso, a devoção tornará a vida cristã atraente, amável e desejável a outros.</p>
-          <p class="mt-4">Para que, no entanto, cada um possa escolher o caminho que lhe é apropriado, Francisco recomenda insistentemente confiar-se a um guia espiritual experimentado, o qual poderá ser consultado conforme a necessidade. Francisco era o mais excelente guia para a perfeição.</p>
-          <p class="mt-4">Pela sua “Filoteia” Francisco de Sales é reconhecido como mestre de piedade. O Concílio Vaticano II confirmou sua doutrina sobre a vocação de todos à santidade. O Papa São Paulo VI o chama de “novo professor da vida espiritual”.</p>
-        </div>`
-},
-{
-  day: '6º Dia',
-    title: 'O Doutor do Amor de Deus',
-      content: `<div class="day-specific-content">
-          <h4 class="section-title">Meditação</h4>
-          <p>“A devoção não é mais do que uma agilidade e vivacidade espiritual com que a caridade produz em nós as suas obras, ou nós as fazemos por ela, com prontidão e complacência”; ela é “um degrau mais alto do amor”. No “Tratado do Amor de Deus” Francisco de Sales fundamentou teologicamente e levou até o mais alto grau da mística esta constatação já apresentada no primeiro capítulo da Filoteia.</p>
-          <p class="mt-4">Fundamento de sua doutrina é, em contraposição à doutrina de Calvino, a imagem otimista de Deus e do homem. A essência de Deus é o amor, o imanente fluxo divino da vida. É próprio do amor difundir-se e comunicar-se. Por isso Deus criou o mundo como revelação de sua essência e o ser humano como sua coroação, conforme sua imagem e semelhança.</p>
-          <p class="mt-4">Por essa razão o ser humano está em íntima relação com Deus e tem por natureza a inclinação de amar a Deus sobre todas as coisas. “O homem é a perfeição do universo; o espírito a perfeição do homem; o amor, a do espírito; e a caridade é a perfeição do amor. Por isso o amor de Deus é o fim, a perfeição e a excelência do universo” (TAD X,1).</p>
-          <p class="mt-4">Por amor, Deus uniu-se à natureza humana na pessoa do Verbo encarnado. Mediante a graça santificante – Francisco de Sales a chama de ‘santo amor’ – que nos faz membros do seu Corpo Místico, seremos participantes da vida divina e capacitados a corresponder ao amor. “O amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado” (Rm 5,5).</p>
-          <p class="mt-4">“Em que consiste a perfeição? É seguro que ela consiste no santo amor, que abrange o amor a Deus e ao próximo. No entanto, segundo opinião comum, não são chamados perfeitos aqueles que possuem o santo amor, mas somente os que o possuem num grau sublime e primoroso, quer dizer, aqueles que têm um excelente amor a Deus e ao próximo” (DA 12, 172).</p>
-        </div>`
-},
-{
-  day: '7º Dia',
-    title: 'O Fundador de Ordem Religiosa',
-      content: `<div class="day-specific-content">
-          <h4 class="section-title">Meditação</h4>
-          <p>A aspiração à perfeição, na escola de São Francisco de Sales, despertava em algumas pessoas o desejo de se consagrarem exclusivamente a Deus na vida religiosa. Para homens haviam novas ordem florescentes. Mulheres, porém, idosas ou viúvas, moças de frágil constituição ou com defeitos corporais, não conseguiam ser admitidas nas Ordens existentes. Para elas Francisco de Sales, juntamente com Joana Francisca de Chantal, criou um “refúgio” na Visitação: sem austeridades externas e sem o Ofício prolongado no coro, porém com a abnegação radical ao amor próprio. Suas filhas espirituais deveriam ter “os pés calçados, porém o coração descalço”.</p>
-          <p class="mt-4">Na primeira fase da Visitação até a mudança em uma Ordem enclausurada, as Irmãs não fizeram votos solenes, mas, mediante uma simples oblação, dedicavam-se a Deus e ao serviço na comunidade. “Nós não temos nenhum outro vínculo senão o vínculo do amor”, escrevera o fundador no livro das profissões, “pois ele é o vínculo da perfeição”.</p>
-          <p class="mt-4">Antes de tudo, ele queria dar a Deus “Filhas de Oração”. E isso aconteceu. Elas progrediram muito na aspiração à perfeição e algumas aos mais elevados graus da oração. Assim, na pessoa de Santa Margarida Maria Alacoque, a Visitação estava preparada para receber e para guardar as revelações do Sagrado Coração de Jesus.</p>
-          <p class="mt-4">Conforme a intenção do Santo Fundador, as Irmãs deveriam unir o serviço de Maria aos pés do Mestre ao serviço de Marta. Por isso, nos primeiros tempos elas desempenhavam o serviço aos pobres e enfermos fora do mosteiro e aceitavam temporariamente algumas senhoras que aspiravam a uma vida cristã, para os exercícios na sua comunidade. Quando, por motivo da clausura papal, isso não foi mais possível, restava, pela prática do amor cordial entre as Irmãs, ainda bastante oportunidade para o serviço de Marta. Desde o início o espírito da Visitação era um espírito de humildade e suavidade.</p>
-        </div>`
-},
-{
-  day: '8º Dia',
-    title: 'O Homem de Oração',
-      content: `<div class="day-specific-content">
-          <h4 class="section-title">Meditação</h4>
-          <p>O relacionamento entre Deus e o homem possibilita a “elevação do coração” a Deus na oração. Para Francisco de Sales a oração é expressão do amor e, juntamente com os sacramentos, o alimento principal para o seu crescimento.</p>
-          <p class="mt-4">Francisco de Sales apreciava todas as formas de oração comunitária, especialmente a oração litúrgica da Igreja. Ele louvava o Ofício solene do seu cabido e participava dele de boa vontade. Defendia a oração precatória e a invocação dos Santos, especialmente de N.S.. Pela sua intercessão, em Paris, viu-se livre de mais profunda angústia. Em agradecimento ele fez a promessa de rezar o rosário todos os dias, o que cumpriu até o fim da vida.</p>
-          <p class="mt-4">Na sua vida de oração e na sua doutrina sobre a vida espiritual, Francisco de Sales dá a preferência à oração interior. Para exercer-se nela, ele ofereceu um método simples. Nas dificuldades oferecia conselhos concretos, de maneira comum na “Filoteia” e, de modo individual, em muitas cartas. Pelo exercício fiel, sob a influência da graça, esse método pode ser simplificado ou até se tornar desnecessário; então, no diálogo do amor, a oração meditativa passa para a contemplativa. Francisco de Sales descreveu isso no “Tratado do Amor de Deus” em suas diversas formas e degraus.</p>
-          <p class="mt-4">A oração interior não deve ser isolada da vida, ela deve levar a uma convivência íntima com Deus no recolhimento espiritual, deve levar à expressão espontânea do amor na situação concreta da vida, por meio de pensamentos frequentes em Deus em curtas e fervorosas elevações do coração. “Ora, é neste exercício de recolhimento espiritual e das orações jaculatórias que se estriba a grande obra da devoção; pode suprir a falta de todas as outras orações, mas a falta dele quase não pode ser compensado por nenhum outro meio. Sem ele, não se pode seguir bem a vida contemplativa e nem tampouco desempenhar bem a vida ativa.”</p>
-        </div>`
-},
-{
-  day: '9º Dia',
     title: 'Todo Dedicado a Deus',
       content: `<div class="day-specific-content">
           <h4 class="section-title">Meditação</h4>
@@ -2644,414 +2460,6 @@ export const novenaData: Record<string, Novena> = {
   },
 ns_candeias: {
   saintName: 'N.S. das Candeias',
-    novenaTitle: 'Novena a N.S. das Candeias',
-      description: 'Celebração da Apresentação do Senhor e Purificação de Maria.',
-        image: '/images/postimg/d1wh01Cn_ns-candeias.jpg',
-          initialPrayer: `<div class="initial-prayer-text">
-        <h4 class="section-title">Como rezar esta Novena</h4>
-        <p>Inicia-se com o Sinal da Cruz: Em nome do Pai e do Filho e do Espírito Santo. Amém.</p>
-        <p>Reza-se todos os dias as 3 saudações e jaculatórias;</p>
-        <p>Reza-se a Ladainha à N.S. das Candeias;</p>
-        <p>Finaliza-se com o Sinal da Cruz.</p>
-        <div class="w-16 h-px bg-white/20 my-6 mx-auto"></div>
-        <h4 class="section-title">Saudações Diárias</h4>
-        <p><b>I. Saudação:</b> Saudamos-vos Senhora das Candeias, doce Mãe de Deus, por aquela ardente caridade com que quiseste manifestar as misericórdias do vosso Filho, aparecendo em uma gruta deserta cuja as águas milagrosas servem de remédio para os enfermos. Nós vos pedimos a graça de fazerdes brilhar na obscuridade do nosso pobre coração a misericórdia de Jesus, concedendo-vos a graça que imploramos… <i>(peça a graça especial que deseja alcançar)</i> Para a honra do mesmo Senhor Nosso, Jesus Cristo. Amém.</p>
-        <p class="mt-4"><b>Jaculatória:</b> Ó Virgem Mãe das Candeias, estrela resplandecente, livrai-nos de todas as trevas que cercam a nossa mente. <i>Ave Maria.</i></p>
-        <p class="mt-4"><b>II. Saudação:</b> Saudamos-vos Senhora das Candeias, doce Mãe de Deus, por aquela profunda humildade com que quiseste estar, por espaço de trezentos anos em um lugar assim pobre, longe de todo o bulício e rodeadas de pobres choupanas, para nos mostrar ainda uma vez, vosso amor, a vossa simplicidade e vosso desapego do mundo. Por este belo exemplo que nos dais, pedimos que desapegueis o nosso coração de todas as vaidades da terra e o conformeis de tudo com a divina vontade, para mais facilmente alcançar a graça que imploramos… <i>(peça a graça especial que deseja alcançar)</i> Por amor do vosso bendito filho. Amém!</p>
-        <p class="mt-4"><b>Jaculatória:</b> Das vossas divinas graças, nossas almas estão cheias, por vossa misericórdia, ó Mãe de Deus das Candeias. <i>Ave Maria.</i></p>
-        <p class="mt-4"><b>III. Saudação:</b> Saudamos-vos, Senhora das Candeias, doce Mãe de Deus, por bondade satisfazeis aos romeiros que de todas as partes acorrem aos vossos pés, para pedir as graças desejadas, e a todos atendei com entranhas de Mãe extremosa. Por essa grande do vosso materno coração, fazei que entreguemos a Deus, sem reservas e obtenhamos a graça de que vos pedimos nesta Novena… <i>(peça a graça especial que deseja alcançar)</i> Para o bem da nossa alma e para a glória do vosso bendito Filho. Amém.</p>
-        <p class="mt-4"><b>Jaculatória:</b> Por vossos grandes milagres, rogamos Mãe de Jesus, que nos livreis do pecado e nos deis a vossa Luz. <i>Ave Maria.</i></p>
-    </div>`,
-            finalPrayer: `<div class="final-prayer-text">
-        <h4 class="section-title">Ladainha a N.S.</h4>
-        <p>Senhor, tende piedade de nós.<br>
-        Jesus Cristo, tende piedade de nós.<br>
-        Senhor, tende piedade de nós.<br>
-        Jesus Cristo, ouvi-nos.<br>
-        Jesus Cristo, atendei-nos.<br>
-        Pai celeste que sois Deus, tende piedade de nós.<br>
-        Filho, Redentor do mundo, que sois Deus, tende piedade de nós.<br>
-        Espírito Santo, que sois Deus, tende piedade de nós.<br>
-        Santíssima Trindade, que sois um só Deus, tende piedade de nós.</p>
-        <p class="mt-4">Santa Maria, <i>rogai por nós.</i><br>
-        Santa Mãe de Deus, <i>rogai por nós.</i><br>
-        Santa Virgem das Virgens, <i>rogai por nós.</i><br>
-        Mãe de Jesus Cristo, <i>rogai por nós.</i><br>
-        Mãe da divina graça, <i>rogai por nós.</i><br>
-        Mãe puríssima, <i>rogai por nós.</i><br>
-        Mãe castíssima, <i>rogai por nós.</i><br>
-        Mãe imaculada, <i>rogai por nós.</i><br>
-        Mãe intacta, <i>rogai por nós.</i><br>
-        Mãe amável, <i>rogai por nós.</i><br>
-        Mãe admirável, <i>rogai por nós.</i><br>
-        Mãe do bom conselho, <i>rogai por nós.</i><br>
-        Mãe do Criador, <i>rogai por nós.</i><br>
-        Mãe do Salvador, <i>rogai por nós.</i><br>
-        Mãe da Igreja, <i>rogai por nós.</i><br>
-        Virgem prudentíssima, <i>rogai por nós.</i><br>
-        Virgem venerável, <i>rogai por nós.</i><br>
-        Virgem louvável, <i>rogai por nós.</i><br>
-        Virgem poderosa, <i>rogai por nós.</i><br>
-        Virgem clemente, <i>rogai por nós.</i><br>
-        Virgem fiel, <i>rogai por nós.</i><br>
-        Espelho de justiça, <i>rogai por nós.</i><br>
-        Sede de sabedoria, <i>rogai por nós.</i><br>
-        Causa da nossa alegria, <i>rogai por nós.</i><br>
-        Vaso espiritual, <i>rogai por nós.</i><br>
-        Vaso honorífico, <i>rogai por nós.</i><br>
-        Vaso insigne de devoção, <i>rogai por nós.</i><br>
-        Rosa mística, <i>rogai por nós.</i><br>
-        Torre de Davi, <i>rogai por nós.</i><br>
-        Torre de marfim, <i>rogai por nós.</i><br>
-        Casa de ouro, <i>rogai por nós.</i><br>
-        Arca da aliança, <i>rogai por nós.</i><br>
-        Porta do céu, <i>rogai por nós.</i><br>
-        Estrela da manhã, <i>rogai por nós.</i><br>
-        Saúde dos enfermos, <i>rogai por nós.</i><br>
-        Refúgio dos pecadores, <i>rogai por nós.</i><br>
-        Consoladora dos aflitos, <i>rogai por nós.</i><br>
-        Auxílio dos cristãos, <i>rogai por nós.</i><br>
-        Rainha dos anjos, <i>rogai por nós.</i><br>
-        Rainha dos patriarcas, <i>rogai por nós.</i><br>
-        Rainha dos profetas, <i>rogai por nós.</i><br>
-        Rainha dos apóstolos, <i>rogai por nós.</i><br>
-        Rainha dos mártires, <i>rogai por nós.</i><br>
-        Rainha dos confessores, <i>rogai por nós.</i><br>
-        Rainha das virgens, <i>rogai por nós.</i><br>
-        Rainha de todos os santos, <i>rogai por nós.</i><br>
-        Rainha concebida sem pecado original, <i>rogai por nós.</i><br>
-        Rainha elevada ao céu em corpo e alma, <i>rogai por nós.</i><br>
-        Rainha do sacratíssimo Rosário, <i>rogai por nós.</i><br>
-        Rainha da paz, <i>rogai por nós.</i></p>
-        <p class="mt-4">Cordeiro de Deus, que tirais os pecados do mundo, <i>perdoai-nos Senhor.</i><br>
-        Cordeiro de Deus, que tirais os pecados do mundo, <i>ouvi-nos Senhor.</i><br>
-        Cordeiro de Deus, que tirais os pecados do mundo, <i>tende piedade de nós.</i></p>
-        <p class="mt-4">℣. Rogai por nós, Santa Mãe de Deus,<br>
-        ℟. Para que sejamos dignos das promessas de Cristo.</p>
-        <p class="mt-4"><b>Oremos:</b> Senhor Deus, nós Vos suplicamos que concedais aos vossos servos perpétua saúde de alma e de corpo; e que, pela gloriosa intercessão da bem-aventurada sempre Virgem Maria, sejamos livres da presente tristeza e gozemos da eterna alegria. Por Cristo Nosso Senhor. Amém.</p>
-    </div>`,
-              days: [
-                {
-                  day: '1º Dia',
-                  title: 'O Sim de Maria e a Obediência da Fé',
-                  content: `<div class="day-specific-content">
-                <h4>A Obediência de Maria e José à Vontade Divina</h4>
-                <p>No primeiro dia da nossa novena, contemplamos Maria Santíssima e São José preparando-se para subir a Jerusalém e apresentar o Menino Jesus no Templo. A lei exigia a purificação da mãe e a apresentação do primogênito. Maria, a Imaculada, livre de toda mancha, não precisava de purificação. Jesus, o próprio Deus encarnado, não precisava ser resgatado. No entanto, por humildade e perfeito amor à vontade do Pai, eles se submetem à Lei.</p>
-                <p class="mt-4">A obediência de Maria é a luz que brilha no início de sua jornada materna. Aprendamos com a Mãe das Candeias a amar os mandamentos de Deus e a praticá-los com alegria, mesmo quando não compreendemos plenamente os desígnios divinos.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Ó Virgem das Candeias, Mãe obediente e humilde, ensinai-nos a acolher com docilidade a Palavra de Deus e a submeter a nossa vontade à Sua santa vontade. Livrai-nos da soberba e do orgulho, para que nossa vida seja um reflexo do vosso "Fiat". Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Ó Virgem Mãe das Candeias, estrela resplandecente, guiai nossa obediência a Deus e iluminai nossa mente. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '2º Dia',
-                  title: 'A Purificação e a Busca pela Santidade',
-                  content: `<div class="day-specific-content">
-                <h4>A Limpeza da Alma e o Exemplo de Maria</h4>
-                <p>A Purificação de Maria nos convida a olhar para o nosso próprio interior. Se a Virgem Santíssima, a mais pura das criaturas, quis se submeter ao rito da purificação, quanto mais nós necessitamos purificar nossas almas do pecado e das imperfeições!</p>
-                <p class="mt-4">A luz das Candeias deve iluminar os cantos escuros do nosso coração, revelando nossas fraquezas e nos movendo a buscar o sacramento da Reconciliação. Que a busca pela pureza de intenção, de pensamentos e de ações seja a nossa oferta a Deus neste dia.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Doce Senhora da Candelária, purificai o nosso coração de todo apego ao pecado, de todo ressentimento e vaidade. Que o vosso olhar materno nos guie a uma sincera conversão, para que possamos nos apresentar dignamente diante de vosso Divino Filho. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Das vossas divinas graças, nossas almas estão cheias, purificai o nosso coração, ó Mãe de Deus das Candeias. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '3º Dia',
-                  title: 'O Encontro no Templo e a Luz das Nações',
-                  content: `<div class="day-specific-content">
-                <h4>Simeão Reconhece a Luz do Mundo</h4>
-                <p>Ao entrarem no Templo, Maria e José levavam nos braços a Luz do Mundo. O ancião Simeão, homem justo e piedoso que esperava a consolação de Israel, foi movido pelo Espírito Santo a ir ao Templo. Ao ver o Menino Jesus, tomou-O em seus braços e bendisse a Deus, proclamando-O como a "Luz para iluminar as nações".</p>
-                <p class="mt-4">A devoção a Nossa Senhora das Candeias nos recorda que Maria nos traz a verdadeira Luz, que dissipa as trevas da morte e do desespero. Deixemo-nos iluminar por Cristo e permitamos que Ele seja a única luz a guiar nossos passos.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Ó Maria, que trouxestes em vossos braços a Luz do mundo, apresentai-nos também a Jesus. Que em meio às trevas das dificuldades do mundo, saibamos sempre fixar nossos olhos em Cristo, nossa Salvação e nossa Luz. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Por vossos grandes milagres, rogamos Mãe de Jesus, que nos livreis do pecado e nos deis a vossa Luz. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '4º Dia',
-                  title: 'A Espada de Dor e a Força na Tribulação',
-                  content: `<div class="day-specific-content">
-                <h4>A Profecia de Simeão a Maria</h4>
-                <p>Logo após proclamar Jesus como a Luz do mundo, o profeta Simeão profetizou a Maria: "Uma espada transpassará a tua própria alma". Essa profecia revela que a missão de Maria está intimamente unida à Cruz de seu Filho. A luz que Maria carrega não apaga o sofrimento, mas dá sentido a ele.</p>
-                <p class="mt-4">Nossa Senhora das Candeias é a mãe que permanece firme ao lado da Cruz, iluminando os nossos momentos de dor com a esperança da Ressurreição. Quando as cruzes da vida pesarem sobre nós, recorramos a ela para encontrar consolo e fortaleza.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Mãe das Candeias, Senhora das Dores, que permanecestes firme ao pé da Cruz, dai-nos a força necessária para carregar as nossas cruzes diárias. Que a espada da dor não nos afaste da fé, mas nos aproxime do mistério do amor redentor de vosso Filho. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Ó Virgem Mãe das Candeias, nas horas de provação, sede a luz que nos guia e nos dá consolação. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '5º Dia',
-                  title: 'O Testemunho e a Profecia de Ana',
-                  content: `<div class="day-specific-content">
-                <h4>A Perseverança e o Louvor da Profetisa</h4>
-                <p>No Templo estava também a profetisa Ana, uma viúva de oitenta e quatro anos que não se afastava do Templo, servindo a Deus dia e noite com jejuns e orações. Ao ver o Menino Jesus, ela começou a louvar a Deus e a falar d'Ele a todos os que esperavam a redenção de Jerusalém.</p>
-                <p class="mt-4">O testemunho de Ana nos convida à perseverança na oração e ao anúncio corajoso do Evangelho. Nossa Senhora das Candeias nos ensina a sermos, como Ana, testemunhas fiéis da presença de Jesus em nosso meio, espalhando Sua luz através de nossas palavras e ações.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Ó Senhora da Luz, ensinai-nos a perseverar na oração diária e na fidelidade à Igreja. Dai-nos um coração missionário para anunciar as maravilhas de vosso Filho àqueles que ainda caminham nas trevas da incredulidade e do abandono. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Candeia acesa de amor, ó Mãe do bom Salvador, ajudai-nos a anunciar Jesus Cristo com fervor. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '6º Dia',
-                  title: 'A Aparição em Tenerife e as Velas da Fé',
-                  content: `<div class="day-specific-content">
-                <h4>O Encontro da Virgem com os Povos</h4>
-                <p>A história de Nossa Senhora das Candeias (Candelária) recorda sua aparição milagrosa a pastores guanches em Tenerife, nas Ilhas Canárias, no final do século XIV. Aqueles homens, que ainda não conheciam o Evangelho, encontraram a imagem esculpida na rocha e testemunharam velas sustentadas por anjos que iluminavam a gruta sagrada.</p>
-                <p class="mt-4">Esse milagre nos ensina que a Virgem Maria vai ao encontro de todos os povos, mesmo os mais afastados, para levar-lhes a fé. As velas acesas em sua honra simbolizam a fé que nos foi transmitida e que devemos manter sempre acesa em nossas vidas, mesmo contra os ventos das provações.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Ó Virgem da Candelária, que manifestastes vosso amor materno em terras distantes, abençoai a nossa pátria e as nossas famílias. Mantende sempre viva e brilhante em nossos corações a chama da fé católica, protegendo-nos do ceticismo e da frieza espiritual. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Ó estrela das Canárias, que a todos povos atendeis, iluminai nossa vida com a luz que nos trazeis. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '7º Dia',
-                  title: 'A Procissão das Candeias e a Caminhada da Vida',
-                  content: `<div class="day-specific-content">
-                <h4>Caminhar Sob a Luz de Cristo</h4>
-                <p>Liturgicamente, a festa de 2 de fevereiro é celebrada com uma procissão solene de velas acesas. Caminhar com as velas acesas simboliza a nossa jornada terrestre guiada pela luz de Cristo. Somos peregrinos a caminho da Pátria Celeste e, nesta caminhada, enfrentamos a escuridão do mundo, os ventos das tentações e o cansaço do caminho.</p>
-                <p class="mt-4">Nossa Senhora caminha conosco como a "Estrela do Mar" e a "Guia dos Navegantes", garantindo que a nossa luz não se apague e que cheguemos seguros ao porto da salvação.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Estrela da Manhã, guia de nossa caminhada, não permitais que nos desviemos do caminho do Céu. Quando as tempestades da vida ameaçarem apagar a chama da nossa fé e da nossa caridade, protegei-nos sob o vosso manto e reacendei em nós o amor divino. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Guia dos navegantes, estrela do mar profundo, iluminai nossa rota nas tempestades do mundo. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '8º Dia',
-                  title: 'A Proteção contra os Raios e Tempestades',
-                  content: `<div class="day-specific-content">
-                <h4>O Amparo da Mãe nos Perigos e Tormentas</h4>
-                <p>Tradicionalmente, os fiéis recorrem a Nossa Senhora das Candeias como protetora contra as tempestades, trovões, raios e flagelos da natureza. Em muitos lares cristãos, acende-se uma vela benta no dia da Candelária durante tempestades violentas, rezando com fé à Mãe de Deus.</p>
-                <p class="mt-4">Essa devoção nos lembra que Maria também nos protege contra as tempestades espirituais: as tentações violentas, as crises de desespero, os conflitos familiares e as aflições do coração. Ela acalma o mar agitado de nossas almas e traz de volta a paz de Cristo.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Protetora contra as tempestades, ó Mãe das Candeias, afastai de nossas casas e de nossas almas todos os perigos físicos e espirituais. Acalmai os ventos do ódio, da divisão e da discórdia, e reinai em nossos lares com a vossa doce paz. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Das tormentas e dos raios, livrai-nos por vosso amor, ó Virgem das Candeias, doce Mãe do Redentor. <i>Ave Maria.</i></p>
-            </div>`
-                },
-                {
-                  day: '9º Dia',
-                  title: 'Sede Luz no Mundo',
-                  content: `<div class="day-specific-content">
-                <h4>O Chamado a Brilhar nas Trevas do Mundo</h4>
-                <p>No último dia da nossa novena, contemplamos o nosso chamado como filhos de Nossa Senhora das Candeias. Jesus nos disse no Evangelho: "Vós sois a luz do mundo". Não podemos esconder essa luz sob a mesa, mas devemos colocá-la no candelabro para iluminar a todos.</p>
-                <h4 class="mt-4">Oração para o Dia:</h4>
-                <p>Ó Maria Santíssima, Senhora das Candeias, ao encerrarmos esta novena, nós nos consagramos a vós. Que a nossa vida seja uma vela que se consome por amor a Deus e ao próximo. Ajudai-nos a brilhar nas trevas deste mundo até o dia em que nos alegraremos convosco na Luz Eterna do Céu. Amém.</p>
-                <p class="mt-4 italic"><b>Jaculatória:</b> Ó Virgem das Candeias, nossa prece escutai, guiai-nos até a pátria que nos prometeu o Pai. <i>Ave Maria.</i></p>
-            </div>`
-                }
-              ]
-},
-sao_bras: {
-  saintName: 'São Brás',
-    novenaTitle: 'Novena a São Brás',
-      description: 'Protetor contra os males da garganta.',
-        image: '/images/santos/ext_79344898a755.jpg',
-          initialPrayer: `<div class="initial-prayer-text">
-        <h4 class="section-title">Como rezar esta Novena</h4>
-        <p>Inicia-se com o Sinal da Cruz: Em nome do Pai e do Filho e do Espírito Santo. Amém.</p>
-        <p>Reza-se todos os dias a oração inicial;</p>
-        <p>Faz-se a meditação do dia e depois reza-se três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade;</p>
-        <p>Reza-se a oração final.</p>
-        <p>Finaliza-se com o Sinal da Cruz.</p>
-        <div class="w-16 h-px bg-white/20 my-6 mx-auto"></div>
-        <h4 class="section-title">Oração inicial para todos os dias da Novena</h4>
-        <p>Creio fiel e verdadeiramente no mistério da Santíssima Trindade, Pai, filho e Espírito Santo, três pessoas distintas e um só Deus verdadeiro, em quem confio firmissimamente conseguir a perfeição da dor que tenho de ter ofendido Sua Majestade Santíssima, intercedendo aos méritos de meu Senhor Jesus Cristo, os de sua Santíssima Mãe e os de meu glorioso advogado São Brás, suplicando ao Senhor que conserve em mim sempre esta fé viva, me dê o perdão de minhas culpas, o remédio de minhas necessidades, e o que peço nesta Novena <i>(fazer o pedido)</i>, sendo para honra sua e bem de minha alma. Se não, vivo resignado em Sua santa vontade, como coisa que mais me convém. Amém.</p>
-    </div>`,
-            finalPrayer: `<div class="final-prayer-text">
-        <h4 class="section-title">Orações finais para todos os dias</h4>
-        <p>Santíssimo Pontífice de Deus, São Brás, protetor sagrado dos que vos invocam, dado por Deus para que em nossas aflições e quebrantos nos valhamos de vosso poderoso patrocínio.</p>
-        <p>Eu vos suplico e rogo, me alcanceis da piedade e divina, o remédio em minha necessidade, favor que vos peço nesta Novena, e que seja exaltada sua santíssima fé, que dê saúde ao Sumo Pontífice, refrigério às Almas do Purgatório, remissão aos que estão em pecado mortal, perseverança na fé, e nos conserve em sua graça, para que possa fazer-vos companhia, cantando as divinas adorações pelos séculos dos séculos. Amém.</p>
-        <div class="w-16 h-px bg-white/20 my-6 mx-auto"></div>
-        <p>Altíssimo e misericordioso Deus que estimaste tanto a humildade, que quiseste que vosso Filho Jesus Cristo viesse ao mundo desconhecido, e vivesse depreciado de Seu mesmo povo, eu Vos ofereço os méritos de Vossa humildade e desapreço, de Vosso invicto mártir São Brás, que se retirando oculto, viveu apartado dos olhos do mundo, conhecido somente das feras, e Vos suplico que me apartes de todos os perigos que no mundo me ameaçam, e das delícias aparentes que me oferecem para que Vos sirva com maior perfeição, querendo somente as delícias da glória. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-    </div>`,
-              days: [
-                {
-                  day: '1º Dia',
-                  title: 'Primeiro Dia',
-                  content: `<div class="day-specific-content">
-                <p>Oh! Pai de misericórdias e Deus de todo esperança, que o comunicas às almas que te buscam na solidão e retiro, e nos ensinaste com o exemplo de Vosso Filho Jesus Cristo, que se retirava a orar na solidão e no deserto, eu Vos ofereço os méritos de Sua elevada Oração, e os de Vosso esclarecido mártir São Brás, que no retiro da cova se ocupava dia e noite na contemplação das coisas divinas, e em pedir a paz à Vossa Igreja. Vos suplico que me dês um total desapego deste mundo, para que livre e sem ruído, possa no retiro de meu coração adorar a Deus, e aproveitar de Vossa santa conversação. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '2º Dia',
-                  title: 'Segundo Dia',
-                  content: `<div class="day-specific-content">
-                <p>Senhor, Deus forte e poderoso, que ostentas o poderoso infinito de Vossa fortaleza, Vos ofereço os méritos de Vosso valoroso mártir São Brás, a fortaleza ea  constância com que se ofereceu aos ministros do tirano que o buscavam, a imitação de Vosso Filho Jesus Cristo, que no horto saiu ao encontro e Se ofereceu aos judeus que vinham a prendê-Lo, eu Vos suplico me dês uma firme constância para imitar seus passos e uma constante fortaleza para fazer face aos perigos que possa ter no mundo. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '3º Dia',
-                  title: 'Terceiro Dia',
-                  content: `<div class="day-specific-content">
-                <p>Único Senhor da Criação, Deus zeloso das almas, eu Vos ofereço os méritos de Vosso Filho Jesus Cristo, que levado do seio de Vossa casa, veneração e culto de Vosso nome, enfrentou os sacrílegos que profanavam Vosso templo, e, à Sua imitação, Vosso esforçado mártir São Brás desprezou os ídolos do tirano, confessando a Vós como Deus único e verdadeiro; eu Vos suplico pelos méritos de Vosso valente mártir, que me dês a graça para confessar Vosso Santo Nome, e saúde na garganta para bendizer e cantar Vossos louvores. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '4º Dia',
-                  title: 'Quarto Dia',
-                  content: `<div class="day-specific-content">
-                <p>Pacientíssimo Deus e Senhor meu, que Por Vossa infinita caridade enviaste a Vosso Unigênito Filho a redimir ao mundo a custa de tormentos, açoites e afrontas em uma cruz, eu Vos ofereço o Sangue que derramou em toda a Sua Paixão, e os tormentos e açoites que padeceu Vosso escolhido mártir São Brás, quando colocado em uma cruz riam e maltratavam seu corpo, gloriando-se de padecer pela confissão da fé; eu Vos suplico que me dês paciência em meus tormentos, para que meus sacrifícios sejam meritórios e aceitos em Vosso amor, até chegar à pátria celeste. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '5º Dia',
-                  title: 'Quinto Dia',
-                  content: `<div class="day-specific-content">
-                <p>Liberalíssimo Senhor e Deus de toda a Criação, que com altíssima providência repartistes os tesouros que encerras em Vossas mãos, eu Vos ofereço os méritos de Vosso agradecido mártir São Brás, que preso no cárcere, aceitou a ajuda da pobre viúva, oferecendo favorecer aos que celebrassem Vossa memória, a exemplo de Vosso Filho Jesus Cristo, que agradecido ao obsequio das irmãs de Lázaro, encheu a casa de bênçãos, confortando-as em sua aflição. Eu Vos suplico, seja eu agradecido a Vossos favores, para que me empenhando em fazer bem aos pobres e necessitados, receba de Vossas mãos os tesouros do Céu. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '6º Dia',
-                  title: 'Sexto Dia',
-                  content: `<div class="day-specific-content">
-                <p>Onipotente Senhor do céu e da terra, que para mostrar o domínio que tem sobre os elementos, mandaste a Vosso Apóstolo São Pedro vir a Vós seguro sobre as água, eu Vos ofereço os méritos de Vosso glorioso mártir São Brás, que armado com o sinal da cruz, andava sobre as água como por terra firme, manifestando Vossa virtude e poder. Eu Vos suplico, que de tal sorte me adorne com esta sagrada insígnia, que me livre dos afogos que me oferece o mar tempestuoso deste mundo, e respire em Vós, descanso único em minha peregrinação. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '7º Dia',
-                  title: 'Sétimo Dia',
-                  content: `<div class="day-specific-content">
-                <p>Misericordiosíssimo Deus e Senhor meu, que no Nome de Jesus, Vosso Filho, nos deixaste universal medicina para todas nossas doenças, oferecendo a seus Apóstolos que com a invocação deste dulcíssimo nome, curariam todas as enfermidades, eu Vos ofereço os méritos de Vosso esforçado mártir São Brás, a quem concedeste estando próximo à morte, o pedido que Vos fez de favorecer a todos os que em suas enfermidades e afogos invocassem Vosso nome. Eu Vos suplico, que me concedas a graça de ter sempre em meus lábios a invocação deste Santo Nome, para que menosprezando as amarguras do mundo, consiga a saúde da alma e corpo. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '8º Dia',
-                  title: 'Oitavo Dia',
-                  content: `<div class="day-specific-content">
-                <p>Senhor Deus das bem-aventuranças, que com a morte de Vosso Unigênito Filho Vos tendes por satisfeito dos agravos e injúrias da linhagem humana, eu Vos ofereço os méritos de Vossa morte e os de Vosso esclarecido mártir São Brás, que pela confissão de Vosso Nome ofereceu sua vida em holocausto. Eu Vos suplico, que me assistais com Vossa graça, para que cortando a cabeça de meus vícios e paixões, possa oferecer-me como sacrifício em odor de suavidade no altar da glória. Também Vos suplico que me concedas o que Vos peço nesta Novena para Vossa maior honra e glória. Amém.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                },
-                {
-                  day: '9º Dia',
-                  title: 'Nono Dia',
-                  content: `<div class="day-specific-content">
-                <h4>História de São Brás</h4>
-                <p>São Brás, bispo de Sebaste, foi martirizado em 316 e é conhecido por interceder em curas milagrosas, especialmente em doenças de garganta. Sua devoção se espalhou no Ocidente após a transladação de suas relíquias durante as cruzadas.</p>
-                <p>Em sua festa, celebrada em 3 de fevereiro, é comum a bênção de São Brás para proteção da saúde. O santo é invocado especialmente para proteção contra males da garganta, devido ao milagre de ter salvado uma criança que estava sufocando com uma espinha de peixe.</p>
-                <p class="mt-4 italic">São Brás viveu como eremita em uma caverna, onde os animais selvagens o visitavam e ele os curava. Quando foi descoberto e preso por ser cristão, manteve sua fé até o martírio, tornando-se um exemplo de coragem e confiança em Deus.</p>
-                <p class="mt-4 font-semibold">Rezar três Pais-nossos e Ave-Maria em reverência a Santíssima Trindade.</p>
-            </div>`
-                }
-              ]
-},
-menino_jesus_praga: {
-  saintName: 'Menino Jesus de Praga',
-    novenaTitle: 'Novena ao Menino Jesus de Praga',
-      description: 'Peça as graças da infância espiritual e a proteção do Divino Infante com esta poderosa novena.',
-        initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração Inicial para todos os dias</h4><div class="prayer-block"><p>Ó Jesus, que dissestes no vosso Evangelho: “Pedi e recebereis, procurai e achareis, batei à porta e ela se abrirá”!</p><p>Por intermédio de Maria, vossa Mãe Santíssima, com fé e confiança eu bato à porta do vosso Coração e humildemente peço a vossa Divina Graça. Atendei, Senhor, à humilde prece que nesse dia vos dirijo.</p><p class="italic my-4 font-semibold text-center">(Mencione o seu pedido)</p><p>Ó Jesus, que prometestes: “Tudo que pedirdes ao Meu Pai em Meu Nome, Ele vo-lo concederá”!</p><p>A Deus, vosso Pai e Meu Pai celestial, apresento a minha Oração. Intercedei junto ao Pai de bondade e Deus de toda consolação para que Ele ouça nesta hora a minha súplica.</p><p class="italic my-4 font-semibold text-center">(Glória ao Pai)</p><p>Ó Jesus, que afirmastes: “Passarão o céu e a terra, mas as minhas palavras não passarão”!</p><p>Confio em vossa promessa, Senhor, e tenho a esperança de que vosso poder e imensa bondade me consolarão e me darão o que vos peço nesta momento.</p><p class="italic my-4 font-semibold text-center">(Glória ao Pai)</p><p class="mt-4 font-semibold">Em união com Jesus, rezar um pai-nosso a Deus e, em seguida, três ave-marias pedindo a intercessão de N.S. junto a Seu Filho, o Menino Jesus.</p></div></div>`,
-          finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração Final</h4><div class="prayer-block"><p>Por vossa Divina Infância, ó Jesus, concedei-me a graça que insistentemente vos peço, se for para o meu bem e conforme vossa vontade!</p><p class="italic my-4 font-semibold text-center">(Faça seu pedido)</p><p>Não olheis os meus pecados, mas a minha fé e a vossa grande misericórdia!</p></div><h4 class="section-title">Hino ao Santíssimo Nome de Jesus</h4><div class="prayer-block"><p>Jesus, doce memória,<br/>do coração harmonia,<br/>mais que o vinho, mais que tudo,<br/>tua presença é alegria.</p><p>Teu canto é o mais suave<br/>e o mais agradável ao ouvido;<br/>teu pensamento é o mais doce,<br/>Jesus, Filho de Deus e meu Rei.</p><p>Esperança do penitente,<br/>benigno com quem te invoca,<br/>bondoso com quem te busca,<br/>Como será o encontrar-te?</p><p>A língua não pode dizer,<br/>nem a palavra expressar,<br/>somente quem te encontrou,<br/>sabe o que é amar.</p><p>Jesus, és nossa alegria,<br/>és nosso prêmio eterno;<br/>em Ti está nossa glória<br/>agora e pelos séculos.<br/>Amém.</p><p>Bendito seja o nome do Senhor.<br/>Agora e por todo o sempre.</p></div><h4 class="section-title">Oração</h4><div class="prayer-block"><p>Ó Deus, que constituístes vosso Filho Unigênito como Salvador do gênero humano e lhe destes o nome de Jesus, concedei-nos um dia poder contemplar no céu Aquele cujo Santo Nome veneramos na terra. Amém.</p></div></div>`,
-            days: [
-              {
-                day: 'Primeiro Dia',
-                title: 'Oração do 1º Dia',
-                content: `<div class="day-specific-content"><p>Ó dulcíssimo Menino Jesus, consciente de minha pequenez, prostrado a vossos pés me dirijo a Vós, que sois todo meu. Tenho grande necessidade de vossa ajuda. Lançai-me o vosso olhar de piedade. Vós, que sois onipotente, vinde socorrer-me em minha necessidade!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Segundo Dia',
-                title: 'Oração do 2º Dia',
-                content: `<div class="day-specific-content"><p>Ó celeste esplendor do Pai, em quem brilha a divindade, profundamente vos adoro e vos confesso verdadeiro Filho de Deus! Ofereço-vos a humilde homenagem de todo o meu ser. Não permitais que jamais me separe de Vós, meu Sumo Bem!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Terceiro Dia',
-                title: 'Oração do 3º Dia',
-                content: `<div class="day-specific-content"><p>Ó Menino Jesus, ao contemplar a vossa face, sinto uma grande confiança em Vós. Sim, tudo espero de vossa bondade. Irradiai, ó Jesus, vossas graças sobre mim e meus entes queridos. Assim poderei cantar vossa infinita misericórdia.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Quarto Dia',
-                title: 'Oração do 4º Dia',
-                content: `<div class="day-specific-content"><p>Ó Jesus, reconheço-vos como meu soberano absoluto. Não quero servir ao demônio, nem às minhas paixões e pecados. Reinai, ó Jesus, neste pobre coração e tornai-o vosso para sempre!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Quinto Dia',
-                title: 'Oração do 5º Dia',
-                content: `<div class="day-specific-content"><p>Eu vos contemplo, ó Dulcíssimo Redentor, revestido de um manto de púrpura. Este é o vosso uniforme real. Como me evoca o sangue, sangue derramado por mim! Fazei, ó Jesus, que eu corresponda a tamanho sacrifício e não recuse nenhum sofrimento por vossa causa.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Sexto Dia',
-                title: 'Oração do 6º Dia',
-                content: `<div class="day-specific-content"><p>Ó amabilíssimo Menino, ao contemplar-vos segurando o mundo, meu coração se enche de alegria! Também a mim sustentais em todos os momentos de minha vida e me guardais como vossa propriedade. Cuidai de mim, ó Jesus, e socorrei-me em todas as minhas necessidades!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Sétimo Dia',
-                title: 'Oração do 7º Dia',
-                content: `<div class="day-specific-content"><p>Sobre vosso peito, ó Menino Jesus, brilha uma cruz; eis o estandarte de nossa redenção! Eu também tenho minha cruz, ó Divino Salvador, bem mais leve que a vossa, mas, ainda assim, ela me angustia. Ajudai-me a carregá-la, para que eu possa colher os seus frutos. Bem sabeis quanto sou fraco!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Oitavo Dia',
-                title: 'Oração do 8º Dia',
-                content: `<div class="day-specific-content"><p>Junto à Cruz, vislumbro sobre vosso peito, ó Menino Jesus, a imagem de vosso coração. Sois o verdadeiro Amigo, que generosamente vos repartis e imolais por todos os que são objeto de vosso amor. Enchei-me de caridade, ó Jesus, e ensinai-me a corresponder ao vosso Amor!</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              },
-              {
-                day: 'Nono Dia',
-                title: 'Oração do 9º Dia',
-                content: `<div class="day-specific-content"><p>Vossa Destra Onipotente, ó Menino Jesus, quantas bênçãos derrama sobre aqueles que vos honram e vos invocam! Abençoai-me também e bendizei toda a minha vida. Abençoai meus bons propósitos e socorrei-me em minhas necessidades. Escutai benigno os meus pedidos e bendirei o vosso Santo Nome cada dia de minha vida.</p><p class="mt-4 font-semibold">Pai nosso... Ave Maria... Glória ao Pai...</p></div>`
-              }
-            ]
-},
-sao_joao_bosco: {
-  saintName: 'São João Bosco',
-    novenaTitle: 'Novena a São João Bosco',
-      description: 'Pai e mestre da juventude, São João Bosco dedicou sua vida à educação e salvação dos jovens. Peça sua intercessão para a juventude e para todos que trabalham na educação.',
-        initialPrayer: `<div class="initial-prayer-text"><h4 class="section-title">Oração Inicial (todos os dias)</h4><div class="prayer-block"><p>Em nome do Pai e do Filho e do Espírito Santo. Amém.</p><p><strong>Vinde Espírito Santo</strong>,<br/>enchei os corações dos vossos fiéis<br/>e acendei neles o fogo do vosso amor.</p><p>℣. Enviai o vosso Espírito e tudo será criado,<br/>℟. E renovareis a face da terra.</p><p><strong>Oremos:</strong> Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, fazei que apreciemos retamente todas as coisas, segundo o mesmo Espírito, e gozemos sempre da sua consolação. Por Cristo Senhor Nosso. Amém.</p><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração a Dom Bosco</h4><p>Ó Glorioso São João Bosco, quando estáveis nesta terra, não havia ninguém que, acudindo a vós, não fosse por vós mesmo benignamente recebido, consolado e ajudado. Agora no céu, onde a caridade atinge a perfeição, quanto deve arder vosso grande coração em amor aos necessitados!</p><p>Vede, pois, as minhas presentes necessidades e ajudai-me, obtendo-me do Senhor a graça... <em>(pede-se a graça)</em>.</p><p>Também vós haveis experimentado durante a vida as privações, as enfermidades, as contradições, a incerteza do porvir, as ingratidões, as afrontas, as calúnias, as perseguições e sabeis que coisa é sofrer. Por isso, ó Dom Bosco santo, volvei até mim vosso bondoso olhar e obtende do Senhor quanto vos peço, se for vantajoso para minha alma; e se assim não o for, obtende alguma outra graça que me seja ainda mais útil e uma conformidade filial à divina vontade em todas as coisas, ao mesmo tempo que uma vida virtuosa e uma santa morte. Amém.</p></div></div>`,
-          finalPrayer: `<div class="final-prayer-text"><div class="w-16 h-px bg-white/20 my-8 mx-auto"></div><h4 class="section-title">Oração Final (todos os dias)</h4><div class="prayer-block"><p>Deus, qui sanctum Joánnem Confessórem tuum<br/>adolescéntium patrem et magístrum excitásti,<br/>ac per eum, auxiliatríce Vírgine María,<br/>novas in Ecclésia tua famílias floréscere voluísti:<br/>concéde, quǽsumus;<br/>ut, eódem caritátis igne succénsi,<br/>ánimas quǽrere, tibíque soli servíre valeámus.<br/>Per Dóminum nostrum Iesum Christum, Filium tuum:<br/>Qui tecum vivit et regnat<br/>in unitáte Spíritus Sancti, Deus:<br/>per omnia sǽcula sǽculorum. ℟. Amen.</p><p>Ó Deus, que suscitaste São João, vosso Confessor, como pai e mestre dos jovens e por ele, auxiliado pela Virgem Maria, quisestes florescessem novas famílias em vossa Igreja, concedei, vos rogamos, que, inflamados pelo mesmo fogo da caridade, busquemos as almas e a vós somente sirvamos. Por nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo. ℟. Amém.</p><div class="w-16 h-px bg-white/20 my-6 mx-auto"></div><h4 class="section-title">Oração a N.S. Auxiliadora</h4><p class="italic">(composta por São João Bosco)</p><p>O Maria, Vergine potente,<br/>Tu grande illustre presidio della Chiesa;<br/>Tu aiuto meraviglioso dei Cristiani;<br/>Tu terribile come esercito schierato a battaglia;<br/>Tu sola hai distrutto ogni eresia in tutto il mondo;<br/>Tu nelle angustie, nelle lotte, nelle strettezze<br/>difendici dal nemico e nell'ora della morte<br/>accogli l'anima nostra in Paradiso!<br/>Amen.</p><p>Ó Maria, Virgem poderosa, vós, grande e ilustre defensora da Igreja; vós, Auxílio maravilhoso dos cristãos, vós, terrível como um exército em ordem de batalha; vós, que, sozinha, destruístes toda heresia no mundo inteiro; nas angústias, nas lutas, nas aflições, defendei-nos do inimigo; e, na hora da morte, acolhei a nossa alma no Paraíso! Amém.</p></div></div>`,
-            days: [
-              {
-                day: 'Primeiro Dia',
-                title: 'Jesus Sacramentado',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quereis que o Senhor vos conceda muitas graças? Visitai-o frequentemente. Quereis que Ele vos conceda poucas? Visitai-o raramente."</p></blockquote><p>Glorioso São João Bosco, pelo amor ardente que tivestes a Jesus Sacramentado e pelo zelo com que propagastes seu culto, sobretudo com a assistência da Santa Missa, com a Comunhão frequente e com a visita cotidiana ao Santíssimo Sacramento; alcançai-nos a graça de crescer cada vez mais no amor e na prática de tão santas devoções, e de terminar nossos dias fortalecidos e confortados pelo celestial alimento da Divina Eucaristia.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Segundo Dia',
-                title: 'Maria Auxiliadora',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quem confia em Maria nunca ficará desiludido"</p></blockquote><p>Glorioso São João Bosco, pelo amor que tivestes à Virgem Auxiliadora, vossa mãe e mestra; alcançai-nos uma verdadeira e constante devoção a tão dulcíssima mãe, a fim de que, como filhos seus devotíssimos, possamos merecer seu valioso patrocínio nesta vida e de um modo especial na hora de nossa morte.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Terceiro Dia',
-                title: 'Amor à Igreja',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"A oração é o primeiro alimento, como o pão é o alimento do corpo. Há que rezar com uma ilimitada esperança de ser ouvidos"</p></blockquote><p>Glorioso São João Bosco, pelo amor filial que tivestes à Santa Igreja e ao Sumo Pontífice, a quem defendestes constantemente; alcançai-nos a graça de ser sempre dignos filhos da Igreja Católica, e de amar o Papa e venerar nele a infalibilidade de Vigário de Nosso Senhor Jesus Cristo.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Quarto Dia',
-                title: 'Amor à Juventude',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Em cada manhã entregai a Deus as ocupações do dia; e fazei cada coisa como se fosse a última da vossa vida"</p></blockquote><p>Glorioso São João Bosco, pelo grande amor com que amastes a juventude, fazendo-se pai e mestre dela, e pelos heroicos sacrifícios que fizestes por sua salvação; fazei que também nós amemos com um amor santo e generoso a esta porção eleita do Sagrado Coração de Jesus, e que em todo jovem contemplemos a pessoa adorável de nosso divino Salvador.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Quinto Dia',
-                title: 'Família Salesiana',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"A oração faz violência ao coração de Deus"</p></blockquote><p>Glorioso São João Bosco, vós que, a fim de continuar a estender sempre mais vosso santo apostolado, fundastes a Sociedade Salesiana e o Instituto das Filhas de Maria Auxiliadora; fazei que os membros destas duas famílias religiosas estejam sempre cheios de vosso espírito e sejam fiéis imitadores de vossas heroicas virtudes.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Sexto Dia',
-                title: 'Cooperadores Salesianos',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Dom Bosco, em sua vida, jamais será capaz de afastar quem lhe peça para ficar com ele"</p></blockquote><p>Glorioso São João Bosco, vós que a fim de obter no mundo mais abundantes frutos de exercício da fé e de terníssima caridade, instituístes a União dos Cooperadores Salesianos; fazei que estes sejam sempre modelos das virtudes cristãs e providenciais ajudantes de vossas obras.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Sétimo Dia',
-                title: 'Zelo pelas Almas',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Ajude sempre os seus colegas. Mesmo que lhe custe sacrifício. A santidade está toda aqui"</p></blockquote><p>Glorioso São João Bosco, vós que amastes com amor inefável a todas as almas, e que para salvá-las enviastes vossos filhos até os últimos confins da terra; fazei que também nós pensemos continuamente na salvação de nossas almas e cooperemos com todos os meios possíveis para salvar tantos pobres irmãos nossos.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Oitavo Dia',
-                title: 'Pureza',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Amem muito a castidade. Lembrem-se, para conservá-la é precioso trabalhar e rezar."</p></blockquote><p>Glorioso São João Bosco, vós que amastes com um amor de predileção a bela virtude da pureza, e a tomastes como exemplo, com a palavra e com os escritos; fazei que também nós, enamorados de tão indispensável virtude, a pratiquemos constantemente e a difundamos com todas nossas forças.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              },
-              {
-                day: 'Nono Dia',
-                title: 'Perseverança Final',
-                content: `<div class="day-specific-content"><blockquote class="brand-border pl-4 italic"><p>"Quem perseverar até o fim, será salvo"</p></blockquote><p>Glorioso São João Bosco, vós que fostes sempre tão compassivo com as humanas desventuras, dirigi um olhar a nós, tão necessitados de vosso auxílio. Fazei descer sobre nós e sobre nossas famílias as maternais bênçãos de Maria Auxiliadora; alcançai-nos todas aquelas graças espirituais e temporais de que necessitamos: intercedei por nós na vida e na morte, a fim de que possamos cantar eternamente as divinas misericórdias no Paraíso Celestial.</p><p class="mt-4 font-semibold">Pai-Nosso, Ave-Maria e Glória.</p></div>`
-              }
-            ]
-},
-
-sao_luis_montfort: {
-  saintName: "São Luís Maria Grignion de Montfort",
     novenaTitle: "Novena de São Luís Maria Grignion de Montfort",
       description: "Grande propagador da devoção à Virgem Maria e autor do Tratado da Verdadeira Devoção. (19 a 27 de abril)",
         image: "https://i.pinimg.com/736x/de/a5/30/dea530bc046eef333dcde4daec597717.jpg",
