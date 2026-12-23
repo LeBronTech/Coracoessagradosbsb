@@ -364,7 +364,7 @@ function HomePageSaoJose() {
                     <div className="animate-in fade-in duration-500">
                         <NovenaDisplay
                             novena={novenaData[selectedNovena]}
-                            saint={saints.find(s => s.id === selectedNovena) || null}
+                            saint={saints.find(s => s.id === selectedNovena)}
                             theme={theme}
                             setTheme={setTheme}
                         />
