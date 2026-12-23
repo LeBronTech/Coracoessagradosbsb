@@ -337,7 +337,7 @@ function cleanInitialPrayer(html: string): string {
   return cleaned.trim();
 }
 
-export default function NovenaDisplay({ saint, novena, theme, setTheme }: NovenaDisplayProps) {
+export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitchNovena }: { saint?: Saint; novena?: Novena; theme: Theme; setTheme: (theme: Theme) => void; onSwitchNovena?: (id: string) => void; }) {
   const autoHeightPlugin = useMemo(() => AutoHeight(), []);
   const [animationState, setAnimationState] = useState<'idle' | 'out' | 'in'>('idle');
   const [api, setApi] = useState<CarouselApi>();
@@ -776,7 +776,10 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme }: Novena
           delete datesObj[index];
         }
         localStorage.setItem(datesKey, JSON.stringify(datesObj));
-        window.dispatchEvent(new CustomEvent('novena-progress-updated', { detail: { novenaId: saint.id } }));
+        const currentSaintId = saint.id;
+        setTimeout(() => {
+          window.dispatchEvent(new CustomEvent('novena-progress-updated', { detail: { novenaId: currentSaintId } }));
+        }, 0);
       }
 
       // Se concluiu todos os dias da novena, faz rolagem suave até o bloco de parabéns!
@@ -1097,6 +1100,33 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme }: Novena
             <span className="italic font-serif">“Do céu eu farei cair sobre a Terra uma chuva de Rosas”</span>
             <span className="animate-bounce">🌹</span>
           </p>
+        </div>
+      )}
+
+      {/* Seletor de versão da Novena de Natal no cabeçalho (mesmo design da de São José) */}
+      {saint?.id?.startsWith('natal') && onSwitchNovena && (
+        <div className="mb-6 mt-2 relative z-10">
+          <p className={cn('text-xs uppercase tracking-widest font-bold text-center mb-3 opacity-70')}>Escolha a versão da Novena de Natal</p>
+          <div className="flex flex-wrap justify-center gap-2">
+            {[
+              { id: 'natal_sao_leao', label: '✨ São Leão Magno' },
+              { id: 'natal_familia', label: '🏠 Em Família' },
+            ].map(v => (
+              <button
+                key={v.id}
+                type="button"
+                onClick={() => onSwitchNovena(v.id)}
+                className={cn(
+                  'px-4 py-2 rounded-full text-sm font-semibold border-2 transition-all cursor-pointer',
+                  saint.id === v.id
+                    ? 'bg-white text-[#14532d] border-white shadow-lg scale-105'
+                    : 'bg-white/10 text-white border-white/30 hover:bg-white/20'
+                )}
+              >
+                {v.label}
+              </button>
+            ))}
+          </div>
         </div>
       )}
 

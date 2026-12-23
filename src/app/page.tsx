@@ -154,7 +154,7 @@ export default function Home() {
     // 1. Novenas Tradicionais
     Object.keys(novenaData).forEach(id => {
       const novena = novenaData[id];
-      const saint = saints.find(s => s.id === id) || (id.startsWith('natal') ? { name: id === 'natal_sao_leao' ? 'São Leão Magno' : 'Sagrada Família', imageUrl: 'https://iili.io/2uD5114.jpg' } : null);
+      const saint = saints.find(s => s.id === id) || (id.startsWith('natal') ? { name: 'Novena de Natal', imageUrl: 'https://iili.io/ffgFVsI.jpg' } : null);
       if (!saint) return;
 
       const versionIds = ['tradicional', ...(novena.versions?.map(v => v.id) || [])];
@@ -331,7 +331,9 @@ export default function Home() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const handleProgressUpdate = () => {
-      calculateProgress();
+      setTimeout(() => {
+        calculateProgress();
+      }, 0);
     };
     window.addEventListener('novena-progress-updated', handleProgressUpdate);
     window.addEventListener('storage', handleProgressUpdate);
@@ -648,9 +650,9 @@ export default function Home() {
       }
       if (selectedSaintId === 'natal_familia') {
         return {
-          id: 'natal_familia',
-          name: 'Sagrada Família',
-          imageUrl: '/images/santos/ext_b3599b38eead.jpg',
+          id: selectedSaintId,
+          name: 'Novena de Natal',
+          imageUrl: 'https://iili.io/ffgFVsI.jpg',
           month: 'Dezembro',
           startDate: '16/12',
           endDate: '24/12',
@@ -666,7 +668,7 @@ export default function Home() {
 
   const handleSelectSaint = (id: string) => {
     if (id === 'natal') {
-      setShowNatalNovenaDialog(true);
+      handleNavigateToNovena('natal_familia');
       return;
     }
     // Se clicar na novena já selecionada, desseleciona para voltar ao estado com o contorno pontilhado
@@ -1495,6 +1497,7 @@ export default function Home() {
               saint={selectedSaint}
               theme={theme}
               setTheme={setTheme}
+              onSwitchNovena={handleNavigateToNovena}
             />
           </div>
           <Footer />
@@ -1534,6 +1537,9 @@ export default function Home() {
             </AlertDialogAction>
             <AlertDialogAction onClick={() => handleNavigateToNovena('natal_familia')}>
               Novena de Natal em Família
+            </AlertDialogAction>
+            <AlertDialogAction onClick={() => handleNavigateToNovena('natal_aci_digital')}>
+              Novena de Natal (ACI Digital)
             </AlertDialogAction>
             <AlertDialogCancel>Cancelar</AlertDialogCancel>
           </AlertDialogFooter>

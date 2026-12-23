@@ -26,6 +26,69 @@ export interface PrayerItem {
 }
 
 export const CATHOLIC_PRAYERS: Record<string, PrayerItem> = {
+  'romanos-5-1-11': {
+    id: 'romanos-5-1-11',
+    name: 'Carta aos Romanos 5, 1-11',
+    shortName: 'Romanos 5, 1-11',
+    icon: '📖',
+    subtitle: 'Sagrada Escritura — A Reconciliação com Deus por Jesus Cristo',
+    verses: [
+      {
+        type: 'text',
+        text: '1. Justificados, pois, pela fé, temos paz com Deus, por nosso Senhor Jesus Cristo,\n2. por quem obtivemos também acesso, pela fé, a esta graça na qual estamos firmes, e nos gloriamos na esperança da glória de Deus.',
+      },
+      {
+        type: 'text',
+        text: '3. E não somente isso, mas também nos gloriamos nas tribulações, sabendo que a tribulação produz a paciência,\n4. a paciência, a virtude comprovada, e a virtude comprovada, a esperança.\n5. E a esperança não decepciona, porque o amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado.',
+      },
+      {
+        type: 'text',
+        text: '6. Com efeito, quando ainda éramos fracos, Cristo morreu pelos ímpios, no tempo marcado.\n7. Dificilmente alguém morrerá por um justo; talvez alguém se atreva a morrer por uma pessoa boa.\n8. Mas Deus demonstra o seu amor para conosco: Cristo morreu por nós quando ainda éramos pecadores.',
+      },
+      {
+        type: 'text',
+        text: '9. Muito mais agora, que já estamos justificados pelo seu sangue, seremos salvos da ira por meio dele.\n10. Porque, se quando éramos inimigos fomos reconciliados com Deus pela morte do seu Filho, muito mais, estando já reconciliados, seremos salvos pela sua vida.\n11. E não somente isso, mas também nos gloriamos em Deus por nosso Senhor Jesus Cristo, por quem agora recebemos a reconciliação.',
+      },
+    ],
+  },
+  'joao-8-32': {
+    id: 'joao-8-32',
+    name: 'Evangelho segundo São João 8, 31-36',
+    shortName: 'João 8, 32',
+    icon: '📖',
+    subtitle: 'Sagrada Escritura — A Verdade vos Libertará',
+    verses: [
+      {
+        type: 'text',
+        text: '31. Disse então Jesus aos judeus que haviam crido nele: "Se permanecerdes na minha palavra, sereis verdadeiramente meus discípulos;\n32. conhecereis a verdade, e a verdade vos libertará."',
+      },
+      {
+        type: 'text',
+        text: '33. Responderam-lhe: "Somos descendência de Abraão e nunca fomos escravos de ninguém; como dizes tu: Sereis livres?"\n34. Replicou-lhes Jesus: "Em verdade, em verdade vos digo: todo aquele que comete o pecado é escravo do pecado.\n35. Ora, o escravo não permanece sempre na casa; o filho, sim, permanece para sempre.\n36. Se, pois, o Filho vos libertar, sereis verdadeiramente livres."',
+      },
+    ],
+  },
+  '1cor-13-7': {
+    id: '1cor-13-7',
+    name: '1ª Carta aos Coríntios 13, 1-13',
+    shortName: '1Cor 13, 7',
+    icon: '📖',
+    subtitle: 'Sagrada Escritura — Hino à Caridade',
+    verses: [
+      {
+        type: 'text',
+        text: '1. Ainda que eu falasse as línguas dos homens e dos anjos, se não tiver caridade, sou como o bronze que soa ou o címbalo que retine.\n2. Ainda que eu tivesse o dom da profecia, conhecesse todos os mistérios e toda a ciência, e tivesse toda a fé, a ponto de transportar montanhas, se não tiver caridade, nada sou.\n3. E ainda que distribuísse todos os meus bens aos pobres e entregasse meu corpo para ser queimado, se não tiver caridade, de nada me aproveita.',
+      },
+      {
+        type: 'text',
+        text: '4. A caridade é paciente, a caridade é bondosa; não é invejosa, não é arrogante, não se ensoberbece;\n5. não é inconveniente, não busca os próprios interesses, não se irrita, não guarda rancor;\n6. não se alegra com a injustiça, mas regozija-se com a verdade.\n7. Tudo desculpa, tudo crê, tudo espera, tudo suporta.',
+      },
+      {
+        type: 'text',
+        text: '8. A caridade jamais acabará. As profecias desaparecerão, as línguas cessarão, a ciência passará.\n13. Agora permanecem a fé, a esperança e a caridade, estas três coisas; porém, a maior delas é a caridade.',
+      },
+    ],
+  },
   'pelo-sinal': {
     id: 'pelo-sinal',
     name: 'Pelo Sinal da Santa Cruz',
