@@ -190,10 +190,9 @@ const MonthCarousel = memo(({ months, selectedMonth, onMonthChange }: Pick<Saint
   const selectedMonthIndex = months.indexOf(selectedMonth);
 
   const handlePrevMonth = useCallback(() => {
-    if (!emblaApi) return;
+    if (!emblaApi || months.length === 0) return;
     const curIdx = months.indexOf(selectedMonthRef.current);
-    if (curIdx <= 0) return;
-    const targetIdx = curIdx - 1;
+    const targetIdx = curIdx <= 0 ? months.length - 1 : curIdx - 1;
     isUserDragging.current = false;
     emblaApi.scrollTo(targetIdx);
     const m = months[targetIdx];
@@ -204,10 +203,9 @@ const MonthCarousel = memo(({ months, selectedMonth, onMonthChange }: Pick<Saint
   }, [emblaApi, months, onMonthChange]);
 
   const handleNextMonth = useCallback(() => {
-    if (!emblaApi) return;
+    if (!emblaApi || months.length === 0) return;
     const curIdx = months.indexOf(selectedMonthRef.current);
-    if (curIdx >= months.length - 1) return;
-    const targetIdx = curIdx + 1;
+    const targetIdx = curIdx >= months.length - 1 ? 0 : curIdx + 1;
     isUserDragging.current = false;
     emblaApi.scrollTo(targetIdx);
     const m = months[targetIdx];
@@ -227,20 +225,13 @@ const MonthCarousel = memo(({ months, selectedMonth, onMonthChange }: Pick<Saint
     }
   };
 
-  const isAtFirstMonth = selectedMonthIndex <= 0;
-  const isAtLastMonth = selectedMonthIndex >= months.length - 1;
-
   return (
     <div className="relative flex items-center justify-between w-full">
       <Button
         variant="ghost"
         size="icon"
         onClick={handlePrevMonth}
-        disabled={isAtFirstMonth}
-        className={cn(
-          "h-8 w-8 sm:h-9 sm:w-9 shrink-0 text-gray-500 hover:text-primary hover:bg-black/5 rounded-full transition-all",
-          isAtFirstMonth && "opacity-30 pointer-events-none"
-        )}
+        className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 text-gray-500 hover:text-primary hover:bg-black/5 rounded-full transition-all"
         aria-label="Mês anterior"
       >
         <ChevronLeft className="h-5 w-5" />
@@ -275,11 +266,7 @@ const MonthCarousel = memo(({ months, selectedMonth, onMonthChange }: Pick<Saint
         variant="ghost"
         size="icon"
         onClick={handleNextMonth}
-        disabled={isAtLastMonth}
-        className={cn(
-          "h-8 w-8 sm:h-9 sm:w-9 shrink-0 text-gray-500 hover:text-primary hover:bg-black/5 rounded-full transition-all",
-          isAtLastMonth && "opacity-30 pointer-events-none"
-        )}
+        className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 text-gray-500 hover:text-primary hover:bg-black/5 rounded-full transition-all"
         aria-label="Próximo mês"
       >
         <ChevronRight className="h-5 w-5" />
