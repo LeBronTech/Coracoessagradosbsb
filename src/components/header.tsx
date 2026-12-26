@@ -6,7 +6,7 @@ export default function Header() {
   return (
     <header className="text-center mb-6">
       <Image
-        src="/images/logo-coracoes-contorno-branco.png"
+        src="/images/logo-coracoes-sem-contorno.png"
         alt="Logo Corações Sagrados"
         width={448}
         height={166}
