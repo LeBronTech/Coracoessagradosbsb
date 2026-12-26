@@ -136,6 +136,14 @@ export function enrichPrayerHtml(html: string): string {
       return `<button type="button" class="inline-prayer-pill" data-prayer-id="salve-rainha" title="Toque para abrir a oração da Salve Rainha">${m} <span class="pill-icon">📖</span></button>`;
     });
 
+    // Referências bíblicas (ex: João 1, 9; Lc 1, 45; 1Cor 13, 7; Filipenses 2, 6-11)
+    res = res.replace(
+      /\b((?:[123]\s*)?(?:João|Jo|Lucas|Lc|Mateus|Mt|Marcos|Mc|Romanos|Rm|Coríntios|Cor|Gálatas|Gl|Efésios|Ef|Filipenses|Fl|Colossenses|Cl|Tessalonicenses|Ts|Timóteo|Tm|Tito|Tt|Hebreus|Hb|Tiago|Tg|Pedro|Pd|Judas|Jd|Apocalipse|Ap|Gênesis|Gn|Êxodo|Ex|Levítico|Lv|Números|Nm|Deuteronômio|Dt|Salmos?|Sl|Provérbios|Pv|Isaías|Is|Jeremias|Jr|Ezequiel|Ez|Daniel|Dn|Atos|At)\s+\d+,\s*\d+(?:[-–]\d+)?)/g,
+      (m: string) => {
+        return `<button type="button" class="inline-prayer-pill" data-prayer-id="biblia:${m}" title="Toque para abrir a passagem bíblica">${m} <span class="pill-icon">📖</span></button>`;
+      }
+    );
+
     return res;
   });
 }

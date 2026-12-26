@@ -371,8 +371,16 @@ export function resolveSaintsWithPriority(baseSaints: SaintStory[], date: Date):
     return cleanedBase;
   }
 
-  // Fallback seguro se o array base só continha a celebração antiga (antes de adicionar o fixo)
-  return baseSaints;
+  // Se o array base só continha uma celebração móvel de outro ano (e não há santo fixo cadastrado),
+  // evita exibir a festa móvel na data errada retornando a féria do dia litúrgico atual.
+  const dynamicDay = getDynamicLiturgicalDay(date);
+  return [
+    {
+      name: dynamicDay.description || 'Féria do Tempo Litúrgico',
+      imageUrl: '/images/santos/ext_12bc678506d7.png',
+      story: `<p>${dynamicDay.description || 'Dia de oração e vivência do Tempo Litúrgico.'}</p>`,
+    },
+  ];
 }
 
 /**
