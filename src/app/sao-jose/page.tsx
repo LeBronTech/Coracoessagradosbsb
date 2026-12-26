@@ -802,6 +802,34 @@ function ConsagracaoSaoJose({ consagracaoContentRef, scrollToContent, loadingFin
                 </p>
             </div>
 
+            {/* Vídeo Introdutório */}
+            <Card className="border-green-200 shadow-lg bg-white dark:bg-slate-900 overflow-hidden max-w-3xl mx-auto">
+                <div className="bg-gradient-to-r from-green-800 to-green-700 px-4 py-3 text-white flex items-center justify-between gap-2">
+                    <h3 className="text-base sm:text-lg font-bold">
+                        Vídeo Introdutório — Consagração a São José
+                    </h3>
+                    <a
+                        href="https://youtu.be/bWSkt73pwqo"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs underline text-green-100 hover:text-white shrink-0"
+                    >
+                        Abrir no YouTube
+                    </a>
+                </div>
+                <CardContent className="p-0">
+                    <div className="aspect-video w-full bg-black">
+                        <iframe
+                            src="https://www.youtube.com/embed/bWSkt73pwqo"
+                            title="Vídeo Introdutório — Consagração a São José"
+                            className="w-full h-full"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowFullScreen
+                        />
+                    </div>
+                </CardContent>
+            </Card>
+
             {/* Seletor de Data de Consagração */}
             <Card className="border-green-300 shadow-xl bg-white dark:bg-slate-900 overflow-hidden">
                 <div className="bg-gradient-to-r from-green-700 to-green-600 p-4 text-white">

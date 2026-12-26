@@ -919,7 +919,7 @@ export default function Home() {
 
               <Link href="/encontre-seu-lugar" className="w-full" onClick={(e) => handlePageTransition(e, '/encontre-seu-lugar')}>
                 <Button
-                  className="w-full justify-start gap-2.5 bg-red-700 hover:bg-red-800 text-white shadow-sm transition-all hover:scale-[1.01]"
+                  className="w-full justify-start gap-2.5 bg-red-900 hover:bg-red-950 text-white shadow-sm transition-all hover:scale-[1.01]"
                 >
                   <Image src={getProxiedImageUrl("https://iili.io/B5cDUbI.png")} alt="Encontre seu lugar" width={22} height={22} className="w-5 h-5 object-contain" />
                   Encontre Seu Lugar
@@ -928,7 +928,7 @@ export default function Home() {
 
               <Link href="/sao-jose" className="w-full" onClick={(e) => handlePageTransition(e, '/sao-jose')}>
                 <Button
-                  className="w-full justify-start gap-2.5 bg-green-700 hover:bg-green-800 text-white shadow-sm transition-all hover:scale-[1.01]"
+                  className="w-full justify-start gap-2.5 bg-green-900 hover:bg-green-950 text-white shadow-sm transition-all hover:scale-[1.01]"
                 >
                   <Image src={getProxiedImageUrl("https://iili.io/KpYhc8u.png")} alt="São José" width={22} height={22} className="w-5 h-5 object-contain" />
                   Espaço São José
@@ -1403,14 +1403,14 @@ export default function Home() {
             </Link>
 
             <Link href="/encontre-seu-lugar" onClick={(e) => handlePageTransition(e, '/encontre-seu-lugar')}>
-              <button className="flex flex-row items-center justify-center gap-3 px-4 py-3 bg-red-700/90 text-white rounded-lg shadow-md cursor-pointer transition-all hover:scale-105 hover:shadow-xl w-auto">
+              <button className="flex flex-row items-center justify-center gap-3 px-4 py-3 bg-red-900/90 text-white rounded-lg shadow-md cursor-pointer transition-all hover:scale-105 hover:shadow-xl w-auto">
                 <Image src={getProxiedImageUrl("https://iili.io/B5cDUbI.png")} alt="Encontre seu lugar" width={24} height={24} className="w-6 h-6 object-contain" />
                 <span className="font-brand text-sm text-center font-semibold">Encontre Seu Lugar</span>
               </button>
             </Link>
 
             <Link href="/sao-jose" onClick={(e) => handlePageTransition(e, '/sao-jose')}>
-              <button className="flex flex-row items-center justify-center gap-3 px-4 py-3 bg-green-700/90 text-white rounded-lg shadow-md cursor-pointer transition-all hover:scale-105 hover:shadow-xl w-auto">
+              <button className="flex flex-row items-center justify-center gap-3 px-4 py-3 bg-green-900/90 text-white rounded-lg shadow-md cursor-pointer transition-all hover:scale-105 hover:shadow-xl w-auto">
                 <Image src={getProxiedImageUrl("https://iili.io/KpYhc8u.png")} alt="São José" width={24} height={24} className="w-6 h-6 object-contain" />
                 <span className="font-brand text-sm text-center font-semibold">Espaço São José</span>
               </button>
