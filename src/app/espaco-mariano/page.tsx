@@ -91,8 +91,8 @@ export default function EspacoMarianoPage() {
 <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
     {!isMenuOpen && (
         <SheetTrigger asChild>
-            <Button variant="outline" size="icon" className="fixed top-2 left-2 z-[100] bg-white/20 backdrop-blur-md text-white border-white/30 hover:bg-white/40 rounded-full w-12 h-12 shadow-xl">
-                <Menu className="h-6 w-6" />
+            <Button variant="outline" size="icon" className="fixed top-2 left-2 z-40 bg-white/20 backdrop-blur-md border-white/30 hover:bg-white/40 rounded-full w-12 h-12 shadow-xl">
+                <Menu className="h-6 w-6 text-blue-500" />
                 <span className="sr-only">Abrir menu</span>
             </Button>
         </SheetTrigger>
@@ -285,10 +285,10 @@ export default function EspacoMarianoPage() {
                 {showScrollTop && (
                     <button
                         onClick={scrollToTop}
-                        className="fixed bottom-8 right-8 p-4 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-2xl transition-all duration-300 transform hover:scale-110 z-50 animate-in fade-in zoom-in"
+                        className="fixed bottom-5 right-5 p-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-2xl transition-all duration-300 transform hover:scale-110 z-50 animate-in fade-in zoom-in"
                         aria-label="Voltar ao topo"
                     >
-                        <ArrowUp className="h-6 w-6" />
+                        <ArrowUp className="h-4 w-4" />
                     </button>
                 )}
             </div>

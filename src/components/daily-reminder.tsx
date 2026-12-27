@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import { usePathname } from 'next/navigation';
 import { Bell, BellOff, BookOpen, Calendar, Heart, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -284,8 +285,9 @@ export function DailyReminder() {
 
   const activeCount = Object.values(reminders).filter((item) => item.enabled).length;
   const anyEnabled = activeCount > 0;
+  const pathname = usePathname();
 
-  if (!mounted) return null;
+  if (!mounted || pathname?.startsWith('/espaco-mariano')) return null;
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
