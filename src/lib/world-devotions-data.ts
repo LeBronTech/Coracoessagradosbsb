@@ -554,11 +554,10 @@ export const worldMarianDevotions: Continent[] = [
                 country: "Argélia",
                 countryFlag: "🇩🇿",
                 date: "30 de Abril",
-                imageUrl: "https://www.a12.com/source/files/originals/Nossa_Senhora_da_Africa.jpg",
+                imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8d7zt1mlr1T1rxBm-HDZt0UmmvPi4ZsEU2A&s",
                 images: [
-                    "https://www.a12.com/source/files/originals/Nossa_Senhora_da_Africa.jpg",
-                    "https://i0.wp.com/www.sosfamilia.org.br/wp-content/uploads/2023/08/Otra_imagen_de_la_Virgen_de_Africa.web_.jpg?w=678&ssl=1",
-                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8d7zt1mlr1T1rxBm-HDZt0UmmvPi4ZsEU2A&s"
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8d7zt1mlr1T1rxBm-HDZt0UmmvPi4ZsEU2A&s",
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3btfeI0oXscrGhmkHeOIUS87Nz0Ta8w3_WDx9z05xqg&s=10"
                 ],
                 description: "Madame l'Afrique - Argel",
                 fullDescription: "A Basílica de N.S. da África em Argel traz a inscrição: 'N.S. da África, rogai por nós e pelos muçulmanos'. Símbolo de diálogo e proteção no norte da África. A Virgem é um ponto de encontro e devoção para cristãos e muçulmanos.",
@@ -692,11 +691,10 @@ export const worldMarianDevotions: Continent[] = [
                 country: "Paraguai",
                 countryFlag: "🇵🇾",
                 date: "8 de Dezembro",
-                imageUrl: "https://wp.pt.aleteia.org/wp-content/uploads/sites/5/2018/04/virgen-de-caacupe1.jpg",
+                imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWjNWYCeYMaOJXVV7SWR3ioYIAidCs3-EHfSSboeaDCg&s=10",
                 images: [
-                    "https://wp.pt.aleteia.org/wp-content/uploads/sites/5/2018/04/virgen-de-caacupe1.jpg",
-                    "https://scalabrinianos.com/wp-content/uploads/2023/08/2023-08-08_Virgem-de-Caacupe_mobile.png",
-                    "https://www.clickideia.com.br/f2/disc/not/imagem/NOT0911230501_01.jpg"
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWjNWYCeYMaOJXVV7SWR3ioYIAidCs3-EHfSSboeaDCg&s=10",
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj5phWQNJ5ccZnwr2Ukfjxzodztq70AAMp778JH7LKgQ&s=10"
                 ],
                 description: "Padroeira do Paraguai",
                 fullDescription: "A PADROEIRA DO PARAGUAI\n\nA devoção a N.S. dos Milagres de Caacupé remonta ao século XVI e é o próprio coração católico do Paraguai. A famosa lenda guarani conta que um indígena convertido, de nome José, viu-se subitamente cercado por guerreiros impiedosos de uma tribo rival, os Mbayás. Correndo sério risco de vida, ele conseguiu se abrigar atrás de um imenso tronco de árvore no meio da mata e prometeu intensamente à Virgem Maria que, se ela o salvasse, ele esculpiria uma imagem dela com a madeira daquela mesmíssima árvore.\n\nO MILAGRE NO TRONCO\n\nMilagrosamente, seus inimigos passaram muito perto do tronco sem sequer notarem sua presença abrigada. Fiel à sua promessa de vida, José esculpiu duas imagens formidáveis de N.S. a partir daquela madeira. A menor das obras deu origem à grandiosa e definitiva devoção da Virgem de Caacupé, logo após José e seus contemporâneos serem repentinamente salvos de uma perigosíssima inundação.\n\nHoje, a formidável Basílica de Caacupé atrai milhares de fervorosos compatriotas do país e do mundo inteiro todos os anos. A imagem é amplamente inconfundível por conta de seus naturais e densos cabelos escuros e o exuberante manto azul ricamente bordado em ouro, refletindo as estrelas do céu.\n\nORAÇÃO\n\nVirgem Santíssima de Caacupé, ó amada Mãe milagrosa e padroeira de nossas famílias, que escolheste um humilde tronco e o coração simples de um indígena para fazer morada: vede os nossos clamores nas aflições. Acolhei os nossos mais dolorosos pedidos em teu colo protetor e concedei-nos a vossa benção materna. Amém.",
