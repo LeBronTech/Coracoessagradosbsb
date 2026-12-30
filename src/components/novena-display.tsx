@@ -106,35 +106,61 @@ export function enrichPrayerHtml(html: string): string {
 
     let res = text;
 
+    // Destaca trechos onde se pede para colocar a intenção / fazer o pedido em bloco próprio centralizado
+    res = res.replace(
+      /(\(?\b(?:coloque|diga|apresente|apresentar|faça|eleve|mencionar|mencione|indique|acrescente|pedir|pede-se|peça|reze\s+pela)\s+(?:aqui\s+)?(?:com\s+confiança\s+)?(?:a\s+|o\s+)?(?:sua|vossa|tua|suas|vossas|tuas|seu)?\s*(?:intenção|intenções|necessidade|graça|prece|pedido)\b[^.<]*\)?|\(?\b(?:pense\s+(?:em|na)\s+(?:sua|vossa|tua)\s+necessidade|faça\s+o\s+seu\s+pedido|momento\s+de\s+silêncio)\b[^.<]*\)?|\[minha intenção\])/gi,
+      (m: string) => {
+        return `<span class="block my-3 mx-auto max-w-md text-center rounded-xl border border-current/25 bg-black/15 dark:bg-white/10 px-4 py-2.5 font-bold tracking-wide shadow-sm">${m}</span>`;
+      }
+    );
+
+    // Contexto de oração pedida/rezada (evita transformar meras citações explicativas em botão)
+    const prayerCtx = `(?:^|[\\s(>]|\\b(?:rezar|reze|rezemos|rezai|dizer|diga|digamos|orar|ore|oremos|um|uma|dois|duas|três|tres|nove|1|3|9|e|,)\\s+)`;
+
     // Pai-Nosso / Pai Nosso / Pais-Nossos / Pais Nossos / Pater Noster
-    res = res.replace(/\b(Pais[- ]Nossos|Pais Nossos|Pai[- ]Nosso|Pai Nosso|Pater Noster)\b/gi, (m: string) => {
-      return `<button type="button" class="inline-prayer-pill" data-prayer-id="pai-nosso" title="Toque para abrir a oração completa do Pai Nosso">${m} <span class="pill-icon">📖</span></button>`;
-    });
+    res = res.replace(
+      new RegExp(`(${prayerCtx})(Pais[- ]Nossos|Pais Nossos|Pai[- ]Nosso|Pai Nosso|Pater Noster)\\b`, 'gi'),
+      (_m: string, prefix: string, word: string) => {
+        return `${prefix}<button type="button" class="inline-prayer-pill" data-prayer-id="pai-nosso" title="Toque para abrir a oração completa do Pai Nosso">${word} <span class="pill-icon">📖</span></button>`;
+      }
+    );
 
     // Ave-Maria / Ave Maria / Ave-Marias / Ave Marias
-    res = res.replace(/\b(Ave[- ]Marias|Ave Marias|Ave[- ]Maria|Ave Maria)\b/gi, (m: string) => {
-      return `<button type="button" class="inline-prayer-pill" data-prayer-id="ave-maria" title="Toque para abrir a oração completa da Ave Maria">${m} <span class="pill-icon">📖</span></button>`;
-    });
+    res = res.replace(
+      new RegExp(`(${prayerCtx})(Ave[- ]Marias|Ave Marias|Ave[- ]Maria|Ave Maria)\\b`, 'gi'),
+      (_m: string, prefix: string, word: string) => {
+        return `${prefix}<button type="button" class="inline-prayer-pill" data-prayer-id="ave-maria" title="Toque para abrir a oração completa da Ave Maria">${word} <span class="pill-icon">📖</span></button>`;
+      }
+    );
 
     // Glória ao Pai / Glória à Santíssima Trindade
-    res = res.replace(/\b(Glórias? ao Pai|Glória à Santíssima Trindade)\b/gi, (m: string) => {
-      return `<button type="button" class="inline-prayer-pill" data-prayer-id="gloria" title="Toque para abrir a oração do Glória ao Pai">${m} <span class="pill-icon">📖</span></button>`;
-    });
+    res = res.replace(
+      new RegExp(`(${prayerCtx})(Glórias? ao Pai|Glória à Santíssima Trindade)\\b`, 'gi'),
+      (_m: string, prefix: string, word: string) => {
+        return `${prefix}<button type="button" class="inline-prayer-pill" data-prayer-id="gloria" title="Toque para abrir a oração do Glória ao Pai">${word} <span class="pill-icon">📖</span></button>`;
+      }
+    );
 
-    // Standalone "Glória" precedido por vírgula ou "e" (ex: "Ave-Maria, Glória" ou "Ave Maria e Glória")
-    res = res.replace(/([,;]|\be\b)\s+(Glórias?)([\s.,;]|$)/gi, (m: string, prefix: string, word: string, suffix: string) => {
+    // Standalone "Glória" apenas quando precedido de Ave-Maria (ex: "Ave-Maria, Glória" ou "Ave Maria e Glória")
+    res = res.replace(/(Ave[- ]Marias?(?:<\/button>)?(?:[,;]|\s+e\s+))\s*(Glórias?)([\s.,;]|$)/gi, (_m: string, prefix: string, word: string, suffix: string) => {
       return `${prefix} <button type="button" class="inline-prayer-pill" data-prayer-id="gloria" title="Toque para abrir a oração do Glória ao Pai">${word} <span class="pill-icon">📖</span></button>${suffix}`;
     });
 
     // Credo / Creio em Deus Pai
-    res = res.replace(/\b(Credo|Creio em Deus Pai)\b/g, (m: string) => {
-      return `<button type="button" class="inline-prayer-pill" data-prayer-id="credo" title="Toque para abrir a oração do Credo">${m} <span class="pill-icon">📖</span></button>`;
-    });
+    res = res.replace(
+      new RegExp(`(${prayerCtx})(Credo|Creio em Deus Pai)\\b`, 'g'),
+      (_m: string, prefix: string, word: string) => {
+        return `${prefix}<button type="button" class="inline-prayer-pill" data-prayer-id="credo" title="Toque para abrir a oração do Credo">${word} <span class="pill-icon">📖</span></button>`;
+      }
+    );
 
     // Salve Rainha / Salve-Rainha
-    res = res.replace(/\b(Salve[- ]Rainha|Salve Rainha)\b/gi, (m: string) => {
-      return `<button type="button" class="inline-prayer-pill" data-prayer-id="salve-rainha" title="Toque para abrir a oração da Salve Rainha">${m} <span class="pill-icon">📖</span></button>`;
-    });
+    res = res.replace(
+      new RegExp(`(${prayerCtx})(Salve[- ]Rainha|Salve Rainha)\\b`, 'gi'),
+      (_m: string, prefix: string, word: string) => {
+        return `${prefix}<button type="button" class="inline-prayer-pill" data-prayer-id="salve-rainha" title="Toque para abrir a oração da Salve Rainha">${word} <span class="pill-icon">📖</span></button>`;
+      }
+    );
 
     // Referências bíblicas (ex: João 1, 9; Lc 1, 45; 1Cor 13, 7; Filipenses 2, 6-11)
     res = res.replace(
@@ -1693,6 +1719,17 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitch
                       })()}
                     </div>
                   </div>
+
+                  {(() => {
+                    const combined = `${initialPrayer || ''} ${day.content || ''} ${finalPrayer || ''}`;
+                    const hasIntention = /(\(?\b(?:coloque|diga|apresente|apresentar|faça|eleve|mencionar|mencione|indique|acrescente|pedir|pede-se|peça|reze\s+pela)\s+(?:aqui\s+)?(?:com\s+confiança\s+)?(?:a\s+|o\s+)?(?:sua|vossa|tua|suas|vossas|tuas|seu)?\s*(?:intenção|intenções|necessidade|graça|prece|pedido)\b|\(?\b(?:pense\s+(?:em|na)\s+(?:sua|vossa|tua)\s+necessidade|faça\s+o\s+seu\s+pedido|momento\s+de\s+silêncio)\b|\[minha intenção\])/i.test(combined);
+                    if (hasIntention) return null;
+                    return (
+                      <div className="my-4 mx-auto max-w-md text-center rounded-xl border border-current/25 bg-black/15 dark:bg-white/10 px-4 py-2.5 text-sm font-bold tracking-wide shadow-sm">
+                        (Faça um momento de silêncio e apresente a sua intenção particular)
+                      </div>
+                    );
+                  })()}
 
                   {finalPrayer && (
                     <div className={proseClasses}>

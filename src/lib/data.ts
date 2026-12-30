@@ -3927,9 +3927,9 @@ export const saintsOfTheDayDecember: SaintOfTheDayData[] = [
     day: 30,
     month: 'Dezembro',
     saints: [{
-      name: 'Sagrada Família',
-      imageUrl: 'https://i.pinimg.com/1200x/c1/b0/42/c1b0426b2a9ea9e6fd2a241a5be7c24b.jpg',
-      story: `<h4>O Modelo de Nossos Lares</h4><p>A festa da Sagrada Família nos apresenta Jesus, Maria e José como o modelo santíssimo de vida doméstica. Na casa de Nazaré, reinava o amor, o trabalho, a oração, a obediência e o silêncio. É a escola do Evangelho, onde aprendemos a viver em comunhão e a buscar a vontade de Deus em todas as coisas. É o ícone da Igreja doméstica.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que nos destes a Sagrada Família como exemplo, concedei-nos imitar em nossos lares as suas virtudes e o seu amor, para que, um dia, possamos nos alegrar na vossa casa eterna.</p><p class="mt-2 italic">Jesus, Maria e José, a nossa família vossa é!</p>`
+      name: 'São Sabino de Espoleto',
+      imageUrl: '/images/santos/sao-sabino-espoleto.jpg',
+      story: `<h4>Bispo e Mártir da Fé</h4><p>São Sabino foi bispo de Espoleto, na Itália, durante as perseguições do imperador Diocleciano, no início do século IV. Preso juntamente com seus diáconos Marcelo e Exuperâncio por professar corajosamente a fé em Cristo, recusou-se a oferecer sacrifícios aos ídolos pagãos.</p><p class="mt-4">Mesmo após ter as mãos decepadas por ordem do governador Venustiano, continuou a testemunhar o Evangelho e realizou milagres na prisão, convertendo o próprio governador e sua família. Faleceu mártir por volta do ano 303, sendo venerado no Martirológio Romano em 30 de dezembro como exemplo de fortaleza cristã.</p><p class="mt-4"><b>Oração:</b> Ó Deus, que destes a São Sabino a graça de testemunhar o vosso Filho até o martírio, concedei-nos, por sua intercessão, coragem e fidelidade diante das provações da fé. Por Cristo, nosso Senhor. Amém.</p><p class="mt-2 italic">São Sabino de Espoleto, rogai por nós.</p>`
     }]
   },
   {
