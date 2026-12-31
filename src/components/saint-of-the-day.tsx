@@ -7,6 +7,7 @@ import type { SaintStory } from '@/lib/data';
 import { liturgicalCalendar, type LiturgicalDay } from '@/lib/liturgical-calendar';
 import { BibleModal } from '@/components/bible-modal';
 import { resolveSaintsWithPriority, getDynamicLiturgicalDay } from '@/lib/liturgy-engine';
+import { findBiblePassage } from '@/lib/bible-cnbb-data';
 import { cn, formatSaintName, getProxiedImageUrl, getDropCapClass } from '@/lib/utils';
 import type { Theme as NovenaTheme } from '@/app/page';
 import { Button } from '@/components/ui/button';
@@ -1027,6 +1028,15 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
                                 <span className="text-[10px] text-amber-700 font-semibold opacity-80 group-hover:opacity-100">📖 Ler (CNBB)</span>
                               </span>
                               <p className="font-medium text-gray-800 group-hover:text-amber-900">{liturgicalData.readings.psalm}</p>
+                              {(() => {
+                                const psalmPassage = findBiblePassage(liturgicalData.readings?.psalm ?? '');
+                                if (!psalmPassage?.title) return null;
+                                return (
+                                  <p className="text-xs text-gray-600 italic leading-snug mt-0.5 line-clamp-2">
+                                    R.: {psalmPassage.title}
+                                  </p>
+                                );
+                              })()}
                             </button>
                           )}
 
