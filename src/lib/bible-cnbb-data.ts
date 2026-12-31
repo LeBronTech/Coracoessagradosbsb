@@ -2122,6 +2122,114 @@ export const BIBLE_PASSAGES: Record<string, BiblePassage> = {
       { number: 12, text: 'Alegrai-vos e exultai, porque será grande a vossa recompensa nos céus!»' },
     ],
   },
+  '1jo-2-12-17': {
+    id: '1jo-2-12-17',
+    reference: '1Jo 2,12-17',
+    book: 'Primeira Carta de São João',
+    chapter: 2,
+    versesRange: '12-17',
+    title: 'Quem faz a vontade de Deus permanece para sempre',
+    source: 'CNBB',
+    verses: [
+      { number: 12, text: 'Filhinhos, eu vos escrevo, porque os vossos pecados foram perdoados por causa do seu nome.' },
+      { number: 13, text: 'Pais, eu vos escrevo, porque conheceis aquele que é desde o princípio. Jovens, eu vos escrevo, porque vencestes o Maligno.' },
+      { number: 14, text: 'Crianças, eu vos escrevi, porque conheceis o Pai. Pais, eu vos escrevi, porque conheceis aquele que é desde o princípio. Jovens, eu vos escrevi, porque sois fortes, a palavra de Deus permanece em vós e vencestes o Maligno.' },
+      { number: 15, text: 'Não ameis o mundo, nem o que há no mundo. Se alguém ama o mundo, não está nele o amor do Pai.' },
+      { number: 16, text: 'Porque tudo o que há no mundo — a concupiscência da carne, a concupiscência dos olhos e a soberba da vida — não vem do Pai, mas do mundo.' },
+      { number: 17, text: 'Ora, o mundo passa, com a sua concupiscência; mas quem faz a vontade de Deus permanece para sempre.' },
+    ],
+  },
+  'sl-95-96-7-10': {
+    id: 'sl-95-96-7-10',
+    reference: 'Sl 95(96),7-8a.8b-9.10 (R. 11a)',
+    book: 'Salmos',
+    chapter: 95,
+    versesRange: '7-8a.8b-9.10',
+    title: 'O céu se rejubile e exulte a terra!',
+    source: 'CNBB',
+    verses: [
+      { number: 7, text: 'Ó família das nações, dai ao Senhor, ó nações, dai ao Senhor poder e glória,' },
+      { number: 8, text: 'dai-lhe a glória que é devida ao seu nome! Oferecei um sacrifício nos seus átrios,' },
+      { number: 9, text: 'adorai-o no esplendor da santidade, terra inteira, estremecei diante dele!' },
+      { number: 10, text: 'Publicai entre as nações: «Reina o Senhor!» Ele firmou o universo inabalável, e os povos ele julga com justiça.' },
+    ],
+  },
+  'lc-2-36-40': {
+    id: 'lc-2-36-40',
+    reference: 'Lc 2,36-40',
+    book: 'Evangelho segundo São Lucas',
+    chapter: 2,
+    versesRange: '36-40',
+    title: 'A profetisa Ana',
+    source: 'CNBB',
+    verses: [
+      { number: 36, text: 'Havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido.' },
+      { number: 37, text: 'Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações.' },
+      { number: 38, text: 'Ana chegou nesse mesmo instante e começou a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém.' },
+      { number: 39, text: 'Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade.' },
+      { number: 40, text: 'O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele.' },
+    ],
+  },
+  '1jo-2-18-21': {
+    id: '1jo-2-18-21',
+    reference: '1Jo 2,18-21',
+    book: 'Primeira Carta de São João',
+    chapter: 2,
+    versesRange: '18-21',
+    title: 'Vós tendes a unção que vem do Santo',
+    source: 'CNBB',
+    verses: [
+      { number: 18, text: 'Filhinhos, esta é a última hora. Ouvistes dizer que o Anticristo está chegando; pois bem, já apareceram muitos anticristos. Por isso sabemos que esta é a última hora.' },
+      { number: 19, text: 'Eles saíram do nosso meio, mas não eram dos nossos; se tivessem sido dos nossos, teriam permanecido conosco. Mas era preciso que ficasse claro que nem todos são dos nossos.' },
+      { number: 20, text: 'Quanto a vós, tendes a unção que vem do Santo, e todos tendes conhecimento.' },
+      { number: 21, text: 'Eu vos escrevi não porque desconheceis a verdade, mas porque a conheceis, e porque nenhuma mentira procede da verdade.' },
+    ],
+  },
+  'sl-95-96-1-13': {
+    id: 'sl-95-96-1-13',
+    reference: 'Sl 95(96),1-2.11-12.13 (R. 11a)',
+    book: 'Salmos',
+    chapter: 95,
+    versesRange: '1-2.11-12.13',
+    title: 'O céu se rejubile e exulte a terra!',
+    source: 'CNBB',
+    verses: [
+      { number: 1, text: 'Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira!' },
+      { number: 2, text: 'Cantai e bendizei seu santo nome! Dia após dia anunciai sua salvação!' },
+      { number: 11, text: 'O céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas;' },
+      { number: 12, text: 'os campos com seus frutos rejubilem, e exultem as florestas e as matas' },
+      { number: 13, text: 'diante da presença do Senhor, pois ele vem, vem julgar a terra inteira. Julgará o universo com justiça, e as nações com a sua verdade.' },
+    ],
+  },
+  'jo-1-1-18': {
+    id: 'jo-1-1-18',
+    reference: 'Jo 1,1-18',
+    book: 'Evangelho segundo São João',
+    chapter: 1,
+    versesRange: '1-18',
+    title: 'O Verbo se fez carne e habitou entre nós',
+    source: 'CNBB',
+    verses: [
+      { number: 1, text: 'No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus.' },
+      { number: 2, text: 'No princípio estava ela com Deus.' },
+      { number: 3, text: 'Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito.' },
+      { number: 4, text: 'Nela estava a vida, e a vida era a luz dos homens.' },
+      { number: 5, text: 'E a luz brilha nas trevas, e as trevas não conseguiram dominá-la.' },
+      { number: 6, text: 'Surgiu um homem enviado por Deus; seu nome era João.' },
+      { number: 7, text: 'Ele veio como testemunha, para dar testemunho da luz, a fim de que todos cressem por meio dele.' },
+      { number: 8, text: 'Ele não era a luz, mas veio para dar testemunho da luz.' },
+      { number: 9, text: 'A Palavra era a luz verdadeira que, vindo ao mundo, ilumina todo homem.' },
+      { number: 10, text: 'Estava no mundo, e o mundo foi feito por meio dela, mas o mundo não a conheceu.' },
+      { number: 11, text: 'Veio para o que era seu, e os seus não a receberam.' },
+      { number: 12, text: 'Mas a todos os que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que creem em seu nome,' },
+      { number: 13, text: 'os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus.' },
+      { number: 14, text: 'E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade.' },
+      { number: 15, text: 'Dele João dá testemunho, clamando: «Este é aquele de quem eu disse: O que vem depois de mim passou à minha frente, porque existia antes de mim».' },
+      { number: 16, text: 'De sua plenitude todos nós recebemos graça por graça.' },
+      { number: 17, text: 'Pois a Lei foi dada por meio de Moisés; a graça e a verdade vieram por meio de Jesus Cristo.' },
+      { number: 18, text: 'Ninguém jamais viu a Deus: o Filho único, que está voltado para o seio do Pai, este o deu a conhecer.' },
+    ],
+  },
 };
 
 function normalizeRef(ref: string): string {
@@ -2129,6 +2237,7 @@ function normalizeRef(ref: string): string {
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\(r\.[^)]+\)/g, '')
     .replace(/\s+/g, '')
     .replace(/romanos/g, 'rm')
     .replace(/joao/g, 'jo')

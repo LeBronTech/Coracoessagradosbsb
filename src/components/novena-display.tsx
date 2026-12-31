@@ -108,7 +108,7 @@ export function enrichPrayerHtml(html: string): string {
 
     // Destaca trechos onde se pede para colocar a intenção / fazer o pedido em bloco próprio centralizado
     res = res.replace(
-      /(\(?\b(?:coloque|diga|apresente|apresentar|faça|eleve|mencionar|mencione|indique|acrescente|pedir|pede-se|peça|reze\s+pela)\s+(?:aqui\s+)?(?:com\s+confiança\s+)?(?:a\s+|o\s+)?(?:sua|vossa|tua|suas|vossas|tuas|seu)?\s*(?:intenção|intenções|necessidade|graça|prece|pedido)\b[^.<]*\)?|\(?\b(?:pense\s+(?:em|na)\s+(?:sua|vossa|tua)\s+necessidade|faça\s+o\s+seu\s+pedido|momento\s+de\s+silêncio)\b[^.<]*\)?|\[minha intenção\])/gi,
+      /(\(?\b(?:coloque|diga|apresente|apresentar|faça|eleve|mencionar|mencione|indique|acrescente|pedir|pede-se|peça|reze\s+pela)\s+(?:aqui\s+)?(?:com\s+confiança\s+)?(?:a\s+|o\s+)?(?:sua|vossa|tua|suas|vossas|tuas|seu)?\s*(?:intenção|intenções|necessidade|graça|prece|pedido)\b[^.<]*\)?\.?|\(?\b(?:pense\s+(?:em|na)\s+(?:sua|vossa|tua)\s+necessidade|faça\s+o\s+seu\s+pedido|momento\s+de\s+silêncio)\b[^.<]*\)?\.?|\[minha intenção\]\.?)/gi,
       (m: string) => {
         return `<span class="block my-3 mx-auto max-w-md text-center rounded-xl border border-current/25 bg-black/15 dark:bg-white/10 px-4 py-2.5 font-bold tracking-wide shadow-sm">${m}</span>`;
       }
@@ -1747,12 +1747,12 @@ export default function NovenaDisplay({ saint, novena, theme, setTheme, onSwitch
                     <Button
                       onClick={() => toggleCompleted(index)}
                       className={cn(
-                        'inline-flex items-center gap-2 rounded-xl px-8 py-3.5 transition-all duration-300 shadow-lg font-bold text-sm uppercase tracking-wider',
+                        'inline-flex items-center gap-2 rounded-xl px-8 py-3.5 transition-all duration-300 font-bold text-sm uppercase tracking-wider',
                         completedDays[index]
-                          ? 'bg-green-600 hover:bg-green-700 text-white border-transparent scale-105 shadow-green-500/20'
+                          ? 'bg-green-600 hover:bg-green-700 text-white border-transparent scale-105 shadow-[0_4px_14px_rgba(34,197,94,0.28)]'
                           : (isLightTheme
-                            ? 'bg-white hover:bg-stone-50 text-stone-800 border-2 border-stone-200 hover:shadow-md'
-                            : 'bg-white/10 hover:bg-white/20 text-white border-2 border-white/20 hover:shadow-white/5')
+                            ? 'bg-white hover:bg-stone-50 text-stone-800 border-2 border-stone-200 shadow-[0_4px_12px_rgba(0,0,0,0.08)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.12)]'
+                            : 'bg-white/10 hover:bg-white/20 text-white border-2 border-white/20 shadow-[0_4px_12px_rgba(0,0,0,0.18)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.25)]')
                       )}
                     >
                       {completedDays[index] ? (

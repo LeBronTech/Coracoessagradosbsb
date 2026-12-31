@@ -989,11 +989,15 @@ const SaintOfTheDay = forwardRef<SaintOfTheDayRef, SaintOfTheDayProps>(({ trigge
                             <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary uppercase tracking-wider border border-primary/20">
                               {seasonTranslation[liturgicalData.season] || liturgicalData.season}
                             </span>
-                            {liturgicalData.description && (
+                            {currentSaintData?.name ? (
+                              <span className="text-sm font-medium text-gray-600 italic">
+                                {currentSaintData.name}, rogai por nós
+                              </span>
+                            ) : liturgicalData.description ? (
                               <span className="text-sm font-medium text-gray-600 italic">
                                 {liturgicalData.description}
                               </span>
-                            )}
+                            ) : null}
                           </div>
                         </div>
                         <div className="bg-white/50 rounded-lg p-4 space-y-4 shadow-sm border border-gray-100/50">
